@@ -79,3 +79,20 @@ The `codex` binary is fetched automatically on first launch
 - The large `codex` binary is intentionally **excluded from git** (`.gitignore`)
   and the VSIX (`.vscodeignore`); it is fetched at runtime.
 - Secrets are never committed — `CY_API_KEY` is read from the environment only.
+
+## SYMBIOTYC Cloud — Documentation & Integration
+
+### Canonical Documentation
+- [Public API Wiki](https://github.com/SYMBIOTYC/CLOUD)
+- [Public Site](https://symbiotyc.github.io/CLOUD/)
+
+### Component Documentation
+- CY / coding-agent and IDE sector Wiki mapping: **UNMAPPED** — no CY-specific sector page was verified in the public component catalog or authorized Cloud Wiki tree.
+- Remediation owner: SYMBIOTYC CY platform documentation
+- Remediation: publish or identify a public-safe CY architecture and integration page before marking this component compliant.
+
+### Ownership
+- CY VS Code extension and local API adapter: this repository
+- Related CLI source: [SYMBIOTYC/cy-cli](https://github.com/SYMBIOTYC/cy-cli)
+- Public platform contracts: SYMBIOTYC/CLOUD
+- Cross-project inventory: SYMBIOTYC/Ecosystem-Registry
