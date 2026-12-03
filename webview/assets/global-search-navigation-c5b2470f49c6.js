@@ -1,0 +1,1 @@
+import{n as e,t}from"./global-search-navigation-bf445ea98772.js";t();export{e as openGlobalSearchSpacePage};

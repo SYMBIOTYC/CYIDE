@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{Gcn as t,Jcn as n,_fn as r,dfn as i,lOt as a}from"./app-initial-785e0b93ac53.js";function o(e,t){return!1}function s(e,n,r){let a=n?.redirectAfterNavigation;if(a!=null&&a.accountId===e.get(t)&&a.userId===e.get(i))return r===`pending`?a.pendingState??a.state:r===`success`?a.state:a.failureState}function c(){return(c=e((()=>{n(),r(),a()})))()}export{c as n,o as r,s as t};
+//# sourceMappingURL=app-connect-link-navigation-b96065085d6f.js.map

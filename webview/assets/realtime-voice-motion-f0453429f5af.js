@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{ISn as t,xSn as n}from"./app-initial-ff0144de356c.js";var r,i,a;function o(){return(o=e((()=>{t(),r={duration:n,ease:[.16,1,.3,1]},i={duration:.28,ease:[.33,1,.68,1]},a={duration:0}})))()}export{o as i,i as n,a as r,r as t};
+//# sourceMappingURL=realtime-voice-motion-f0453429f5af.js.map

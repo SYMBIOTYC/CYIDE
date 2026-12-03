@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-monitor-cog-a929e4b6afa18e1a.js";e();export{t as default};

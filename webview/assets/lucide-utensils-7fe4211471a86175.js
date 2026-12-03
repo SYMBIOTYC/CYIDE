@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-utensils-63df9e12c4de1f80.js";e();export{t as default};

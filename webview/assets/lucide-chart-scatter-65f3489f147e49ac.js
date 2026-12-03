@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-chart-scatter-629a96f167237582.js";e();export{t as default};

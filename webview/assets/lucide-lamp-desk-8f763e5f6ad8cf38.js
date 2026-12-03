@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-lamp-desk-b5674a7783f6f45a.js";e();export{t as default};

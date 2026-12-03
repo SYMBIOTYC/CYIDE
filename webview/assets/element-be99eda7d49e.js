@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{Egn as t,Qxn as n}from"./app-initial-785e0b93ac53.js";function r(e,t,r=n(t)){let i=document.createElement(e);if(i instanceof HTMLIFrameElement)i.setAttribute(`sandbox`,`allow-scripts allow-same-origin`),i.setAttribute(`referrerpolicy`,`no-referrer`);else{let e=document.createElement(`style`);e.textContent=`iframe { border-radius: inherit; }`,i.shadowRoot?.append(e)}return i.setAttribute(`partition`,r),i}function i(){return(i=e((()=>{t()})))()}export{i as n,r as t};
+//# sourceMappingURL=element-be99eda7d49e.js.map

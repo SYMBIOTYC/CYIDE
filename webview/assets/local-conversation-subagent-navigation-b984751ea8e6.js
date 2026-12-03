@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{VQt as t,WQt as n}from"./app-initial-ff0144de356c.js";import{Egn as r,MOn as i,dqt as a,gmt as o,hmt as s,m1t as c,ngn as l,tgn as u}from"./app-initial-785e0b93ac53.js";async function d(e,{conversationId:t,hostId:n,navigate:r}){await u(e,n).ensureConversationFirstPage(t,o)&&(c(e,t,n),r(f(t,n)))}function f(e,n){return t(i(e),n)}function p(){return(p=e((()=>{r(),l(),s(),a(),n()})))()}export{p as n,d as r,f as t};
+//# sourceMappingURL=local-conversation-subagent-navigation-b984751ea8e6.js.map

@@ -1,0 +1,1 @@
+import{a as e,t}from"./langs-b81116cce2d4.js";e();export{t as bundledLanguages};

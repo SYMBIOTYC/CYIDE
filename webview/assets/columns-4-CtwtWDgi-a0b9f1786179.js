@@ -1,0 +1,1 @@
+import{n as e,t}from"./columns-4-CtwtWDgi-d1fcc81cc7b3.js";e();export{t as default};

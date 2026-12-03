@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{amn as t,smn as n}from"./app-initial-ff0144de356c.js";function r(e,t){!e.defaultPrevented&&n(e.nativeEvent,`CmdOrCtrl+S`)&&e.target instanceof Node&&e.currentTarget.contains(e.target)&&(e.preventDefault(),e.stopPropagation(),e.repeat||t())}function i(){return(i=e((()=>{t()})))()}export{i as n,r as t};
+//# sourceMappingURL=handle-save-shortcut-7a2759d1d85b.js.map

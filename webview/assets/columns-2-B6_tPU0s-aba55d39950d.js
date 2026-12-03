@@ -1,0 +1,1 @@
+import{n as e,t}from"./columns-2-B6_tPU0s-79009e9715b3.js";t();export{e as default};

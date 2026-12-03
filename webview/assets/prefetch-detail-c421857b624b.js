@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{EV as t,TV as n}from"./app-initial-ff0144de356c.js";import{Yfn as r,_fn as i,dfn as a}from"./app-initial-785e0b93ac53.js";import{i as o,n as s,t as c}from"./workspace-agent-detail-query-d9baf83d65fd.js";async function l(e,n){e.get(t)===!0&&e.get(r)!=null&&e.get(a)!=null&&await Promise.all([e.query.getOrFetch(o,n),e.query.getOrFetch(s,n)])}function u(){return(u=e((()=>{i(),n(),c()})))()}u();export{l as prefetchWorkspaceAgentDetail};
+//# sourceMappingURL=prefetch-detail-c421857b624b.js.map

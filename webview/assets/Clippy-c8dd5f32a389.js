@@ -1,0 +1,1 @@
+import"./app-initial-c91d744513d3.js";import{n as e,r as t,t as n}from"./Clippy-62cc15ba8360.js";t();export{n as ClippyIcon,e as ClippyIconSm};

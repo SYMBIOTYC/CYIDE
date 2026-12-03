@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-trash-2-240d4e78d14bee22.js";e();export{t as default};

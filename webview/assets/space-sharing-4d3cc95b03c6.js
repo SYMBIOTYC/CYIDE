@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{EF as t,Nan as n,Nin as r,OF as i,ZRt as a,aBt as o,bHt as s,tan as c}from"./app-initial-ff0144de356c.js";function l(e,r,i){e.get(n)!=null&&e.get(c)&&t(r.interaction_mode,e.query.getData(o,r.id)?.interaction_mode,e.query.getData(s)?.items.find(e=>e.id===r.id)?.interaction_mode)!==`request_changes`&&i()}function u(){return(u=e((()=>{r(),i(),a()})))()}export{l as n,u as t};
+//# sourceMappingURL=space-sharing-4d3cc95b03c6.js.map

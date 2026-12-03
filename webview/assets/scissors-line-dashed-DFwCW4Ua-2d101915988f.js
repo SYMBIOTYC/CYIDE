@@ -1,0 +1,1 @@
+import{n as e,t}from"./scissors-line-dashed-DFwCW4Ua-dd3a039c1f99.js";e();export{t as default};

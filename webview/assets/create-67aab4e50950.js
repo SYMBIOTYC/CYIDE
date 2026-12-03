@@ -1,0 +1,1 @@
+import{n as e,t}from"./create-f5d9ca4017e4.js";e();export{t as createNativePage};

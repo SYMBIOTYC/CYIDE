@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-palette-79f4eee95ff7ffd7.js";e();export{t as default};

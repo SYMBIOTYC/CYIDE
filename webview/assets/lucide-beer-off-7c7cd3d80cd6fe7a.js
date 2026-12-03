@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-beer-off-b1c9cf5dfff5d1dc.js";e();export{t as default};

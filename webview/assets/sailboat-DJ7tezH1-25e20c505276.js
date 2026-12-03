@@ -1,0 +1,1 @@
+import{n as e,t}from"./sailboat-DJ7tezH1-e9af950d4acf.js";e();export{t as default};

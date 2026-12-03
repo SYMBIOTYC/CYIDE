@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-croissant-8b5a15b9792552aa.js";e();export{t as default};

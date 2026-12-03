@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{Kjn as t,Wjn as n,rMn as r,sMn as i}from"./app-initial-ff0144de356c.js";import{_fn as a,dfn as o}from"./app-initial-785e0b93ac53.js";function s(e){let t=e.get(o);if(t==null)return;let n=Date.now();i(c,{entries:{[t]:{value:n+l}},minNumericValue:n+1,maxEntries:u})}var c,l,u,d;function f(){return(f=e((()=>{a(),r(),n(),c=`own-profile-visited-by-user`,l=7776e6,u=5,d=t(c,{})})))()}export{s as n,d as r,f as t};
+//# sourceMappingURL=own-profile-visited-1beadb57eb25.js.map

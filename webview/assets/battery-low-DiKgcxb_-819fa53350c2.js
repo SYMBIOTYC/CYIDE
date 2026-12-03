@@ -1,0 +1,1 @@
+import{n as e,t}from"./battery-low-DiKgcxb_-663c05590d94.js";t();export{e as default};

@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{Bet as t,Y5 as n,ett as r,ftt as i}from"./app-initial-c91d744513d3.js";function a(e){return s.safeParse(e).data??null}var o,s;function c(){return(c=e((()=>{n(),o=`connector_246af0940da3457da0e751171dc1ce60`,s=r({orbitContactSetup:t(!0).optional(),orbitTeamsSetup:r({accountId:i(),userId:i(),threadId:i(),linkId:i().optional(),displayName:i().optional(),originalDisplayName:i().optional()})})})))()}export{a as n,c as r,o as t};
+//# sourceMappingURL=oauth-resume-c9b254bc4d34.js.map

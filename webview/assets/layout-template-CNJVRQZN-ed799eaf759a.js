@@ -1,0 +1,1 @@
+import{n as e,t}from"./layout-template-CNJVRQZN-7a7d2a44f31e.js";e();export{t as default};

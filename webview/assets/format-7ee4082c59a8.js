@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{KNt as t,QNt as n,WNt as r,ePt as i}from"./app-initial-785e0b93ac53.js";function a({path:e,contentKind:t}){switch(t){case`image`:case`pdf`:case`audio`:case`video`:return t;case`archive`:case`binary`:case`text`:case void 0:return r(e)??t??(n(e)===`none`?void 0:`image`)}}function o(){return(o=e((()=>{t(),i()})))()}export{o as n,a as t};
+//# sourceMappingURL=format-7ee4082c59a8.js.map

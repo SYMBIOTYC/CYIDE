@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-microwave-2924a53af92d8a37.js";e();export{t as default};

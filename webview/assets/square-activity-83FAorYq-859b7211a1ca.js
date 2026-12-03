@@ -1,0 +1,1 @@
+import{n as e,t}from"./square-activity-83FAorYq-138c2413ce7b.js";e();export{t as default};

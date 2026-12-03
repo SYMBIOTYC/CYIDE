@@ -1,0 +1,1 @@
+import{bkt as e,xkt as t}from"./app-initial-ff0144de356c.js";e();export{t as renameLinkedProject};

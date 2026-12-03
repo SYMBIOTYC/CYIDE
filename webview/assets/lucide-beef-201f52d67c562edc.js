@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-beef-1278be95bd16ca58.js";e();export{t as default};

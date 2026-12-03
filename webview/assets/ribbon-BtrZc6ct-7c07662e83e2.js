@@ -1,0 +1,1 @@
+import{n as e,t}from"./ribbon-BtrZc6ct-151979b07cd1.js";e();export{t as default};

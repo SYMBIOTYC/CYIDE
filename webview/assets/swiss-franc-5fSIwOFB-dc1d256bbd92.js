@@ -1,0 +1,1 @@
+import{n as e,t}from"./swiss-franc-5fSIwOFB-ca46c2bce7eb.js";t();export{e as default};

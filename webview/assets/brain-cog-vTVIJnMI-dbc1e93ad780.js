@@ -1,0 +1,1 @@
+import{n as e,t}from"./brain-cog-vTVIJnMI-5496963d3336.js";t();export{e as default};

@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{n as t,t as n}from"./mic-vocal-D9sfr9Lo-ea07365525a5.js";function r(){return(r=e((()=>{t()})))()}r();export{n as default};
+//# sourceMappingURL=mic-2-BKSvEefK-a566bffb3aef.js.map

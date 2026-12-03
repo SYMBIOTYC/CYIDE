@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{JFn as t,YFn as n,bNn as r,vNn as i,xNn as a}from"./app-initial-ff0144de356c.js";import{Rz as o,fB as s}from"./app-initial-c91d744513d3.js";function c(e,t){return e&&t?.browser_session_windows_enabled===!0}var l,u;function d(){return(d=e((()=>{o(),n(),i(),l=`906678494`,u=s(t,({get:e})=>e(a,l)&&!e(r,l))})))()}export{d as n,c as r,u as t};
+//# sourceMappingURL=browser-only-2b231942860e.js.map

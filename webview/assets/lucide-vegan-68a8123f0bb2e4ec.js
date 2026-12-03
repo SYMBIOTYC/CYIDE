@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-vegan-624db97edcb76649.js";e();export{t as default};

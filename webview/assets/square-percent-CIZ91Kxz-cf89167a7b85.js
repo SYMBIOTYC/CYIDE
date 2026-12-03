@@ -1,0 +1,1 @@
+import{n as e,t}from"./square-percent-CIZ91Kxz-24a95a553a55.js";t();export{e as default};

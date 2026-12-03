@@ -1,0 +1,1 @@
+import{n as e,t}from"./ampersand-8CtGfZQB-fd5bccdeade3.js";e();export{t as default};

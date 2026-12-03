@@ -1,0 +1,1 @@
+import"./app-initial-c91d744513d3.js";import"./client-da4b7bda5e5f.js";import{a as e,s as t}from"./register-CdNvLQAA-3cce382a5ba7.js";t();export{e as r};

@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-ticket-x-80be9a47616078f4.js";e();export{t as default};

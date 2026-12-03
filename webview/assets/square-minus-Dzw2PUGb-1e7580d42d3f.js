@@ -1,0 +1,1 @@
+import{n as e,t}from"./square-minus-Dzw2PUGb-785efa31b67a.js";e();export{t as default};

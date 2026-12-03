@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{n as t,t as n}from"./square-chevron-right-DEOUVgih-eb3faa8d0b34.js";function r(){return(r=e((()=>{n()})))()}r();export{t as default};
+//# sourceMappingURL=chevron-right-square-Cu7jTeJN-ac54f96985b0.js.map

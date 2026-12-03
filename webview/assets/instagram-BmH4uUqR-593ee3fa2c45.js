@@ -1,0 +1,1 @@
+import{n as e,t}from"./instagram-BmH4uUqR-43682d9e18c8.js";t();export{e as default};

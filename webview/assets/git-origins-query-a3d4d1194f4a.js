@@ -1,0 +1,1 @@
+import{IZt as e,LZt as t}from"./app-initial-ff0144de356c.js";t();export{e as gitOriginsQuery$};

@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-layout-template-73075dd37ac04069.js";e();export{t as default};

@@ -1,0 +1,1 @@
+import{XSn as e,YSn as t}from"./app-initial-ff0144de356c.js";import"./app-initial-c91d744513d3.js";e();export{t as LoadingPage};

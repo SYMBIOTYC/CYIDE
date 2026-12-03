@@ -1,0 +1,1 @@
+import{Cut as e,Sut as t}from"./app-initial-ff0144de356c.js";t();export{e as preparePageRead};

@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{Vl as t,sf as n}from"./app-initial-c91d744513d3.js";async function r(e,t){let r=e===n.MARKDOWN?t:`${e}\0${t}`,i=await crypto.subtle.digest(`SHA-256`,new TextEncoder().encode(r));return Array.from(new Uint8Array(i),e=>e.toString(16).padStart(2,`0`)).join(``)}function i(){return(i=e((()=>{t()})))()}export{i as n,r as t};
+//# sourceMappingURL=block-hash-1fb8727f1f1a.js.map

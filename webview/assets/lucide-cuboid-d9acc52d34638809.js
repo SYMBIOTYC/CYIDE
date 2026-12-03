@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-cuboid-5c83015b323bc82d.js";e();export{t as default};

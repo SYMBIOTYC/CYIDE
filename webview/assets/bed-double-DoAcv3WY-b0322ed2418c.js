@@ -1,0 +1,1 @@
+import{n as e,t}from"./bed-double-DoAcv3WY-d47f9716ed10.js";t();export{e as default};

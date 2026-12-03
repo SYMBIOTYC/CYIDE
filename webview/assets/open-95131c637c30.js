@@ -1,0 +1,1 @@
+import{act as e,cct as t,dct as n,ict as r,lct as i,sct as a,tct as o,uct as s}from"./app-initial-ff0144de356c.js";o();export{r as adoptCreatedSpacePageTab,e as getOpenSpacePageTab,a as navigateSpacePageTab,t as openSpacePageResource,i as openSpacePageSidePanelTab,s as restoreSpacePageSidePanelTab,n as spacePageTabType};

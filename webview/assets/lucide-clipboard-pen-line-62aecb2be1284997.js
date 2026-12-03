@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-clipboard-pen-line-4bcf9019fa0d79f8.js";e();export{t as default};

@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-contact-round-43e0bc71642ac0a4.js";e();export{t as default};

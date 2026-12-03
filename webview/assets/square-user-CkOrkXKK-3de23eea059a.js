@@ -1,0 +1,1 @@
+import{n as e,t}from"./square-user-CkOrkXKK-bf75af6f1937.js";e();export{t as default};

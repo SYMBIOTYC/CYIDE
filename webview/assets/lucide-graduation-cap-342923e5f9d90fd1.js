@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-graduation-cap-16ee6386fa2c146a.js";e();export{t as default};

@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-delete-ca4e4da87ec602f6.js";e();export{t as default};

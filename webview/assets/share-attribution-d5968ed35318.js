@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{Wy as t,nb as n}from"./app-initial-7b25c30b1288.js";import{c as r,f as i,l as a,o,p as s,r as c}from"./intent-69c8787a62a7.js";function l(e,n){let r=o(n);return r==null||!i(e,r)?!1:(a(e,r,t.CHATGPT_SHARE_FLOW_ACTION_FIRST_MESSAGE_SENT),!0)}function u(){return(u=e((()=>{n(),r(),s(),c()})))()}u();export{l as logBusinessProfileShareFirstMessage};
+//# sourceMappingURL=share-attribution-d5968ed35318.js.map

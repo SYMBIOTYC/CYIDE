@@ -1,0 +1,1 @@
+import{n as e,t}from"./square-arrow-out-up-right-BrY99Teo-419729695f4b.js";e();export{t as default};

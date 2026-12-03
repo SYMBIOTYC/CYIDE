@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-badge-russian-ruble-1dad9060ed0e67ae.js";e();export{t as default};

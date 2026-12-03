@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-square-asterisk-1f9ff87ae68515b3.js";e();export{t as default};

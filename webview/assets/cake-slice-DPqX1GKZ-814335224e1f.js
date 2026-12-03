@@ -1,0 +1,1 @@
+import{n as e,t}from"./cake-slice-DPqX1GKZ-39b48168e7b9.js";e();export{t as default};

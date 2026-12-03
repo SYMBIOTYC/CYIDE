@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-school-d644f2389f33de9d.js";e();export{t as default};

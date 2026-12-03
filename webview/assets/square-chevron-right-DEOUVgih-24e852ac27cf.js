@@ -1,0 +1,1 @@
+import{n as e,t}from"./square-chevron-right-DEOUVgih-eb3faa8d0b34.js";t();export{e as default};

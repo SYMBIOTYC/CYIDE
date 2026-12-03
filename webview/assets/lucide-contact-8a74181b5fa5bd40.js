@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-contact-333f0248180e21f4.js";e();export{t as default};

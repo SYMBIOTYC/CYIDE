@@ -1,0 +1,1 @@
+import{n as e,t}from"./slice-CLvrgXyq-72e50a1d46c5.js";e();export{t as default};

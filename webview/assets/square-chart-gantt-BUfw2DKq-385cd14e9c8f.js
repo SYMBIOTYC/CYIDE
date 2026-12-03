@@ -1,0 +1,1 @@
+import{n as e,t}from"./square-chart-gantt-BUfw2DKq-8e6d1647ae4f.js";e();export{t as default};

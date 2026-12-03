@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-ice-cream-bowl-71534eeaf284e98a.js";e();export{t as default};

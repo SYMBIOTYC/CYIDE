@@ -1,0 +1,1 @@
+import{n as e,t}from"./receipt-swiss-franc-BldoLP3b-b3aa7edb55e8.js";t();export{e as default};

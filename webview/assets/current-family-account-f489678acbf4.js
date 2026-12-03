@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{Mwt as t,Nwt as n}from"./app-initial-ff0144de356c.js";import{Xfn as r,Yfn as i,_fn as a}from"./app-initial-785e0b93ac53.js";function o(e,n,a=`personal`){if(a===`workspace`)return e.get(i)===n.accountId&&e.get(r)===n.userId;let o=e.get(t);return o.status===`allowed`&&o.userId===n.userId&&o.accountId===n.accountId}function s(){return(s=e((()=>{a(),n()})))()}export{o as n,s as t};
+//# sourceMappingURL=current-family-account-f489678acbf4.js.map

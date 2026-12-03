@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-truck-550149b4653ac1fc.js";e();export{t as default};

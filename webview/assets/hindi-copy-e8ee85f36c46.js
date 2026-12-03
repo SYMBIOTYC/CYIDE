@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{QEn as t,qEn as n}from"./app-initial-ff0144de356c.js";import{Ccn as r,wcn as i}from"./app-initial-785e0b93ac53.js";import{Mz as a,Sz as o,hrt as s}from"./app-initial-c91d744513d3.js";function c(e){(0,l.c)(4);let{parameter:n,children:r}=e,{locale:o}=a(),{authMethod:s,isLoading:c}=i();return t(),r}var l;function u(){return(u=e((()=>{l=s(),o(),r(),n()})))()}export{u as n,c as t};
+//# sourceMappingURL=hindi-copy-e8ee85f36c46.js.map

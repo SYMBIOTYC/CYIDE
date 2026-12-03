@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-mailbox-546936967b38f1ea.js";e();export{t as default};

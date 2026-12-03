@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{JFn as t,YFn as n}from"./app-initial-ff0144de356c.js";import{Yfn as r,_fn as i,dfn as a}from"./app-initial-785e0b93ac53.js";import{Rz as o,aB as s}from"./app-initial-c91d744513d3.js";var c;function l(){return(l=e((()=>{o(),i(),n(),c=s(t,({get:e})=>({queryKey:[`dot-local-record-consent`,e(r),e(a)],enabled:!1,staleTime:6e4,retry:!1,queryFn:async()=>null}))})))()}export{c as n,l as t};
+//# sourceMappingURL=record-consent-query-efc6a941b5a2.js.map

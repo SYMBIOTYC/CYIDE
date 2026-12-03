@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-telescope-12fa31a0420e0b83.js";e();export{t as default};

@@ -1,0 +1,1 @@
+import{n as e,t}from"./tablet-smartphone-Ckey15RK-4299ca2e6b41.js";e();export{t as default};

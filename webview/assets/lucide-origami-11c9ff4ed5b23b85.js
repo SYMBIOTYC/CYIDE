@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-origami-b0d6a10a91e29c63.js";e();export{t as default};

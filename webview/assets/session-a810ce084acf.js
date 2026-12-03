@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{Bdt as t,qdt as n}from"./app-initial-ff0144de356c.js";import{Xfn as r,Yfn as i,_fn as a,pfn as o}from"./app-initial-785e0b93ac53.js";function s(e,t,a){return e.get(o).status===`allowed`&&e.get(i)===t&&e.get(r)===a&&e.get(n)}function c(){return(c=e((()=>{a(),t()})))()}export{s as n,c as t};
+//# sourceMappingURL=session-a810ce084acf.js.map

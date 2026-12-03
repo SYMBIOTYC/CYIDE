@@ -1,0 +1,1 @@
+import{n as e,t}from"./table-properties-D68AOvC9-42b6b09f044f.js";t();export{e as default};

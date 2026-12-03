@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-phone-outgoing-7c713aa0c9b4695c.js";e();export{t as default};

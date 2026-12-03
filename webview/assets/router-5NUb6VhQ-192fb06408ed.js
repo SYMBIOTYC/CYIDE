@@ -1,0 +1,1 @@
+import{n as e,t}from"./router-5NUb6VhQ-afda1eec7c58.js";e();export{t as default};

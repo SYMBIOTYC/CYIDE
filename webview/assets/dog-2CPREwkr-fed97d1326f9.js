@@ -1,0 +1,1 @@
+import{n as e,t}from"./dog-2CPREwkr-d7bab511609f.js";t();export{e as default};

@@ -1,0 +1,1 @@
+import{n as e,t}from"./mail-x-BjG7DCGC-d8ea6d8ee036.js";t();export{e as default};

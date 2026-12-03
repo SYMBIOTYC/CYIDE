@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-shield-minus-2aba0ac03f6bf2a2.js";e();export{t as default};

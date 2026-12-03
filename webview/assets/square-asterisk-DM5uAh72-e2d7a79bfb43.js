@@ -1,0 +1,1 @@
+import{n as e,t}from"./square-asterisk-DM5uAh72-3023aab19be3.js";e();export{t as default};

@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-shield-ban-2036e613504d762a.js";e();export{t as default};

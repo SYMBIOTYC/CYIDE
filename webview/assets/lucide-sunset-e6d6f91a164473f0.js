@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-sunset-f3992a445175df43.js";e();export{t as default};

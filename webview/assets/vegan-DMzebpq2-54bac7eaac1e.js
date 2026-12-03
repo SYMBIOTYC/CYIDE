@@ -1,0 +1,1 @@
+import{n as e,t}from"./vegan-DMzebpq2-1c66e9369d9c.js";t();export{e as default};

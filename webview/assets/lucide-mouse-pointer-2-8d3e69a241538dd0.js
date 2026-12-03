@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-mouse-pointer-2-e50e7bb4aed8f2e3.js";e();export{t as default};

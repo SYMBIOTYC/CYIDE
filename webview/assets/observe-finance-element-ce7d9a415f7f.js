@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{jPn as t}from"./app-initial-ff0144de356c.js";import{_fn as n}from"./app-initial-785e0b93ac53.js";import{r}from"./finance-funnel-194ea1c01a51.js";function i(e,t,n,r=.5){}function a(){return(a=e((()=>{n(),t(),r()})))()}export{i as n,a as t};
+//# sourceMappingURL=observe-finance-element-ce7d9a415f7f.js.map

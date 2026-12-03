@@ -1,0 +1,1 @@
+import{n as e,t}from"./align-center-vertical-CneolBIO-59e4574e6cf9.js";t();export{e as default};

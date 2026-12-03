@@ -1,0 +1,1 @@
+import{n as e,t}from"./fold-vertical-BX05a0lc-e20a9e0aa9f0.js";t();export{e as default};

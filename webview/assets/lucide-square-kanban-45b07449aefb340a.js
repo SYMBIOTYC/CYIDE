@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-square-kanban-b40d32cbf7c10acb.js";e();export{t as default};

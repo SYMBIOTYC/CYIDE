@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-pentagon-e561922350cc5149.js";e();export{t as default};

@@ -1,0 +1,1 @@
+import{n as e,t}from"./bold-CDc5tuKP-3465382a9040.js";e();export{t as default};

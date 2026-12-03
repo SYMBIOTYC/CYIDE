@@ -1,0 +1,1 @@
+import"./app-initial-ff0144de356c.js";import"./app-initial-785e0b93ac53.js";import"./app-initial-c91d744513d3.js";import{a as e,n as t}from"./uploaded-file-attachments-1a918fc885a0.js";t();export{e as uploadFileAttachment};

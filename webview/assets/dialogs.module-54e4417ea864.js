@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";var t,n,r,i,a,o,s,c,l,u;function d(){return(d=e((()=>{t=`_compactSheet_o1bfp_2`,n=`_settings_o1bfp_2`,r=`_apps_o1bfp_2`,i=`_settingsBody_o1bfp_2`,a=`_settingsHeader_o1bfp_2`,o=`_settingsContent_o1bfp_2`,s=`_settingsTitle_o1bfp_2`,c=`_browseApps_o1bfp_2`,l=`_appGroup_o1bfp_2`,u={compactSheet:t,settings:n,apps:r,settingsBody:i,settingsHeader:a,settingsContent:o,settingsTitle:s,browseApps:c,appGroup:l}})))()}export{d as n,u as t};
+//# sourceMappingURL=dialogs.module-54e4417ea864.js.map

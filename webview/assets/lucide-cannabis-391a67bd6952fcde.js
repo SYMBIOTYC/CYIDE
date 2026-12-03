@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-cannabis-a920fb882bb8000f.js";e();export{t as default};

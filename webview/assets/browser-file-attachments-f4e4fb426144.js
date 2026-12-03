@@ -1,0 +1,1 @@
+import"./app-initial-c91d744513d3.js";import{a as e,t}from"./browser-file-attachments-8b487ed6cf36.js";e();export{t as createBrowserFileAttachmentDescriptors};

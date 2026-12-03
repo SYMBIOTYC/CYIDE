@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-spell-check-2-48c37926a6b663e8.js";e();export{t as default};

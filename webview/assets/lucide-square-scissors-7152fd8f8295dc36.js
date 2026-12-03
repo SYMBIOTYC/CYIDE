@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-square-scissors-50aec6633408d88d.js";e();export{t as default};

@@ -1,0 +1,1 @@
+import"./app-initial-c91d744513d3.js";import{n as e,t}from"./artifact-tab-content-shell-36a1c8474c18.js";e();export{t as ArtifactTabContentShell};

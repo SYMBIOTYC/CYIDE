@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{fSn as t,fwn as n,pSn as r,rwn as i}from"./app-initial-ff0144de356c.js";import{G1t as a,V1t as o}from"./app-initial-785e0b93ac53.js";import{Rz as s,vB as c}from"./app-initial-c91d744513d3.js";function l(e,n){return e.get(a.tabById$,t.GOAL)?.dndId===n}function u(e,n){a.updateTabState(e,t.GOAL,n)}var d,f;function p(){return(p=e((()=>{s(),o(),n(),r(),d=c(i,!1),f=c(i,null)})))()}export{u as a,d as i,l as n,f as r,p as t};
+//# sourceMappingURL=thread-goal-side-panel-state-ad1e761dae16.js.map

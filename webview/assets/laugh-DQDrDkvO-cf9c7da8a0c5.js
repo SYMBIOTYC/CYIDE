@@ -1,0 +1,1 @@
+import{n as e,t}from"./laugh-DQDrDkvO-e3aae000f87f.js";e();export{t as default};

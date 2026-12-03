@@ -1,0 +1,1 @@
+import{n as e,t}from"./arrow-left-yaQH1sff-63e7c4a2ea02.js";t();export{e as default};

@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-ticket-percent-78925b8e328f6698.js";e();export{t as default};

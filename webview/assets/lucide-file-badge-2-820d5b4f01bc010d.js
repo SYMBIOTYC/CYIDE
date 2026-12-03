@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-file-badge-2-1f50a39314788242.js";e();export{t as default};

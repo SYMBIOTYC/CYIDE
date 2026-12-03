@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-ribbon-82d931bb6dce62cc.js";e();export{t as default};

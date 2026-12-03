@@ -1,0 +1,1 @@
+import{n as e,t}from"./fish-symbol-l2sff6Dw-2ad39a04a8ae.js";t();export{e as default};

@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-folder-kanban-f4547e602657cd94.js";e();export{t as default};

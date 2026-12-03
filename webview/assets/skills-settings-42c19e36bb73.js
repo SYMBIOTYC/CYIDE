@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{Ac as t,kc as n}from"./app-initial-ff0144de356c.js";import{R6 as r,hrt as i}from"./app-initial-c91d744513d3.js";import{n as a,t as o}from"./skills-page-d7d52eebe409.js";function s(){let e=(0,c.c)(1),t;return e[0]===Symbol.for(`react.memo_cache_sentinel`)?(t=(0,l.jsx)(n,{children:(0,l.jsx)(o,{})}),e[0]=t):t=e[0],t}var c,l;function u(){return(u=e((()=>{c=i(),a(),t(),l=r()})))()}u();export{s as SkillsSettings};
+//# sourceMappingURL=skills-settings-42c19e36bb73.js.map

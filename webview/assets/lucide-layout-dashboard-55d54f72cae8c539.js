@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-layout-dashboard-61fd925248e4ddf8.js";e();export{t as default};

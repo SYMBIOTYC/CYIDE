@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-badge-japanese-yen-fd0c5dc40b8a6759.js";e();export{t as default};

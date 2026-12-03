@@ -1,0 +1,1 @@
+import{n as e,t}from"./square-divide-GNb9aAMR-b82bb60d9a50.js";t();export{e as default};

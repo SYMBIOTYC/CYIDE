@@ -1,0 +1,1 @@
+import{n as e,t}from"./hospital-D4FFlmzH-7ca29dcd5419.js";t();export{e as default};

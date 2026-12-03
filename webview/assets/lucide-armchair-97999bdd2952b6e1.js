@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-armchair-91eee1d37c572121.js";e();export{t as default};

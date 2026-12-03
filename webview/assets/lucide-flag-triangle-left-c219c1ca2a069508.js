@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-flag-triangle-left-ae5a02640e73935b.js";e();export{t as default};

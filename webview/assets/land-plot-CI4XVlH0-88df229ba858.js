@@ -1,0 +1,1 @@
+import{n as e,t}from"./land-plot-CI4XVlH0-597cce9371e7.js";e();export{t as default};

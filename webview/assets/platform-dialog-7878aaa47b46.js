@@ -1,0 +1,1 @@
+import"./app-initial-c91d744513d3.js";import{n as e,t}from"./platform-dialog-36a9ceca09a5.js";e();export{t as SubscriptionPlatformDialog};

@@ -1,0 +1,1 @@
+import{n as e,t}from"./trophy-Bv3dUGNF-40081f7b54d6.js";t();export{e as default};

@@ -1,0 +1,1 @@
+import"./app-initial-c91d744513d3.js";import{n as e,t}from"./plugins-settings-cf808093e4da.js";e();export{t as PluginsSettings};

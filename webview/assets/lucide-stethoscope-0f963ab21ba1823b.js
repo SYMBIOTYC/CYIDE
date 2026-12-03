@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-stethoscope-c7c3a9ae2d302509.js";e();export{t as default};

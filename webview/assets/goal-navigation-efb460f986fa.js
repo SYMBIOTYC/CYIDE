@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{Ehn as t,Shn as n,csn as r,ssn as i}from"./app-initial-785e0b93ac53.js";import{n as a,t as o}from"./task-unread-8d2a57cc526b.js";function s(e,t){let i=o(e);return!r(e)||!i?null:{to:n(i),state:{sidebarArea:`scheduled`,sidebarAutomationId:e.automation.id,sidebarAutomationSource:`cloud`,sidebarAutomationAccountId:t,openGoalPlan:!0,navigationSource:`scheduled_page`}}}function c(){return(c=e((()=>{t(),i(),a()})))()}export{c as n,s as t};
+//# sourceMappingURL=goal-navigation-efb460f986fa.js.map

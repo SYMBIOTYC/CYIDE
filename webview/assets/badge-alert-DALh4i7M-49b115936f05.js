@@ -1,0 +1,1 @@
+import{n as e,t}from"./badge-alert-DALh4i7M-7e989192979f.js";t();export{e as default};

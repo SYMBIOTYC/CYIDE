@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-dna-586362d7a6023ce8.js";e();export{t as default};

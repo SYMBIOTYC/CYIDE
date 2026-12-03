@@ -1,0 +1,1 @@
+import{n as e,t}from"./scaling-CPe5Mlf3-87593394c244.js";t();export{e as default};

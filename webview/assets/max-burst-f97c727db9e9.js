@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{R6 as t,hrt as n}from"./app-initial-c91d744513d3.js";import{n as r,t as i}from"./effects.module-8c7ecc928cf7.js";function a(){let e=(0,s.c)(1),t;return e[0]===Symbol.for(`react.memo_cache_sentinel`)?(t=(0,c.jsx)(`span`,{"aria-hidden":!0,className:i.Burst,children:Array.from({length:16},o)}),e[0]=t):t=e[0],t}function o(e,t){return(0,c.jsx)(`span`,{},t)}var s,c;function l(){return(l=e((()=>{s=n(),r(),c=t()})))()}l();export{a as ModelPickerPowerSliderMaxBurst};
+//# sourceMappingURL=max-burst-f97c727db9e9.js.map

@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{dOn as t,fOn as n}from"./app-initial-ff0144de356c.js";import{Zrn as r,qrn as i}from"./app-initial-785e0b93ac53.js";import{AA as a,jA as o}from"./app-initial-7b25c30b1288.js";function s(e,t){if(!e.get(n))return;let r=e.get(i);if(r!=null)return{productExperience:r===`chat`?a.CHATGPT_PRODUCT_EXPERIENCE_CHAT:a.CHATGPT_PRODUCT_EXPERIENCE_WORK,surface:t}}function c(){return(c=e((()=>{o(),r(),t()})))()}export{c as n,s as t};
+//# sourceMappingURL=plugin-marketplace-context-87f468843ac5.js.map

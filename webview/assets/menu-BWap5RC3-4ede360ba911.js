@@ -1,0 +1,1 @@
+import{n as e,t}from"./menu-BWap5RC3-94587bf2d3c7.js";t();export{e as default};

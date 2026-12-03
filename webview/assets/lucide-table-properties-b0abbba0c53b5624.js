@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-table-properties-762097caf5e8c290.js";e();export{t as default};

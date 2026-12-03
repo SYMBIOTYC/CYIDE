@@ -1,0 +1,1 @@
+import{n as e,t}from"./hotel-CUPeWT4K-cbd83f3f383a.js";e();export{t as default};

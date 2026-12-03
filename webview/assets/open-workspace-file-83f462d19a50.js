@@ -1,0 +1,1 @@
+import{go as e,ho as t}from"./app-initial-9ea7816ca94e.js";t();export{e as openWorkspaceFile};

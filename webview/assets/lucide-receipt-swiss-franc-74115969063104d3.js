@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-receipt-swiss-franc-868a9fc7929e53d5.js";e();export{t as default};

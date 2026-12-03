@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{Gvn as t,Rvn as n,Uvn as r,kvn as i}from"./app-initial-ff0144de356c.js";function a(e,t){let n=e.query.getData(i,t.dotId);return n!=null&&n.service_account_account_user_id===t.serviceAccountId&&r(n)}function o(e,t){if(!a(e,t))throw new DOMException(`Dot access changed`,`AbortError`)}function s(){return(s=e((()=>{t(),n()})))()}export{s as n,a as r,o as t};
+//# sourceMappingURL=shared-dot-plugin-target-b98a685e8699.js.map

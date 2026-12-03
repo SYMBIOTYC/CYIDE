@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{JFn as t,YFn as n,fFn as r,pFn as i}from"./app-initial-ff0144de356c.js";import{Rz as a,gB as o}from"./app-initial-c91d744513d3.js";import{n as s,t as c}from"./profile-f54001abbdc7.js";function l(){return c.initialize(r?.browserHost)}function u(){return(u=e((()=>{a(),i(),n(),s(),o(t,c.getSnapshot,({set:e})=>c.subscribe(()=>e(c.getSnapshot())))})))()}u();export{l as initializeBrowserExtensionProfile};
+//# sourceMappingURL=profile-state-facf2c9a1e2e.js.map

@@ -1,0 +1,1 @@
+import{n as e,t}from"./battery-l-x5yTtU-8d7f5bedfa02.js";t();export{e as default};

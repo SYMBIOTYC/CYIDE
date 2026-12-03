@@ -1,0 +1,3 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./index.umd-db3beabae13e.js","./rolldown-runtime-428824ca0286.js"])))=>i.map(i=>d[i]);
+import{n as e,o as t}from"./rolldown-runtime-428824ca0286.js";import{IAn as n,LAn as r}from"./app-initial-785e0b93ac53.js";import{B2 as i,K2 as a,U2 as o}from"./app-initial-c91d744513d3.js";function s(e){return i(this,void 0,void 0,function(){var r;return o(this,function(i){switch(i.label){case 0:return[4,n(()=>import(`./index.umd-db3beabae13e.js`).then(e=>t(e.default)),__vite__mapDeps([0,1]),import.meta.url)];case 1:return r=i.sent(),e._plugins=r,[2]}})})}function c(){return(c=e((()=>{a(),r()})))()}c();export{s as loadLegacyVideoPlugins};
+//# sourceMappingURL=legacy-video-plugins-fb4a7479fb7e.js.map

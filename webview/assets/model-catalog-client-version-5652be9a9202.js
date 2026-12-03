@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";function t(){return`0.173.0-alpha.4.1`}function n(){return(n=e((()=>{})))()}export{n,t};
+//# sourceMappingURL=model-catalog-client-version-5652be9a9202.js.map

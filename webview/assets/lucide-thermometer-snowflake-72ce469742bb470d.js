@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-thermometer-snowflake-a8754ac25c432617.js";e();export{t as default};

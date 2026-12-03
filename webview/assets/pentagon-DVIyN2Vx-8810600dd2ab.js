@@ -1,0 +1,1 @@
+import{n as e,t}from"./pentagon-DVIyN2Vx-c1a313406e17.js";t();export{e as default};

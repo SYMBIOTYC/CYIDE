@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{Ccn as t,IT as n,RT as r,wcn as i}from"./app-initial-785e0b93ac53.js";import{QR as a,R6 as o,UR as s,hrt as c}from"./app-initial-c91d744513d3.js";function l(){let e=(0,u.c)(2),{authMethod:t}=i(),r;return e[0]===t?r=e[1]:(r=t?(0,d.jsx)(n,{}):(0,d.jsx)(`main`,{className:`h-full bg-surface`,children:(0,d.jsx)(s,{})}),e[0]=t,e[1]=r),r}var u,d;function f(){return(f=e((()=>{u=c(),a(),r(),t(),d=o()})))()}f();export{l as TrustedContactLinkLayout};
+//# sourceMappingURL=link-layout-71f617418ea2.js.map

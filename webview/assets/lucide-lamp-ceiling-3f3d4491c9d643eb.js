@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-lamp-ceiling-829e52e5a06d8d1a.js";e();export{t as default};

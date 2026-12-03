@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{n as t,t as n}from"./square-equal-CQ__jn5u-1865b8ee028e.js";function r(){return(r=e((()=>{n()})))()}r();export{t as default};
+//# sourceMappingURL=equal-square-DvERbSlX-1903bb0e6fa1.js.map

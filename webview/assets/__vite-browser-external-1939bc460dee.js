@@ -1,0 +1,1 @@
+import{y4t as e}from"./app-initial-785e0b93ac53.js";export default e();

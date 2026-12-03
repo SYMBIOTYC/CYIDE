@@ -1,0 +1,1 @@
+import"./app-initial-ff0144de356c.js";import"./app-initial-c91d744513d3.js";import{n as e,r as t}from"./native-api-239df1c6b605.js";t();export{e as createNativeMessagingApi};

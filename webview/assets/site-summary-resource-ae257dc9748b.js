@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{JBt as t,YBt as n}from"./app-initial-785e0b93ac53.js";function r(e,n){let r=t(n??void 0)??e.url??n;return r==null?null:{...e,url:r}}function i(){return(i=e((()=>{n()})))()}export{i as n,r as t};
+//# sourceMappingURL=site-summary-resource-ae257dc9748b.js.map

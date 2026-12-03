@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{W9 as t,Y5 as n,ett as r}from"./app-initial-c91d744513d3.js";function i(e){let t=a.safeParse(e);return t.success?t.data.navigationSource:void 0}var a;function o(){return(o=e((()=>{n(),a=r({navigationSource:t([`scheduled_page`,`notification`,`conversation`,`conversation_sidebar`,`editor`,`space_schedules_panel`])})})))()}export{o as n,i as t};
+//# sourceMappingURL=navigation-source-c761498b1975.js.map

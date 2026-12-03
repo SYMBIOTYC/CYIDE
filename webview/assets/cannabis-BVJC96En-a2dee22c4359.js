@@ -1,0 +1,1 @@
+import{n as e,t}from"./cannabis-BVJC96En-f4629bbc93a3.js";t();export{e as default};

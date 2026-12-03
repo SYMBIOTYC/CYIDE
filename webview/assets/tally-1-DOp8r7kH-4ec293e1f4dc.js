@@ -1,0 +1,1 @@
+import{n as e,t}from"./tally-1-DOp8r7kH-c5e4fda13ad1.js";t();export{e as default};

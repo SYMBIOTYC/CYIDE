@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-flask-round-d59688d5b725b0ea.js";e();export{t as default};

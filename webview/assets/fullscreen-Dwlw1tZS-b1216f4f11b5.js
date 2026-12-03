@@ -1,0 +1,1 @@
+import{n as e,t}from"./fullscreen-Dwlw1tZS-3f0dc5ef47ac.js";t();export{e as default};

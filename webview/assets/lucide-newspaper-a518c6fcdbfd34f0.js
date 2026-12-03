@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-newspaper-2bbe4bfc0401770e.js";e();export{t as default};

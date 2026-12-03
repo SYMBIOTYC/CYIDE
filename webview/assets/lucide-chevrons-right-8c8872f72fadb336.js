@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{n as t,t as n}from"./lucide-createLucideIcon-8b908632d6bed966.js";var r;function i(){return(i=e((()=>{t(),r=n(`ChevronsRight`,[[`path`,{d:`m6 17 5-5-5-5`,key:`xnjwq`}],[`path`,{d:`m13 17 5-5-5-5`,key:`17xmmf`}]])})))()}export{i as n,r as t};
+//# sourceMappingURL=lucide-chevrons-right-8c8872f72fadb336.js.map

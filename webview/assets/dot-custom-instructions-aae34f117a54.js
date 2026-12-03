@@ -1,0 +1,1 @@
+import"./app-initial-c91d744513d3.js";import{r as e,t}from"./dot-custom-instructions-18f30f87491e.js";e();export{t as DotCustomInstructions};

@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-bed-double-fb9f0e91e18cab25.js";e();export{t as default};

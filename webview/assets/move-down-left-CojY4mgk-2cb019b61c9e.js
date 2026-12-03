@@ -1,0 +1,1 @@
+import{n as e,t}from"./move-down-left-CojY4mgk-f548659d30ce.js";t();export{e as default};

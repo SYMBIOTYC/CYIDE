@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{eT as t,oT as n,rT as r,tT as i}from"./app-initial-785e0b93ac53.js";function a(e,t){return i(e,{Escape:n},`fallback`);function n(n){return n.defaultPrevented||n.isComposing||e.composing||n.keyCode===229||r.getState(e.state)?.active===!0?!1:(n.preventDefault(),n.repeat||t(),!0)}}function o(){return(o=e((()=>{n(),t()})))()}export{a as n,o as t};
+//# sourceMappingURL=cancel-on-escape-76c58f55ed07.js.map

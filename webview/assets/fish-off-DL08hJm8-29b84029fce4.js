@@ -1,0 +1,1 @@
+import{n as e,t}from"./fish-off-DL08hJm8-7ff091de56e1.js";e();export{t as default};

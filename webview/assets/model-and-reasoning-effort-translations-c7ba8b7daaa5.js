@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{FS as t,IS as n}from"./app-initial-785e0b93ac53.js";import{Dz as r,R6 as i,Sz as a,hrt as o}from"./app-initial-c91d744513d3.js";function s(e){let t=(0,c.c)(2),{effort:i}=e,a=n[i],o;return t[0]===a?o=t[1]:(o=(0,l.jsx)(r,{...a}),t[0]=a,t[1]=o),o}var c,l;function u(){return(u=e((()=>{c=o(),a(),t(),l=i()})))()}export{u as n,s as t};
+//# sourceMappingURL=model-and-reasoning-effort-translations-c7ba8b7daaa5.js.map

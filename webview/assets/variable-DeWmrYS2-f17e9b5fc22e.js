@@ -1,0 +1,1 @@
+import{n as e,t}from"./variable-DeWmrYS2-87964c1f4faa.js";t();export{e as default};

@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-tally-2-c1478a5c1e1f701e.js";e();export{t as default};

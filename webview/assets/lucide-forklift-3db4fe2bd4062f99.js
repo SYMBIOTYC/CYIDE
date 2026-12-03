@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-forklift-44029cc59faeb19b.js";e();export{t as default};

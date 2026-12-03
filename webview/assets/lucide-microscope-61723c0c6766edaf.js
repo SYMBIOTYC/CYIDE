@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-microscope-2301d6b89fbcab1d.js";e();export{t as default};

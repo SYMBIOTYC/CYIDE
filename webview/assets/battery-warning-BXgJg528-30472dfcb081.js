@@ -1,0 +1,1 @@
+import{n as e,t}from"./battery-warning-BXgJg528-9df68d9b01f5.js";e();export{t as default};

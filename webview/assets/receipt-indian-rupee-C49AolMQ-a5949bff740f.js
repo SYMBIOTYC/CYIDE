@@ -1,0 +1,1 @@
+import{n as e,t}from"./receipt-indian-rupee-C49AolMQ-e4f24f1648d2.js";t();export{e as default};

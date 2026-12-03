@@ -1,0 +1,1 @@
+import{n as e,t}from"./square-split-vertical-DONxb2tL-2d8129416ccb.js";e();export{t as default};

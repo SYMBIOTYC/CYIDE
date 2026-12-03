@@ -1,0 +1,1 @@
+import{SMn as e}from"./app-initial-ff0144de356c.js";import{fun as t,pun as n}from"./app-initial-785e0b93ac53.js";n();export{e as Request,t as getChatGptRequestProfile};

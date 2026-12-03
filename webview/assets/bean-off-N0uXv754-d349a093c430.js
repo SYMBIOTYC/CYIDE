@@ -1,0 +1,1 @@
+import{n as e,t}from"./bean-off-N0uXv754-22f12b3f0368.js";e();export{t as default};

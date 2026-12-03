@@ -1,0 +1,1 @@
+import{n as e,t}from"./tickets-Bir11CUm-1e6c49428b37.js";e();export{t as default};

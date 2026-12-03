@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{n as t,t as n}from"./utensils-crossed-B-8Wkxb6-993c3ca522e4.js";function r(){return(r=e((()=>{n()})))()}r();export{t as default};
+//# sourceMappingURL=fork-knife-crossed-MVdcePF_-6c541465d114.js.map

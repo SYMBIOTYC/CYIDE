@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-handshake-bec2140ff54e7946.js";e();export{t as default};

@@ -1,0 +1,1 @@
+import{n as e,t}from"./university-CGcuRLsz-da9156ce6bba.js";e();export{t as default};

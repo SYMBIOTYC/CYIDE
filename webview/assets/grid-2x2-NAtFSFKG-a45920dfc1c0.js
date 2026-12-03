@@ -1,0 +1,1 @@
+import{n as e,t}from"./grid-2x2-NAtFSFKG-e39ba54e729d.js";e();export{t as default};

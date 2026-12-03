@@ -1,0 +1,1 @@
+import{n as e,t}from"./dice-6-C1wcWkU4-c5ee17fc9538.js";t();export{e as default};

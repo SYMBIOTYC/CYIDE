@@ -1,0 +1,1 @@
+import{n as e,t}from"./clipboard-copy-DA4nIrUM-399fb48d10bb.js";e();export{t as default};

@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-ticket-slash-30b25656cbb91b48.js";e();export{t as default};

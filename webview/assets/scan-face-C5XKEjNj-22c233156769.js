@@ -1,0 +1,1 @@
+import{n as e,t}from"./scan-face-C5XKEjNj-c302074e4a28.js";e();export{t as default};

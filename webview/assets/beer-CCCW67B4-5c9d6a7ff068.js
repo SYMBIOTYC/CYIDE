@@ -1,0 +1,1 @@
+import{n as e,t}from"./beer-CCCW67B4-ed5ab23899e9.js";t();export{e as default};

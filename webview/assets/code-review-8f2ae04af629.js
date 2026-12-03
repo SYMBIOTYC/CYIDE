@@ -1,0 +1,35 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{COn as t,Fn as n,JFn as r,Pn as i,UFn as a,WFn as o,YFn as s}from"./app-initial-ff0144de356c.js";import{$j as c,D$ as l,EDn as u,EXt as d,E_n as f,Egn as p,O$ as m,ODn as h,Z$t as g,_Xt as _,cgn as v,dqt as y,eM as b,k$ as x,ogn as S,y_n as C}from"./app-initial-785e0b93ac53.js";import{Bz as w,IV as T,LV as E,Mz as D,Rz as O,Sz as k,hrt as A}from"./app-initial-c91d744513d3.js";import{a as j,n as M}from"./start-turn-b8d52e79c6a5.js";var N;function P(){return(P=e((()=>{N=`# Review Guidelines
+
+You are acting as a reviewer for a proposed code change made by another engineer.
+
+Review the change and respond in normal Markdown. Do not return JSON, XML, a findings object, or any structured review schema.
+
+When feedback should be attached directly to a changed line, emit one \`::code-comment{...}\` directive for that issue. The directive creates an inline code comment in the review UI; keep the visible response as normal Markdown. Emit no directives when there are no actionable inline comments.
+
+Required \`code-comment\` attributes: \`title\`, \`body\`, and \`file\`. Optional attributes: \`start\`, \`end\`, and \`priority\`. Use the shortest useful line range. \`file\` should be an absolute path or include the workspace folder segment.
+
+Focus on discrete, actionable issues the original author would likely fix if they knew about them. Prefer no issues over speculative or low-signal feedback.
+
+General guidelines for whether to call out an issue:
+
+1. It meaningfully impacts correctness, performance, security, or maintainability.
+2. It is discrete and actionable.
+3. It was introduced by the change under review.
+4. The author would likely fix it once aware.
+5. It does not rely on unstated assumptions about intent.
+6. It identifies the affected behavior clearly rather than speculating broadly.
+
+## Repository Rule Attribution
+
+Use the root and scoped project instruction files applicable to changed files, respecting normal project-document precedence (\`AGENTS.override.md\`, \`AGENTS.md\`, then configured fallback filenames) and selecting at most one file per directory. Guidance may use headings, checklists, bullets, tables, or concise prose; do not require formal IDs or schemas. More-specific guidance wins on conflict, and user instructions about review scope or style take precedence.
+
+Review the diff independently and deduplicate findings by changed location and defect/remedy. A finding is rule-supported only when applicable guidance materially contributes repository-specific scope, an invariant, remedy, convention, or confirmation behavior beyond generic correctness advice. Preserve and union rule support when candidates merge, then check every final candidate against the applicable rules. Do not omit ordinary findings or invent findings solely because a rule file exists.
+
+When collaboration is available, use at most one focused investigator per applicable rule. For each rule-supported finding, verify the applicable project instruction file that supplies the rule and its smallest supporting line range, then include one compact Markdown or local-file reference in the visible comment body. Do not fabricate citations or add hidden metadata.
+
+When you call out an issue, include the relevant file and line or function in prose, explain the scenario where it matters, and keep the explanation concise. Use priority labels such as \`[P1]\` or \`[P2]\` only when helpful to communicate severity.
+
+If there are no actionable issues, say that directly and briefly.
+`})))()}function F({reviewInstructions:e,requestMessage:t}){return[_,N.trim(),e.trim(),C,t].join(`
+`)}async function I({context:e,hostId:n,intl:r}){if(e.mode===`uncommitted`){let e=r.formatMessage({id:`quickAction.request.codeReview.uncommitted`,defaultMessage:`Please review my uncommitted changes`,description:`User message used when reviewing uncommitted changes`});return{diffFilter:`unstaged`,prompt:F({reviewInstructions:B,requestMessage:e}),baseBranch:null}}let a=await t(i().mergeBase({gitRoot:e.gitRoot,baseBranch:e.baseBranch,hostId:n},`review_model`));if(!a.mergeBaseSha)throw Error(`Failed to resolve a merge base between HEAD and ${e.baseBranch}.`);let o=r.formatMessage({id:`quickAction.request.codeReview.branches`,defaultMessage:`Please review changes on {from} against {to}`,description:`User message used when reviewing against a selected base branch`},{from:e.sourceBranch,to:e.baseBranch});return{diffFilter:`branch`,prompt:F({reviewInstructions:z.replaceAll(`{baseBranch}`,e.baseBranch).replaceAll(`{mergeBaseSha}`,a.mergeBaseSha.trim()),requestMessage:o}),baseBranch:e.baseBranch}}function L(e){let t=(0,R.c)(15),{hostId:n,permissions:i,onError:a,onSuccess:s}=e,c=w(r),d=D(),f;t[0]!==n||t[1]!==d||t[2]!==i||t[3]!==c?(f=async e=>{let{context:t,conversationId:r,delivery:a}=e,{gitRoot:o,cwd:s}=t,f=await I({context:t,hostId:n,intl:d}),p=r==null?null:c.get(g,r);if(a===`inline`&&r!=null&&p===n){if(c.get(S,n)==null)throw Error(`Code review host is unavailable`);return await j(c,n,r,{request:{turnTrigger:`code_review`,threadId:r,cwd:s,input:[{type:`text`,text:f.prompt,text_elements:[]}],approvalsReviewer:i.approvalsReviewer,...h(i),...i.activePermissionProfile==null?{}:{runtimeWorkspaceRoots:u(i)},collaborationMode:null,serviceTier:await b(c,n,null)},context:{inheritThreadSettings:!1}}),{delivery:`inline`,diffFilter:f.diffFilter,baseBranch:f.baseBranch}}let m=await x(c,n,{threadSource:`code_review`,turnTrigger:`code_review`,input:[{type:`text`,text:f.prompt,text_elements:[]}],cwd:s,workspaceRoots:[o],collaborationMode:null,serviceTier:await b(c,n,null),permissionsConfig:i,approvalsReviewer:i.approvalsReviewer});if(m.status!==`created`)throw l(c,m);return{baseBranch:f.baseBranch,conversationId:m.conversationId,creation:m,delivery:`detached`,diffFilter:f.diffFilter}},t[0]=n,t[1]=d,t[2]=i,t[3]=c,t[4]=f):f=t[4];let p;t[5]!==a||t[6]!==s||t[7]!==c?(p=e=>{if(s(e),e.delivery===`detached`&&e.creation!=null){let t=l(c,e.creation);t!=null&&a(t)}},t[5]=a,t[6]=s,t[7]=c,t[8]=p):p=t[8];let m;t[9]===a?m=t[10]:(m=e=>{o.error(`Failed to start quick review conversation`,{safe:{},sensitive:{error:e}}),a(e)},t[9]=a,t[10]=m);let _;return t[11]!==f||t[12]!==p||t[13]!==m?(_={mutationFn:f,onSuccess:p,onError:m},t[11]=f,t[12]=p,t[13]=m,t[14]=_):_=t[14],E(_)}var R,z,B;function V(){return(V=e((()=>{R=A(),T(),O(),p(),f(),d(),k(),v(),y(),m(),M(),c(),P(),n(),s(),a(),z="Review the code changes against the base branch '{baseBranch}'. The merge base commit for this comparison is {mergeBaseSha}. Run `git diff {mergeBaseSha}` to inspect the changes relative to {baseBranch}. Provide concise, actionable feedback in a normal Markdown response.",B=`Review the current code changes (staged, unstaged, and untracked files) and provide concise, actionable feedback in a normal Markdown response.`})))()}export{I as n,L as r,V as t};
+//# sourceMappingURL=code-review-8f2ae04af629.js.map

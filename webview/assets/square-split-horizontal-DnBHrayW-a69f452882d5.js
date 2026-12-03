@@ -1,0 +1,1 @@
+import{n as e,t}from"./square-split-horizontal-DnBHrayW-c8300cbc51c1.js";e();export{t as default};

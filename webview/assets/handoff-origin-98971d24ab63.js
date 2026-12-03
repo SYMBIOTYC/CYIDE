@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";function t({protocol:e,host:t}){return e===`https:`&&/^(chatgpt\.com|chatgpt-staging\.com|dev-ephemeral-pr[0-9]+\.chatgpt-staging\.com)$/.test(t)}function n(e){return e}function r(){return(r=e((()=>{})))()}export{r as n,t as r,n as t};
+//# sourceMappingURL=handoff-origin-98971d24ab63.js.map

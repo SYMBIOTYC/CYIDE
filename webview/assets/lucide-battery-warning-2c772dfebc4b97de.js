@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-battery-warning-69364e7bdbf04e38.js";e();export{t as default};

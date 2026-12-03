@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-hand-581320050c204c8a.js";e();export{t as default};

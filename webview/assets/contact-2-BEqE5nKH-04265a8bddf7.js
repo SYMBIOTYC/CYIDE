@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{n as t,t as n}from"./contact-round-Du80tZ9B-12dfe9daf86f.js";function r(){return(r=e((()=>{t()})))()}r();export{n as default};
+//# sourceMappingURL=contact-2-BEqE5nKH-04265a8bddf7.js.map

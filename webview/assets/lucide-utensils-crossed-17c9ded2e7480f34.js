@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-utensils-crossed-c521d4b32573cc92.js";e();export{t as default};

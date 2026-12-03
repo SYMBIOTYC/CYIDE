@@ -1,0 +1,1 @@
+import{n as e,t}from"./folder-output-Bs0FXRdg-881c5c13dc81.js";e();export{t as default};

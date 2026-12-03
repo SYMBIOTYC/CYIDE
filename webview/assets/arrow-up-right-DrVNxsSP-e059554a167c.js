@@ -1,0 +1,1 @@
+import{n as e,t}from"./arrow-up-right-DrVNxsSP-cdb20e87572b.js";e();export{t as default};

@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{grt as t}from"./app-initial-c91d744513d3.js";var n,r,i;function a(){return(a=e((()=>{n=t(),r=(0,n.createContext)({}),i=(0,n.createContext)(`legacy`)})))()}export{i as n,a as r,r as t};
+//# sourceMappingURL=user-message-mode-b00782fee7fb.js.map

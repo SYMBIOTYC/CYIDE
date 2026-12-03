@@ -1,0 +1,1 @@
+import"./app-initial-c91d744513d3.js";import{n as e,t}from"./action-d5d056f8b734.js";e();export{t as SearchImageFavorite};

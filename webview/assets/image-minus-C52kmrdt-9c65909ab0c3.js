@@ -1,0 +1,1 @@
+import{n as e,t}from"./image-minus-C52kmrdt-c2668e329a55.js";e();export{t as default};

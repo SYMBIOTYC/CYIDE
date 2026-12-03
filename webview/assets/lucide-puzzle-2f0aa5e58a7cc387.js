@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-puzzle-f6f52de36ea52025.js";e();export{t as default};

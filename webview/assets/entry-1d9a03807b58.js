@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{Bdt as t,Wdt as n}from"./app-initial-ff0144de356c.js";import{C2t as r,T2t as i,Xfn as a,_fn as o}from"./app-initial-785e0b93ac53.js";import{n as s,t as c}from"./dialog-frame-3d1e6ca44f13.js";import{n as l,t as u}from"./session-a810ce084acf.js";function d(e,t){let r=e.get(a);l(e,t.accountId,r)&&e.get(n)&&i(e,c,{...t,authenticatedUserId:r,shareSessionId:crypto.randomUUID()})}function f(){return(f=e((()=>{o(),r(),t(),s(),u()})))()}export{d as n,f as t};
+//# sourceMappingURL=entry-1d9a03807b58.js.map

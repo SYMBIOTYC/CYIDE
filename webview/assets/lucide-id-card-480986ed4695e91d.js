@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-id-card-479b4aabf0b2caf2.js";e();export{t as default};

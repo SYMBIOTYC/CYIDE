@@ -1,0 +1,1 @@
+import{n as e,t}from"./square-function-BMB2MgCs-8c0986f1e25b.js";e();export{t as default};

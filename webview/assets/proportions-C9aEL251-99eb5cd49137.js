@@ -1,0 +1,1 @@
+import{n as e,t}from"./proportions-C9aEL251-f894241d1f5b.js";t();export{e as default};

@@ -1,0 +1,1 @@
+import{n as e,t}from"./badge-check-BE58yuJO-1bd133b10ae0.js";e();export{t as default};

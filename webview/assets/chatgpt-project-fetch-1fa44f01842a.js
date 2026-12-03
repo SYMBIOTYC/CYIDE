@@ -1,0 +1,1 @@
+import{hAt as e,mAt as t}from"./app-initial-785e0b93ac53.js";e();export{t as fetchChatGptProject};

@@ -1,0 +1,1 @@
+import{n as e,t}from"./shield-ban-DNJIgUAr-2a3d1b909560.js";e();export{t as default};

@@ -1,0 +1,1 @@
+import{n as e,t}from"./trending-up-down-BATt9OcK-7a0ff5d4c03f.js";t();export{e as default};

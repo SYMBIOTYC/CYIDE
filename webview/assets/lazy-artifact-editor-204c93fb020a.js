@@ -1,0 +1,1 @@
+import"./app-initial-c91d744513d3.js";import{n as e,t}from"./lazy-artifact-editor-6304a755d8ba.js";e();export{t as LazyPageArtifactEditor};

@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{n as t,t as n}from"./square-dot-CJMi1Ft_-305d15e9cc3e.js";function r(){return(r=e((()=>{t()})))()}r();export{n as default};
+//# sourceMappingURL=dot-square-BWSxArN3-a4f9f3a9464f.js.map

@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-cooking-pot-e4443d8d15f4fcbe.js";e();export{t as default};

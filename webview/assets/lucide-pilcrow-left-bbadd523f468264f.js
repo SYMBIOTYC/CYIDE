@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-pilcrow-left-a78e7d5e3752d114.js";e();export{t as default};

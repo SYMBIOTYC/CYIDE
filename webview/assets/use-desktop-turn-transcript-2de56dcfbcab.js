@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{YEn as t,qEn as n}from"./app-initial-ff0144de356c.js";function r(e){return t(!1)}function i(){return(i=e((()=>{n()})))()}export{r as n,i as t};
+//# sourceMappingURL=use-desktop-turn-transcript-2de56dcfbcab.js.map

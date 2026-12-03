@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-plane-10d31d83de0c90ee.js";e();export{t as default};

@@ -1,0 +1,1 @@
+import{a as e,i as t,n,r}from"./space-sidebar-indexed-store-4374739fc995.js";r();export{n as grantOwnerlessRecentPageIfUnchanged,t as ownerlessRecentDenialEpoch,e as persistOwnerlessRecentDenial};

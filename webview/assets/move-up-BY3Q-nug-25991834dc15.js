@@ -1,0 +1,1 @@
+import{n as e,t}from"./move-up-BY3Q-nug-dab547d0be1e.js";t();export{e as default};

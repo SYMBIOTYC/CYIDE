@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-dessert-d21f0ba08ee9c4ba.js";e();export{t as default};

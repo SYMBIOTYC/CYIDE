@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{n as t,t as n}from"./lucide-createLucideIcon-8b908632d6bed966.js";var r;function i(){return(i=e((()=>{t(),r=n(`Ban`,[[`circle`,{cx:`12`,cy:`12`,r:`10`,key:`1mglay`}],[`path`,{d:`m4.9 4.9 14.2 14.2`,key:`1m5liu`}]])})))()}export{i as n,r as t};
+//# sourceMappingURL=lucide-ban-d66c3f2b276ead12.js.map

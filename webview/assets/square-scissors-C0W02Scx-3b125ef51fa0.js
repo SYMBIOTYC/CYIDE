@@ -1,0 +1,1 @@
+import{n as e,t}from"./square-scissors-C0W02Scx-7a1bbe7a6e2d.js";t();export{e as default};

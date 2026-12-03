@@ -1,0 +1,1 @@
+import{r as e,t}from"./src-a3ba87d35610.js";t();export{e as remarkMath};

@@ -1,0 +1,1 @@
+import{c4 as e,l4 as t}from"./app-initial-ff0144de356c.js";e();export{t as prefetchSpacePageRoute};

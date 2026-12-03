@@ -1,0 +1,1 @@
+import{n as e,t}from"./touchpad-off-VWXv85MF-a105ce5e45a8.js";e();export{t as default};

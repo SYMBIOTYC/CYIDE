@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{n as t,t as n}from"./square-split-horizontal-DnBHrayW-c8300cbc51c1.js";function r(){return(r=e((()=>{t()})))()}r();export{n as default};
+//# sourceMappingURL=split-square-horizontal-DP92qju4-59d5be7ba725.js.map

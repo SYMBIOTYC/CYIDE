@@ -1,0 +1,1 @@
+import{n as e,t}from"./star-half-ukA5DynK-b830851784f4.js";e();export{t as default};

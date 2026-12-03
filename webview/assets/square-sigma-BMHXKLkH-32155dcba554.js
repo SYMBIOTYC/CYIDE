@@ -1,0 +1,1 @@
+import{n as e,t}from"./square-sigma-BMHXKLkH-28ac6cb7f6ee.js";t();export{e as default};

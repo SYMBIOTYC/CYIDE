@@ -1,0 +1,1 @@
+import{n as e,t}from"./message-square-x-BhfxyTg8-da04b6c49f89.js";t();export{e as default};

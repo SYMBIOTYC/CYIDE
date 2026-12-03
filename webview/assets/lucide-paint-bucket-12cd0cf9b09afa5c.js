@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-paint-bucket-53d3fd864ada6cbf.js";e();export{t as default};

@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-person-standing-7a095f8ee30ca68e.js";e();export{t as default};

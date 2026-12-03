@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{F6 as t,I6 as n,R6 as r,hrt as i}from"./app-initial-c91d744513d3.js";function a(e){let n=(0,o.c)(5),{children:r,className:i}=e,a;n[0]===i?a=n[1]:(a=t(`flex items-center gap-2`,i),n[0]=i,n[1]=a);let c;return n[2]!==r||n[3]!==a?(c=(0,s.jsx)(`div`,{className:a,children:r}),n[2]=r,n[3]=a,n[4]=c):c=n[4],c}var o,s;function c(){return(c=e((()=>{o=i(),n(),s=r()})))()}export{c as n,a as t};
+//# sourceMappingURL=control-group-a49d7daa61c5.js.map

@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{H6 as t,W6 as n}from"./app-initial-785e0b93ac53.js";async function r(e,{action:t,conversationId:r,elicitationResponse:i,isApiToolElicitation:a,isTemporaryChat:o,model:s,recipient:c,...l}){await n(e,{...l,conversationId:r,isTemporaryChat:o,model:s,prompt:``,toolApproval:{action:t.type,actionData:t,elicitationResponse:i,isApiToolElicitation:a,recipient:c,targetMessageId:t.target_message_id}})}function i(){return(i=e((()=>{t()})))()}export{r as n,i as t};
+//# sourceMappingURL=respond-fd673472a0cc.js.map

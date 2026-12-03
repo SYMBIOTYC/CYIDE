@@ -1,0 +1,1 @@
+import"./app-initial-c91d744513d3.js";import{n as e,r as t,t as n}from"./Mailman-e7cdf0c28102.js";t();export{n as MailmanIcon,e as MailmanIconSm};

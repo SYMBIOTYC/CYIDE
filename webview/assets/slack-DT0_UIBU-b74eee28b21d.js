@@ -1,0 +1,1 @@
+import{n as e,t}from"./slack-DT0_UIBU-e0347d73a0da.js";e();export{t as default};

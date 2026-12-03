@@ -1,0 +1,1 @@
+import{a as e,i as t,n,o as r,r as i,t as a}from"./task-artifact-session-b0ba5a82c068.js";t();export{a as connectPageArtifactForTask,n as disconnectPageArtifactForTask,i as getPageArtifactBindingForTask,e as movePageArtifactCursorForTask,r as releasePageArtifactTurnBinding};

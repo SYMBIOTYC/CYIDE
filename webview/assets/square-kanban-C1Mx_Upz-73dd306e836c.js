@@ -1,0 +1,1 @@
+import{n as e,t}from"./square-kanban-C1Mx_Upz-dcce43fa449e.js";t();export{e as default};

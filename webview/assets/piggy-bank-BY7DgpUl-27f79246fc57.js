@@ -1,0 +1,1 @@
+import{n as e,t}from"./piggy-bank-BY7DgpUl-34a8817dcd02.js";e();export{t as default};

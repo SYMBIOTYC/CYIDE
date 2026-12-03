@@ -1,0 +1,1 @@
+import{n as e,t}from"./pdfjs-e5f169a1e933.js";e();export{t as getPdfjs};

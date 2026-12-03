@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-server-cog-3562dfde5539e3a3.js";e();export{t as default};

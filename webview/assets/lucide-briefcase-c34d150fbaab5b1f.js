@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-briefcase-190f62dac3d3773a.js";e();export{t as default};

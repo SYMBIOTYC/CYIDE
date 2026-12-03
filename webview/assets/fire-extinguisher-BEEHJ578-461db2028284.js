@@ -1,0 +1,1 @@
+import{n as e,t}from"./fire-extinguisher-BEEHJ578-e5dcc0996406.js";e();export{t as default};

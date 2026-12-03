@@ -1,0 +1,1 @@
+import"./app-initial-c91d744513d3.js";import{r as e,t}from"./profile-page-89441e4dd0f9.js";e();export{t as ProfilePage};

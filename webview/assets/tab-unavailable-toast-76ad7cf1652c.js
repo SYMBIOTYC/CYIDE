@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{cdn as t,udn as n}from"./app-initial-785e0b93ac53.js";import{Dz as r,R6 as i,Sz as a}from"./app-initial-c91d744513d3.js";function o(e){e.get(n).info((0,s.jsx)(r,{id:`browserUseCard.tabUnavailable`,defaultMessage:`This tab is no longer available`,description:`Toast shown when clicking a browser activity card fails to open the original browser tab.`}))}var s;function c(){return(c=e((()=>{a(),t(),s=i()})))()}export{o as n,c as t};
+//# sourceMappingURL=tab-unavailable-toast-76ad7cf1652c.js.map

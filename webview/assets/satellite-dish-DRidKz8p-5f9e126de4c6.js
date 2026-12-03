@@ -1,0 +1,1 @@
+import{n as e,t}from"./satellite-dish-DRidKz8p-f85812a9ad9b.js";e();export{t as default};

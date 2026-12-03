@@ -1,0 +1,1 @@
+import{n as e,t}from"./beer-off-Aralx8HQ-25edc09f1090.js";t();export{e as default};

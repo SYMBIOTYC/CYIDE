@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{Dz as t,R6 as n,Sz as r,hrt as i}from"./app-initial-c91d744513d3.js";import{n as a,r as o}from"./messages-b0b96ea3ffc2.js";function s(e){let n=(0,c.c)(5),{children:r,disabledReason:i}=e,o;n[0]===i?o=n[1]:(o=a(i),n[0]=i,n[1]=o);let s=o,u;return n[2]!==r||n[3]!==s?(u=s==null?r:(0,l.jsx)(t,{...s}),n[2]=r,n[3]=s,n[4]=u):u=n[4],u}var c,l;function u(){return(u=e((()=>{c=i(),r(),o(),l=n()})))()}export{u as n,s as t};
+//# sourceMappingURL=plugin-disabled-reason-d3e2bea7674f.js.map

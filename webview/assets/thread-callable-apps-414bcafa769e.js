@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{ngn as t,tgn as n}from"./app-initial-785e0b93ac53.js";async function r(e,t,r,i){let{apps:a}=await n(e,t).sendRequest(`app/installed`,{forceRefresh:!0,threadId:r},i==null?void 0:{threadAccess:i,coalesce:!1});return new Set(a.filter(({callable:e,enabled:t})=>e&&t).map(({id:e})=>e))}function i(){return(i=e((()=>{t()})))()}export{i as n,r as t};
+//# sourceMappingURL=thread-callable-apps-414bcafa769e.js.map

@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-flame-kindling-3083ce030900d0e6.js";e();export{t as default};

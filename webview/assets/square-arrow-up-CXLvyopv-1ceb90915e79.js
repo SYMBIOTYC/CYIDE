@@ -1,0 +1,1 @@
+import{n as e,t}from"./square-arrow-up-CXLvyopv-f46005cc87e3.js";t();export{e as default};

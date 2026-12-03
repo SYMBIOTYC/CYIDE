@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-align-horizontal-justify-center-f51f63b90770f6e2.js";e();export{t as default};

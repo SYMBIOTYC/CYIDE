@@ -1,0 +1,1 @@
+import"./app-initial-c91d744513d3.js";import{n as e,t}from"./agreement-form-3d568a3f8c6d.js";e();export{t as MerchantAgreementForm};

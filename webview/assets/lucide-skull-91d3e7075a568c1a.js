@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-skull-94888a8bbaa09838.js";e();export{t as default};

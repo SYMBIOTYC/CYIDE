@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-clock-2-995f7028951b79e1.js";e();export{t as default};

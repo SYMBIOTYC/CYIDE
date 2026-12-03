@@ -1,0 +1,1 @@
+import{n as e,t}from"./smartphone-nfc-Dw6_1Yh8-d4f46abe7adb.js";e();export{t as default};

@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{o_t as t,u_t as n}from"./app-initial-ff0144de356c.js";import{cZt as r,sZt as i}from"./app-initial-785e0b93ac53.js";import{QR as a,tz as o}from"./app-initial-c91d744513d3.js";function s(e,t,r){let a=n(e,t);return{...o(i(t,r?.navigationTarget,r?.blockId)),pathname:a}}function c(){return(c=e((()=>{r(),a(),t()})))()}export{c as n,s as t};
+//# sourceMappingURL=navigation-target-2d481d7c4aeb.js.map

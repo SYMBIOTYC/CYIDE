@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-chef-hat-8eedf0dc4b0a7afa.js";e();export{t as default};

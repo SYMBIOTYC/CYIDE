@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{Ehn as t,Mhn as n,Thn as r}from"./app-initial-ff0144de356c.js";import{Ncn as i,Pcn as a}from"./app-initial-785e0b93ac53.js";function o(e){let t=e.get(n);return{schemaVersion:1,unread:a.getWorkloadSummary(),catalog:{published:r(e),reads:t?.getWorkloadSummary()??null}}}function s(){return(s=e((()=>{i(),t()})))()}s();export{o as collectFeedbackWorkloadSummary};
+//# sourceMappingURL=workload-summary-d2a4e2554bc5.js.map

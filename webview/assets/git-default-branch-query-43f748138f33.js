@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{RNt as t,zNt as n}from"./app-initial-ff0144de356c.js";var r,i;function a(){return(a=e((()=>{n(),r=t({method:`default-branch`,getParams:e=>({operationSource:e.operationSource,root:e.root}),getOptions:e=>({liveQuery:{method:`default-branch`,params:{operationSource:e.operationSource,root:e.root}},select:e=>e.branch,staleTime:1/0})}),i=r.fromTarget$})))()}export{a as n,i as t};
+//# sourceMappingURL=git-default-branch-query-43f748138f33.js.map

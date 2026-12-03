@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-scan-text-1f01a47ac73277e6.js";e();export{t as default};

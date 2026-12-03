@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-printer-ccd436f7ecb88af4.js";e();export{t as default};

@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{n as t,t as n}from"./chart-bar-big-BiTeI1LB-fb8bf1ef3020.js";function r(){return(r=e((()=>{n()})))()}r();export{t as default};
+//# sourceMappingURL=bar-chart-horizontal-big-CSYYN2bY-5b6ea8b0e313.js.map

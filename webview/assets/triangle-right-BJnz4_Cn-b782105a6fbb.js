@@ -1,0 +1,1 @@
+import{n as e,t}from"./triangle-right-BJnz4_Cn-3c5c773e8b8a.js";e();export{t as default};

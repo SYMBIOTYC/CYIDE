@@ -1,0 +1,1 @@
+import{n as e,t}from"./rectangle-vertical-C5CvkXVV-1b01e6caa11d.js";e();export{t as default};

@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{Fbt as t,Lbt as n}from"./app-initial-ff0144de356c.js";function r(){return t}function i(){return(i=e((()=>{n()})))()}export{i as n,r as t};
+//# sourceMappingURL=share-link-origin-f044db1d2928.js.map

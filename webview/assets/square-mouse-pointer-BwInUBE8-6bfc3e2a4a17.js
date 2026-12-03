@@ -1,0 +1,1 @@
+import{n as e,t}from"./square-mouse-pointer-BwInUBE8-6655dbc90a6a.js";t();export{e as default};

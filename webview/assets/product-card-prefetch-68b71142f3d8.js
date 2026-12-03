@@ -1,0 +1,1 @@
+import"./app-initial-c91d744513d3.js";import{n as e,r as t}from"./product-card-prefetch-3cc549eac88c.js";t();export{e as ProductCardTargetPrefetch};

@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-thermometer-5f106057788b1f6d.js";e();export{t as default};

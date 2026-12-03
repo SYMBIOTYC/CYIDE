@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-test-tube-234511ab419bc18f.js";e();export{t as default};

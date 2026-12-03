@@ -1,0 +1,1 @@
+import{n as e,t}from"./tram-front-C_q-I4xr-f16e58f0284e.js";e();export{t as default};

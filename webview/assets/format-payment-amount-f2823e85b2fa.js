@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{NSt as t,PSt as n}from"./app-initial-ff0144de356c.js";import{AT as r,T_ as i,kT as a}from"./app-initial-7b25c30b1288.js";function o(e,r,i){let o=i.toUpperCase(),s=a(o),c=Number.isFinite(s)?s:n({intl:e,currencyCode:o});return t({intl:e,amount:r/10**c,currencyCode:o,currencyFractionDigits:c})}function s(){return(s=e((()=>{r(),i()})))()}export{s as n,o as t};
+//# sourceMappingURL=format-payment-amount-f2823e85b2fa.js.map

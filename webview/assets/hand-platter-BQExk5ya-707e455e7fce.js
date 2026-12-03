@@ -1,0 +1,1 @@
+import{n as e,t}from"./hand-platter-BQExk5ya-6cd6dfb3a804.js";e();export{t as default};

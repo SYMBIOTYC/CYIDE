@@ -1,0 +1,1 @@
+import{n as e,t}from"./mailbox-CkG-b-RO-365ad1e438ac.js";e();export{t as default};

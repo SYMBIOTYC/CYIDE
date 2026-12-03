@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-frown-993330c06c71bad2.js";e();export{t as default};

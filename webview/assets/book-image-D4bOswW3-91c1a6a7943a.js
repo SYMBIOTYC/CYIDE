@@ -1,0 +1,1 @@
+import{n as e,t}from"./book-image-D4bOswW3-260d71cb339e.js";t();export{e as default};

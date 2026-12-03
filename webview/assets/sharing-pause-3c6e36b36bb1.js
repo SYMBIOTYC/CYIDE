@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{sNn as t,uNn as n}from"./app-initial-ff0144de356c.js";import{DUt as r,kUt as i}from"./app-initial-785e0b93ac53.js";function a(e){return e!=null&&`new_sharing_paused`in e&&e.new_sharing_paused===!0}function o(e){return e instanceof n&&e.status===409&&r(e)===`pages_new_sharing_paused`}function s(){return(s=e((()=>{i(),t()})))()}export{a as n,o as r,s as t};
+//# sourceMappingURL=sharing-pause-3c6e36b36bb1.js.map

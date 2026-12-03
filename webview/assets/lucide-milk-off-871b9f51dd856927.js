@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-milk-off-6d04886f90ee344b.js";e();export{t as default};

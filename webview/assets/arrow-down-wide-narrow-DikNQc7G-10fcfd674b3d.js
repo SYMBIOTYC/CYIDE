@@ -1,0 +1,1 @@
+import{n as e,t}from"./arrow-down-wide-narrow-DikNQc7G-6e96bd4fd0a4.js";t();export{e as default};

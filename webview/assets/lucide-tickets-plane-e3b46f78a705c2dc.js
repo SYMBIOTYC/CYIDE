@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-tickets-plane-376235b35be683bb.js";e();export{t as default};

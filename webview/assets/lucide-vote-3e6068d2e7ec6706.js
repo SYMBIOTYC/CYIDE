@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-vote-2bde22b185e53fed.js";e();export{t as default};

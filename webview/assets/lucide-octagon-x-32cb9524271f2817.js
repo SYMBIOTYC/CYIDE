@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-octagon-x-63ed9d8811741c1e.js";e();export{t as default};

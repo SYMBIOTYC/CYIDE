@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-air-vent-f51b9b1ba43ddb72.js";e();export{t as default};

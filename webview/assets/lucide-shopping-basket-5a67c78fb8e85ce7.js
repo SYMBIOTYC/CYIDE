@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-shopping-basket-c05b3c28f8f6f172.js";e();export{t as default};

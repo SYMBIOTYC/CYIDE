@@ -1,0 +1,1 @@
+import{n as e,t}from"./wallet-BPZqLUyv-8376b7ce5c0f.js";t();export{e as default};

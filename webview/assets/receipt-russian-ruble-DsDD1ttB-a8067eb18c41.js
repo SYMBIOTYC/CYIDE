@@ -1,0 +1,1 @@
+import{n as e,t}from"./receipt-russian-ruble-DsDD1ttB-97f5c7abeab4.js";t();export{e as default};

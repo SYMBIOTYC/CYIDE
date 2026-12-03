@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-badge-pound-sterling-8c7390705552e83f.js";e();export{t as default};

@@ -1,0 +1,1 @@
+import{n as e,t}from"./shapes-BH3R-w7d-d056b10445a3.js";e();export{t as default};

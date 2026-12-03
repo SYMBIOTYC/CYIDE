@@ -1,0 +1,1 @@
+import{n as e,t}from"./beef-BjwS1WXW-68f945dc8865.js";e();export{t as default};

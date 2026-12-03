@@ -1,0 +1,1 @@
+import"./app-initial-c91d744513d3.js";import{a as e,r as t}from"./metadata-54b23f407c54.js";import"./metadata-view-e7742b2dbadb.js";e();export{t as ChatGptLocalBusinessMetadata};

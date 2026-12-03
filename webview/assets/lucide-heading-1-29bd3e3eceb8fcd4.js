@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-heading-1-fc0816ef90c77525.js";e();export{t as default};

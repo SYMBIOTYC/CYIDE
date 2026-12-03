@@ -1,0 +1,1 @@
+import{n as e,t}from"./asterisk-Dy26r3QG-c7c48099ea70.js";e();export{t as default};

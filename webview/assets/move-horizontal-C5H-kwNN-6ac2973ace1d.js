@@ -1,0 +1,1 @@
+import{n as e,t}from"./move-horizontal-C5H-kwNN-9bb8cf96d7c6.js";e();export{t as default};

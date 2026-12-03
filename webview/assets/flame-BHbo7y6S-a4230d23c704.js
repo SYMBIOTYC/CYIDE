@@ -1,0 +1,1 @@
+import{n as e,t}from"./flame-BHbo7y6S-8c597354abee.js";e();export{t as default};

@@ -1,0 +1,1 @@
+import{n as e,t}from"./cooking-pot-CSO5SKHf-d0adcb8d933c.js";t();export{e as default};

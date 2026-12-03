@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-scan-face-3a6734968a63f32a.js";e();export{t as default};

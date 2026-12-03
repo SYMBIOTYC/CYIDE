@@ -1,0 +1,1 @@
+import"./app-initial-c91d744513d3.js";import{n as e,t}from"./workspace-agent-icon-9860817f6011.js";e();export{t as WorkspaceAgentGraphic};

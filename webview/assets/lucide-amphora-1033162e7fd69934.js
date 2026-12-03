@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-amphora-1213a2f354c52f0f.js";e();export{t as default};

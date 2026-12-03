@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{n as t,t as n}from"./lucide-createLucideIcon-8b908632d6bed966.js";var r;function i(){return(i=e((()=>{t(),r=n(`FlagTriangleRight`,[[`path`,{d:`M7 22V2l10 5-10 5`,key:`17n18y`}]])})))()}export{i as n,r as t};
+//# sourceMappingURL=lucide-flag-triangle-right-e85ecfd5f6ee4c27.js.map

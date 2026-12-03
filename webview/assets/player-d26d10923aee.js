@@ -1,0 +1,1 @@
+import"./app-initial-c91d744513d3.js";import{n as e,t}from"./player-8ee9cb8e2d6a.js";e();export{t as MarkdownVideoPlayer};

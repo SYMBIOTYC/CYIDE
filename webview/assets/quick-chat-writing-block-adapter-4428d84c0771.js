@@ -1,0 +1,1 @@
+import"./app-initial-c91d744513d3.js";import{n as e,r as t}from"./quick-chat-writing-block-adapter-309b12300c8e.js";t();export{e as QuickChatWritingBlockDirectiveRenderer};

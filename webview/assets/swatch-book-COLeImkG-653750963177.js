@@ -1,0 +1,1 @@
+import{n as e,t}from"./swatch-book-COLeImkG-8ee8fe3cc6bb.js";t();export{e as default};

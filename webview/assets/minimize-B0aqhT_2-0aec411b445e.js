@@ -1,0 +1,1 @@
+import{n as e,t}from"./minimize-B0aqhT_2-44008693631d.js";t();export{e as default};

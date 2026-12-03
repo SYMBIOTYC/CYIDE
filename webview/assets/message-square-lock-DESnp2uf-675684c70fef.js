@@ -1,0 +1,1 @@
+import{n as e,t}from"./message-square-lock-DESnp2uf-43acf0b29f7d.js";e();export{t as default};
