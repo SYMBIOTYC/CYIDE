@@ -1,0 +1,1 @@
+import{n as e,t}from"./ice-cream-bowl-B2k7AmDl-9ffc0d08f1e0.js";e();export{t as default};

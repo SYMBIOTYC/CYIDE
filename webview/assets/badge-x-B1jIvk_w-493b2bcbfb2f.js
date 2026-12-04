@@ -1,0 +1,1 @@
+import{n as e,t}from"./badge-x-B1jIvk_w-64fb229d29bd.js";t();export{e as default};

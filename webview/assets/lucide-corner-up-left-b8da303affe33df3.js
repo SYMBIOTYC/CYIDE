@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-corner-up-left-6ffb69f98ff6ec68.js";e();export{t as default};

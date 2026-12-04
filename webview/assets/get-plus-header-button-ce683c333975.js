@@ -1,0 +1,1 @@
+import"./app-initial-4f5d48dfe382.js";import{r as e,t}from"./get-plus-header-button-229cbc02f00d.js";e();export{t as GetPlusHeaderButton};

@@ -1,0 +1,1 @@
+import{n as e,t}from"./box-BabMtnLP-de0e45b2df84.js";e();export{t as default};

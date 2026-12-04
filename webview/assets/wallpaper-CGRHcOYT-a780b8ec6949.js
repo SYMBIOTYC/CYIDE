@@ -1,0 +1,1 @@
+import{n as e,t}from"./wallpaper-CGRHcOYT-b0fd456fbea6.js";e();export{t as default};

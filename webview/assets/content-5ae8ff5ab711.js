@@ -1,0 +1,1 @@
+import"./app-initial-4f5d48dfe382.js";import{r as e,t}from"./content-bc4d16147266.js";e();export{t as DotAnswerAttachment};

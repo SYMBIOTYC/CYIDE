@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{Sz as t,bz as n}from"./app-initial-4f5d48dfe382.js";var r;function i(){return(i=e((()=>{t(),r=n({id:`chatgpt.giftCards.purchase.label`,defaultMessage:`Buy a gift card`,description:`Label for the gift card purchase action and checkout dialog.`})})))()}export{i as n,r as t};
+//# sourceMappingURL=purchase-label-25e2070ef5a1.js.map

@@ -1,0 +1,1 @@
+import"./app-initial-70d544727061.js";import{n as e,r as t,t as n}from"./artifact-session-binding-62d5f73594e9.js";t();export{n as artifactKindByDocumentType,e as createPageArtifactSessionBinding};

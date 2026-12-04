@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{mPn as t,vFn as n,yFn as r}from"./app-initial-70d544727061.js";function i(e){return[...s,JSON.stringify(e)]}function a(e){return[...c,JSON.stringify(e)]}async function o(e,r){let i=n?.ambientSuggestions;i!=null&&await t(i.refresh(e),r)}var s,c;function l(){return(l=e((()=>{r(),s=[`vscode`,`ambient-suggestions`],c=[`vscode`,`ambient-suggestions-refresh`]})))()}export{l as a,a as i,c as n,o,i as r,s as t};
+//# sourceMappingURL=requests-5f02e7bd8414.js.map

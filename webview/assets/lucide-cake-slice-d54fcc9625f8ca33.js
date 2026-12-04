@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-cake-slice-baeb0b2d3698f484.js";e();export{t as default};

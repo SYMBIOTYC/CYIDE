@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-receipt-indian-rupee-3f621fb1ee2e0de7.js";e();export{t as default};

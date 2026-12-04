@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-grid-2x2-plus-d30f63fd15dab26b.js";e();export{t as default};

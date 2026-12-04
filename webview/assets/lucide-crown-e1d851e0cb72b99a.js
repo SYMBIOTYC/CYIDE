@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-crown-1bd35f60fac0a0e9.js";e();export{t as default};

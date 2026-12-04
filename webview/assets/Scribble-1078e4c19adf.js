@@ -1,0 +1,1 @@
+import"./app-initial-4f5d48dfe382.js";import{n as e,r as t,t as n}from"./Scribble-a8a547a0aaaf.js";t();export{n as ScribbleIcon,e as ScribbleIconSm};

@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{_wn as t,cwn as n}from"./app-initial-70d544727061.js";import{Mqt as r,fqt as i}from"./app-initial-eb195f36ad6f.js";import{Rz as a,fB as o}from"./app-initial-4f5d48dfe382.js";var s;function c(){return(c=e((()=>{a(),i(),t(),s=o(n,({get:e,scope:t})=>{if(t.value.routeKind!==`local-thread`)return null;let n=e(r,t.value.conversationId);return n==null?null:{threadId:t.value.conversationId,turnId:n}})})))()}export{s as n,c as t};
+//# sourceMappingURL=codex-analytics-attribution-b07a87cf95bc.js.map

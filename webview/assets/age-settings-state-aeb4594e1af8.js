@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{eIn as t,tIn as n}from"./app-initial-70d544727061.js";import{FUt as r,IUt as i,NUt as a,PUt as o}from"./app-initial-eb195f36ad6f.js";import{Rz as s,fB as c}from"./app-initial-4f5d48dfe382.js";var l;function u(){return(u=e((()=>{s(),i(),n(),l=c(t,({get:e})=>e(a)&&r(e(o).data)?.ageGroup!==`adult`)})))()}export{u as n,l as t};
+//# sourceMappingURL=age-settings-state-aeb4594e1af8.js.map

@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-chart-no-axes-column-increasing-280587e3766bde4d.js";e();export{t as default};

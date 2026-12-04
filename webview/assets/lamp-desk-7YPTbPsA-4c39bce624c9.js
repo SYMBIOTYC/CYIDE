@@ -1,0 +1,1 @@
+import{n as e,t}from"./lamp-desk-7YPTbPsA-e2f72f048f06.js";t();export{e as default};

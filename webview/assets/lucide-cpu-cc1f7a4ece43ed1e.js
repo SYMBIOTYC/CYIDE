@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-cpu-c5c472c26cc260da.js";e();export{t as default};

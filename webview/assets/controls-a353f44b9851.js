@@ -1,0 +1,1 @@
+import"./app-initial-4f5d48dfe382.js";import{r as e,t}from"./controls-c291f2de6c2a.js";e();export{t as BrowserAnnotationBatchControls};

@@ -1,0 +1,1 @@
+import{n as e,t}from"./trusted-contact-actions-b2a80adffad5.js";t();export{e as openTrustedContactBeaconAction};

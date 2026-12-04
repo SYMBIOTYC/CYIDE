@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-brain-cog-396835d2f3474322.js";e();export{t as default};

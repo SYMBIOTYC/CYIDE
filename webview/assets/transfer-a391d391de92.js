@@ -1,0 +1,1 @@
+import{i4 as e,r4 as t}from"./app-initial-eb195f36ad6f.js";t();export{e as moveTabToNewWindow};

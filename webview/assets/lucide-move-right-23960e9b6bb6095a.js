@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-move-right-7082226849d91eda.js";e();export{t as default};

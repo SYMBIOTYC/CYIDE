@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-briefcase-conveyor-belt-ea4a026e2072f4d4.js";e();export{t as default};

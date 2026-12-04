@@ -1,0 +1,1 @@
+import{n as e,t}from"./align-horizontal-distribute-center-DDjXwBZM-eb2da8e1f23e.js";t();export{e as default};

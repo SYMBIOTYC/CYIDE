@@ -1,0 +1,1 @@
+import{n as e,t}from"./open-side-panel-1b1878a39c2d.js";t();export{e as openFlashcardsSidePanel};

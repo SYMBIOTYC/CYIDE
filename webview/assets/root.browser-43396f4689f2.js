@@ -1,0 +1,1 @@
+import"./app-initial-70d544727061.js";import"./app-initial-4f5d48dfe382.js";import"./client-3551f58a2471.js";import{n as e,t}from"./root.browser-f275e85918e0.js";e();export{t as createBrowserVoiceOrbRoot};

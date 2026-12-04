@@ -1,0 +1,1 @@
+import"./app-initial-4f5d48dfe382.js";import{r as e,t}from"./save-0b4a38aa1ae1.js";e();export{t as CharacterSave};

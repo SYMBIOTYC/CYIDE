@@ -1,0 +1,1 @@
+import{n as e,t}from"./shopping-cart-C5YhUKGS-1b0b5957bfb4.js";t();export{e as default};

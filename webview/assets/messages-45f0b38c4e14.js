@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{Sz as t,xz as n}from"./app-initial-4f5d48dfe382.js";var r;function i(){return(i=e((()=>{t(),r=n({accept:{id:`codex.joinApproval.acceptInvite`,defaultMessage:`Accept invite`,description:`Accept one person's pending request to join the workspace.`},acceptAll:{id:`codex.joinApproval.acceptAll`,defaultMessage:`Accept all invites`,description:`Accept all pending requests to join this workspace.`}})})))()}export{r as n,i as t};
+//# sourceMappingURL=messages-45f0b38c4e14.js.map

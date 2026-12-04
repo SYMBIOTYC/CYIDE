@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{H1t as t,K1t as n,W1t as r}from"./app-initial-eb195f36ad6f.js";function i(e,t,i){let o=e.get(n.tabById$,`ecosystem-focused:${t}`);a(o)&&r(e,o.tabType,{id:`ecosystem-focused:${i}`,replaceTabId:o.tabId,title:o.title,revealAndFocus:!1,props:{...o.props,pendingSourceId:i}})}function a(e){return e?.tabType.kind===`ecosystem-focused-object`}function o(){return(o=e((()=>{t()})))()}export{a as n,i as r,o as t};
+//# sourceMappingURL=widget-focused-object-transfer-94c19466a40a.js.map

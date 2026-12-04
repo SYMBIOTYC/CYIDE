@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-fish-off-4acb947a53e6ce8b.js";e();export{t as default};

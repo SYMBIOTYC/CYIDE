@@ -1,0 +1,1 @@
+import"./app-initial-4f5d48dfe382.js";import{n as e,t}from"./workspace-renewal-payment-e2b75d03b891.js";e();export{t as WorkspaceRenewalPaymentAnnouncement};

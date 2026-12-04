@@ -1,0 +1,1 @@
+import"./app-initial-4f5d48dfe382.js";import{r as e,t}from"./thumbnail-447df36235df.js";e();export{t as CreateTextFileThumbnail};

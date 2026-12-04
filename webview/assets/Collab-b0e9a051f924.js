@@ -1,0 +1,1 @@
+import"./app-initial-4f5d48dfe382.js";import{n as e,r as t,t as n}from"./Collab-bf89c728be68.js";t();export{n as CollabIcon,e as CollabIconSm};

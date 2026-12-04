@@ -1,0 +1,1 @@
+import{n as e,t}from"./lamp-ceiling-DoiBO2cY-3e78e5d0cc29.js";t();export{e as default};

@@ -1,0 +1,1 @@
+import"./app-initial-4f5d48dfe382.js";import{n as e,t}from"./lazy-room-view-4caecd091218.js";e();export{t as MessagingRoomView};

@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-slack-e90b16ec2047467f.js";e();export{t as default};

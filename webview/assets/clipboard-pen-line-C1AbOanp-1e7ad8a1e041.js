@@ -1,0 +1,1 @@
+import{n as e,t}from"./clipboard-pen-line-C1AbOanp-6b9f96bbf0ed.js";t();export{e as default};

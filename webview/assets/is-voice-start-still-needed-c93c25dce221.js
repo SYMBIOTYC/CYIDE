@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{Dtn as t,LPn as n,MPn as r,Ntn as i}from"./app-initial-70d544727061.js";import{R5 as a,z5 as o}from"./app-initial-eb195f36ad6f.js";function s(e,{sessionId:t,navigation:n,signal:a},s){let c=a?.aborted===!0,l=e.get(i)!==t,u=n!==void 0&&e.get(r)!==n;return c||l||u||!o(e,t)?!1:s?.()??!0}function c(){return(c=e((()=>{a(),n(),t()})))()}export{s as n,c as t};
+//# sourceMappingURL=is-voice-start-still-needed-c93c25dce221.js.map

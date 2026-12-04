@@ -1,0 +1,1 @@
+import"./app-initial-4f5d48dfe382.js";import{n as e,r as t,t as n}from"./message-submission-c194dfa9bad8.js";e();export{n as createMcpAppNewThreadSubmission,t as sendMcpAppMessage};

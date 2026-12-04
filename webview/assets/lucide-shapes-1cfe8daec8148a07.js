@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-shapes-32381259f62ad4b5.js";e();export{t as default};

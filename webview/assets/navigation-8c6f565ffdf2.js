@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{Bhn as t,Chn as n,Dhn as r,Vhn as i,Whn as a}from"./app-initial-eb195f36ad6f.js";function o(e,t){t.backend===`chatgpt`?i(e,n(t.threadId??t.clientThreadId)):t.threadId!=null&&a(e,t.threadId,t.hostId)}function s(){return(s=e((()=>{t(),r()})))()}export{o as n,s as t};
+//# sourceMappingURL=navigation-8c6f565ffdf2.js.map

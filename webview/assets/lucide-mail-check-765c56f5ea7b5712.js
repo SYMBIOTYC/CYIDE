@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-mail-check-c26183520fa1389e.js";e();export{t as default};

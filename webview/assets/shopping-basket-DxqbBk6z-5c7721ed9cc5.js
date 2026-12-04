@@ -1,0 +1,1 @@
+import{n as e,t}from"./shopping-basket-DxqbBk6z-9049e6a59ea6.js";t();export{e as default};

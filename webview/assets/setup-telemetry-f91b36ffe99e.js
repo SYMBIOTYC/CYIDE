@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{bjn as t,vjn as n}from"./app-initial-70d544727061.js";import{ct as r,ut as i}from"./app-initial-d9e337509c3b.js";function a(e){return{setupAttemptId:crypto.randomUUID(),entryPoint:e}}function o(e,n,i,a){if(a.action===`opened`){if(s.has(n))return;s.add(n)}t(e,r,{setupAttemptId:n.setupAttemptId,entryPoint:n.entryPoint,screen:i,...a})}var s;function c(){return(c=e((()=>{i(),n(),s=new WeakSet})))()}export{c as n,o as r,a as t};
+//# sourceMappingURL=setup-telemetry-f91b36ffe99e.js.map

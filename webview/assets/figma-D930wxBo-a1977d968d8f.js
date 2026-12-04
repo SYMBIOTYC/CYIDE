@@ -1,0 +1,1 @@
+import{n as e,t}from"./figma-D930wxBo-8f05416a7412.js";t();export{e as default};

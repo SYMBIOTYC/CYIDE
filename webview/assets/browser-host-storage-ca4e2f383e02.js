@@ -1,0 +1,1 @@
+import{V8 as e,W8 as t}from"./app-initial-eb195f36ad6f.js";t();export{e as accessBrowserHostRecordDurably};

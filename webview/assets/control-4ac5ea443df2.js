@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{grt as t,z6 as n}from"./app-initial-4f5d48dfe382.js";function r(e){let t=(0,i.c)(3),{children:n,size:r}=e,o=r===void 0?`toolbar`:r,s;return t[0]!==n||t[1]!==o?(s=(0,a.jsx)(a.Fragment,{children:n}),t[0]=n,t[1]=o,t[2]=s):s=t[2],s}var i,a;function o(){return(o=e((()=>{i=t(),a=n()})))()}export{o as n,r as t};
+//# sourceMappingURL=control-4ac5ea443df2.js.map

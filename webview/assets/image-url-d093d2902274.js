@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{fun as t,mun as n}from"./app-initial-eb195f36ad6f.js";function r(e){if(e==null||e.trim().length===0)return null;try{return new URL(t(e)??e,window.location.href).href}catch{return null}}function i(){return(i=e((()=>{n()})))()}export{i as n,r as t};
+//# sourceMappingURL=image-url-d093d2902274.js.map

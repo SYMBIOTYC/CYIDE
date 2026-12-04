@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-notepad-text-dashed-86d5eac169a10742.js";e();export{t as default};

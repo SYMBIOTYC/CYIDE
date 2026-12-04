@@ -1,0 +1,1 @@
+import{n as e,t}from"./newspaper-CmS081-W-b4beee8a1992.js";t();export{e as default};

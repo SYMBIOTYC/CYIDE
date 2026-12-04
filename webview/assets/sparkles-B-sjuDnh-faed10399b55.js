@@ -1,0 +1,1 @@
+import{n as e,t}from"./sparkles-B-sjuDnh-1c522e697bdf.js";t();export{e as default};

@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";var t,n,r,i,a;function o(){return(o=e((()=>{t=`_composer_1d4ue_1`,n=`_transcriptBackdrop_1d4ue_23`,r=`_paused_1d4ue_32`,i=`_uploads_1d4ue_37`,a={composer:t,transcriptBackdrop:n,paused:r,uploads:i}})))()}export{o as n,a as t};
+//# sourceMappingURL=composer-surface.module-7fa70962575c.js.map

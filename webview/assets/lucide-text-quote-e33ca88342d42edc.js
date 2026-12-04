@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-text-quote-5239af4290315d36.js";e();export{t as default};

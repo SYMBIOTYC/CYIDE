@@ -1,0 +1,1 @@
+import{n as e,t}from"./person-standing-DmHubi6R-e5937b2206ce.js";t();export{e as default};

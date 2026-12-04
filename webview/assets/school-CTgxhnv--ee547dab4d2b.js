@@ -1,0 +1,1 @@
+import{n as e,t}from"./school-CTgxhnv--4108e040a46d.js";e();export{t as default};

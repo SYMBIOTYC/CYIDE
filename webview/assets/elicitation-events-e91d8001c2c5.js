@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{bjn as t,vjn as n}from"./app-initial-70d544727061.js";import{TK as r,xB as i}from"./app-initial-d9e337509c3b.js";function a(e,n,r){t(e,i,{...n,stage:`interacted`,action:r})}function o(){return(o=e((()=>{r(),n()})))()}export{a as n,o as t};
+//# sourceMappingURL=elicitation-events-e91d8001c2c5.js.map

@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{grt as t,z6 as n}from"./app-initial-4f5d48dfe382.js";function r(e){let t=(0,i.c)(2),{children:n}=e,r;return t[0]===n?r=t[1]:(r=(0,a.jsx)(a.Fragment,{children:n}),t[0]=n,t[1]=r),r}var i,a;function o(){return(o=e((()=>{i=t(),a=n()})))()}o();export{r as WorkspaceRecoveryGate};
+//# sourceMappingURL=gate-94da4eda26ef.js.map

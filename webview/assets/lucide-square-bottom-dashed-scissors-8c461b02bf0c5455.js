@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-square-bottom-dashed-scissors-1f4466ee1b550f66.js";e();export{t as default};

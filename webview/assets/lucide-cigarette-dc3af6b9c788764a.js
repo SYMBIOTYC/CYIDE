@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-cigarette-641830023a58212b.js";e();export{t as default};

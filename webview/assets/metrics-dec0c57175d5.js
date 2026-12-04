@@ -1,0 +1,1 @@
+import"./app-initial-4f5d48dfe382.js";import{r as e,t}from"./metrics-40c0bc884224.js";e();export{t as BusinessInsightsMetrics};

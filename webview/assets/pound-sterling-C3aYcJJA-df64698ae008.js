@@ -1,0 +1,1 @@
+import{n as e,t}from"./pound-sterling-C3aYcJJA-82d69c4b427d.js";e();export{t as default};

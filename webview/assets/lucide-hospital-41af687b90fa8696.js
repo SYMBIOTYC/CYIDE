@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-hospital-cab488b0adf9b02a.js";e();export{t as default};

@@ -1,0 +1,1 @@
+import{n as e,t}from"./tab-f7dd6244550c.js";t();export{e as openProfileTab};

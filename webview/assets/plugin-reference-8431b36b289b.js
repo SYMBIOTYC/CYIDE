@@ -1,0 +1,1 @@
+import{oNt as e,sNt as t}from"./app-initial-70d544727061.js";t();export{e as getPluginTargetForReference};

@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{n as t,t as n}from"./createLucideIcon-BrIFp4GW-53d1fde3b1ca.js";var r;function i(){return(i=e((()=>{t(),r=n(`Option`,[[`path`,{d:`M3 3h6l6 18h6`,key:`ph9rgk`}],[`path`,{d:`M14 3h7`,key:`16f0ms`}]])})))()}export{r as n,i as t};
+//# sourceMappingURL=option-jlWsftSe-cab2be2d90f7.js.map

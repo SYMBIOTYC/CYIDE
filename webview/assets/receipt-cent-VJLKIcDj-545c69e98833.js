@@ -1,0 +1,1 @@
+import{n as e,t}from"./receipt-cent-VJLKIcDj-4d9ded493b04.js";e();export{t as default};

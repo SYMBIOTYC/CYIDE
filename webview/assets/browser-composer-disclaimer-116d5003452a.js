@@ -1,0 +1,1 @@
+import"./app-initial-4f5d48dfe382.js";import{i as e,n as t,t as n}from"./browser-composer-disclaimer-a51cee566d74.js";e();export{n as BrowserComposerDisclaimer,t as BrowserComposerDisclaimerMessage};

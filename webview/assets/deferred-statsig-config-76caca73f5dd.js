@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";function t(e,t){return!1}function n(e,t){}async function r(e,t){return e.getDynamicConfig(t)}function i(){return(i=e((()=>{})))()}export{r as i,n,t as r,i as t};
+//# sourceMappingURL=deferred-statsig-config-76caca73f5dd.js.map

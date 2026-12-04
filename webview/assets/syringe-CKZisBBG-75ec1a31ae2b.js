@@ -1,0 +1,1 @@
+import{n as e,t}from"./syringe-CKZisBBG-a3c82d1d07e8.js";e();export{t as default};

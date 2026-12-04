@@ -1,0 +1,1 @@
+import{ID as e,ND as t,PD as n}from"./app-initial-70d544727061.js";e(),t();export{n as mcpExtensionTabRouteParamsSchema};

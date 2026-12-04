@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-bed-e3a3666d48116a15.js";e();export{t as default};

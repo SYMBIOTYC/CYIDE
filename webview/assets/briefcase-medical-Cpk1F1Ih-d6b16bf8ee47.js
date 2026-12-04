@@ -1,0 +1,1 @@
+import{n as e,t}from"./briefcase-medical-Cpk1F1Ih-b9471d1a66f0.js";t();export{e as default};

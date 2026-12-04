@@ -1,0 +1,1 @@
+import{C4 as e,w4 as t}from"./app-initial-eb195f36ad6f.js";e();export{t as submitChatGptFollowUp};

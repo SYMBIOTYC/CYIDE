@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-square-power-f5878997be88ac7f.js";e();export{t as default};

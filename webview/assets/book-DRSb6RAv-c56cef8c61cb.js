@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{n as t,t as n}from"./createLucideIcon-BrIFp4GW-53d1fde3b1ca.js";var r;function i(){return(i=e((()=>{t(),r=n(`Book`,[[`path`,{d:`M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20`,key:`k3hazp`}]])})))()}export{i as n,r as t};
+//# sourceMappingURL=book-DRSb6RAv-c56cef8c61cb.js.map

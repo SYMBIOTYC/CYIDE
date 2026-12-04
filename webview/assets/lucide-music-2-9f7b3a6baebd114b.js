@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{n as t,t as n}from"./lucide-createLucideIcon-91d97291572eece3.js";var r;function i(){return(i=e((()=>{t(),r=n(`Music2`,[[`circle`,{cx:`8`,cy:`18`,r:`4`,key:`1fc0mg`}],[`path`,{d:`M12 18V2l7 4`,key:`g04rme`}]])})))()}export{i as n,r as t};
+//# sourceMappingURL=lucide-music-2-9f7b3a6baebd114b.js.map

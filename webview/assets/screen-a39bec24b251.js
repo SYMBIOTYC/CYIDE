@@ -1,0 +1,1 @@
+import"./app-initial-4f5d48dfe382.js";import{n as e,r as t}from"./screen-125752ee4124.js";t();export{e as ChatSeatAccessScreen};

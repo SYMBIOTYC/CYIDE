@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-hand-platter-22703aeaeacb4334.js";e();export{t as default};

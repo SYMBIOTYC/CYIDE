@@ -1,0 +1,1 @@
+import{n as e,t}from"./origami-Bk7nh9nL-c5959d75d02b.js";t();export{e as default};

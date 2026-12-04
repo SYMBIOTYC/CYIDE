@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{dAn as t,eIn as n,qkn as r,tIn as i,uAn as a}from"./app-initial-70d544727061.js";import{Rz as o,cB as s}from"./app-initial-4f5d48dfe382.js";var c,l;function u(){return(u=e((()=>{o(),i(),r(),c=s(n,(e,{get:t})=>t(a,e)),l=s(n,(e,{get:n})=>{if(n(c,e)){let{data:r,isError:i,isLoading:a}=n(t,e);return{data:r?.filter(t=>t.workspace_id===e),isError:i,isLoading:a}}return null})})))()}export{l as n,c as r,u as t};
+//# sourceMappingURL=workspace-team-recipient-suggestions-fd872f4c88f3.js.map

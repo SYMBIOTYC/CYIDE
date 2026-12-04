@@ -1,0 +1,1 @@
+import{n as e,t}from"./facebook-6nsOUaZs-1538f9f490ba.js";e();export{t as default};

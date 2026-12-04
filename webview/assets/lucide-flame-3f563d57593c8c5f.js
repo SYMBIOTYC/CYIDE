@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-flame-3a3c0ba8cd0cdbc6.js";e();export{t as default};

@@ -1,0 +1,1 @@
+import{n as e,t}from"./rectangle-ellipsis-CDrFdzFd-bf90f1358bd1.js";e();export{t as default};

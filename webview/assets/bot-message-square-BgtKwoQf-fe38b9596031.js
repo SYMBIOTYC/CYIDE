@@ -1,0 +1,1 @@
+import{n as e,t}from"./bot-message-square-BgtKwoQf-e97d90a8f0b0.js";t();export{e as default};

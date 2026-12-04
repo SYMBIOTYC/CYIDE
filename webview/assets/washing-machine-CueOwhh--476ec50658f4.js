@@ -1,0 +1,1 @@
+import{n as e,t}from"./washing-machine-CueOwhh--c8cebb933200.js";e();export{t as default};

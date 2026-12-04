@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-message-square-dashed-9aea2fed8c959a49.js";e();export{t as default};

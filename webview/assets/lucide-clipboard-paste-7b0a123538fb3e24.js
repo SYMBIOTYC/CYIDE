@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-clipboard-paste-b1487e5a53b35add.js";e();export{t as default};

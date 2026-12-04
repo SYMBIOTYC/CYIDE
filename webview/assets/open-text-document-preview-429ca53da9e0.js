@@ -1,0 +1,1 @@
+import{Xm as e,Zm as t}from"./app-initial-eb195f36ad6f.js";import"./app-initial-4f5d48dfe382.js";e();export{t as openChatGptTextDocumentPreview};

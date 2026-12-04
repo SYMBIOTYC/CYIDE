@@ -1,0 +1,1 @@
+import{n as e,t}from"./square-check-big-ByNremY3-ea581e0e6d54.js";e();export{t as default};

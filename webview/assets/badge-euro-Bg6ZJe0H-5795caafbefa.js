@@ -1,0 +1,1 @@
+import{n as e,t}from"./badge-euro-Bg6ZJe0H-7ea5e7410156.js";t();export{e as default};

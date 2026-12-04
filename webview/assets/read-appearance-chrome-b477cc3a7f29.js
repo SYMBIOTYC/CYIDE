@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{RNn as t,zNn as n}from"./app-initial-70d544727061.js";import{Dgn as r,_H as i,gH as a,pyn as o}from"./app-initial-eb195f36ad6f.js";async function s(e){let{chromeThemeSetting:t,codeThemeSetting:r}=o[e],a=await n(t),s=a==null?await n(r):void 0;return i(a,e,`extension`,s)}function c(){return(c=e((()=>{r(),a(),t()})))()}export{s as n,c as t};
+//# sourceMappingURL=read-appearance-chrome-b477cc3a7f29.js.map

@@ -1,0 +1,1 @@
+import{n as e,t}from"./legacy-compatibility-1505842a717a.js";e();export{t as assertCharacterWriteAllowed};

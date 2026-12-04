@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-sandwich-1b8b0d268b360576.js";e();export{t as default};

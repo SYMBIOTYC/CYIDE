@@ -1,0 +1,1 @@
+import{JL as e,YL as t}from"./app-initial-70d544727061.js";import"./app-initial-4f5d48dfe382.js";e();export{t as openTextFileEditorSidePanelTab};

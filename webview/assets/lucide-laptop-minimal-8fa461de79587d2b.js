@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-laptop-minimal-74732540dee71c77.js";e();export{t as default};

@@ -1,0 +1,1 @@
+import{n as e,t}from"./bell-ring-PpC2Mlun-6c4cfe000504.js";t();export{e as default};

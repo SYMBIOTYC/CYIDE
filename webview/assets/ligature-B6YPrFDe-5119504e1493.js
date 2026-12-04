@@ -1,0 +1,1 @@
+import{n as e,t}from"./ligature-B6YPrFDe-317c07f3cbda.js";e();export{t as default};

@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{Qjn as t,Xjn as n,eIn as r,tIn as i}from"./app-initial-70d544727061.js";import{Rz as a,mB as o}from"./app-initial-4f5d48dfe382.js";var s;function c(){return(c=e((()=>{a(),i(),n(),s=o(r,({accountId:e,userId:n})=>t(`workspace-joiner-setup-completed:${JSON.stringify([e,n])}`,!1))})))()}export{c as n,s as t};
+//# sourceMappingURL=completion-7b1037850fb6.js.map

@@ -1,0 +1,1 @@
+import{n as e,t}from"./snail-CZurTOga-4d1d59b00680.js";t();export{e as default};

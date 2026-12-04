@@ -1,0 +1,1 @@
+import"./app-initial-4f5d48dfe382.js";import"./mapbox-gl-af145f5aad75.js";import"./mapbox-gl-516af3bb9fe3.js";import{n as e,t}from"./mapbox-canvas-a07d691c555b.js";e();export{t as ChatGptMapboxCanvas};

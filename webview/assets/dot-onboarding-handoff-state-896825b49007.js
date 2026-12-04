@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{eIn as t,tIn as n}from"./app-initial-70d544727061.js";import{Rz as r,cB as i,vB as a}from"./app-initial-4f5d48dfe382.js";var o,s,c;function l(){return(l=e((()=>{r(),n(),o=a(t,()=>null),s=a(t,()=>null),c=i(t,(e,{get:t})=>{let n=t(o);return n?.conversationId===e?n.phase:null})})))()}export{l as i,o as n,c as r,s as t};
+//# sourceMappingURL=dot-onboarding-handoff-state-896825b49007.js.map

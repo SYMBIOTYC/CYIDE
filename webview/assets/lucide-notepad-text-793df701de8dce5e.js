@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-notepad-text-b3d9b58b26c94b42.js";e();export{t as default};

@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-sofa-7352f18c61559c15.js";e();export{t as default};

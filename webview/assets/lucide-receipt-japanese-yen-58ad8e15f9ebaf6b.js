@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-receipt-japanese-yen-98a402eb3b058e82.js";e();export{t as default};

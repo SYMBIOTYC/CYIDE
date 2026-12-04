@@ -1,0 +1,1 @@
+import{n as e,t}from"./arrow-big-down-BG8PSSyx-2e45bd0aee25.js";t();export{e as default};

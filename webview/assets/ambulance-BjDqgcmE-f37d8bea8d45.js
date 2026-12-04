@@ -1,0 +1,1 @@
+import{n as e,t}from"./ambulance-BjDqgcmE-c5d361a22649.js";e();export{t as default};

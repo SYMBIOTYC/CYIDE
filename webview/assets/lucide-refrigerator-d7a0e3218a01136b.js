@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-refrigerator-24ed1037b4d0d1cc.js";e();export{t as default};

@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-train-front-bc7a38f40f003fef.js";e();export{t as default};

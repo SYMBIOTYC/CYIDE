@@ -1,0 +1,1 @@
+import{n as e,t}from"./receipt-japanese-yen-BPTsaFHd-38e9fca26ab6.js";t();export{e as default};

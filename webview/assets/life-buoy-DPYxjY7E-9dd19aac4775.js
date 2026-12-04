@@ -1,0 +1,1 @@
+import{n as e,t}from"./life-buoy-DPYxjY7E-e93427db9696.js";t();export{e as default};

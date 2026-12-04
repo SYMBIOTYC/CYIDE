@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{QR as t,VR as n,grt as r,oz as i,z6 as a}from"./app-initial-4f5d48dfe382.js";function o(){let e=(0,s.c)(3),{search:t,hash:r}=i(),a;return e[0]!==r||e[1]!==t?(a=(0,c.jsx)(n,{replace:!0,to:{pathname:`/rosalind/application`,search:t,hash:r}}),e[0]=r,e[1]=t,e[2]=a):a=e[2],a}var s,c;function l(){return(l=e((()=>{s=r(),t(),c=a()})))()}l();export{o as RosalindCustomerStatusRoute};
+//# sourceMappingURL=page-e331a3a17ec9.js.map

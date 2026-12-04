@@ -1,0 +1,1 @@
+import"./app-initial-4f5d48dfe382.js";import"./shell-f82c9ec08cda.js";import{r as e,t}from"./checkout-page-809d1d6df7e9.js";e();export{t as CheckoutPage};

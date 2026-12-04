@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{n as t,t as n}from"./clipboard-pen-yWbhVbAU-2919099fe0c0.js";function r(){return(r=e((()=>{n()})))()}r();export{t as default};
+//# sourceMappingURL=clipboard-edit-CSD7Kr1H-61681f628b46.js.map

@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{_wn as t,cwn as n}from"./app-initial-70d544727061.js";import{MB as r,Rz as i,vB as a}from"./app-initial-4f5d48dfe382.js";var o,s;function c(){return(c=e((()=>{i(),t(),o=r(`LibraryFileVersionHistoryScope`,{key:({id:e})=>e,parent:n}),s=a(o,null)})))()}export{c as n,s as r,o as t};
+//# sourceMappingURL=scope-204c79be4ea3.js.map

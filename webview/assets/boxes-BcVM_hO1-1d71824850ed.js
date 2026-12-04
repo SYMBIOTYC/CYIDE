@@ -1,0 +1,1 @@
+import{n as e,t}from"./boxes-BcVM_hO1-d5c95d2b0fc7.js";t();export{e as default};

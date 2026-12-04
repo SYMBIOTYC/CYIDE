@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-wand-sparkles-4c94ac3d8aba8d42.js";e();export{t as default};

@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-train-front-tunnel-6d0867e6ab4f80c2.js";e();export{t as default};

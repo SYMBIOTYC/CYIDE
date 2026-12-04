@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-wind-arrow-down-2e939d08938a738f.js";e();export{t as default};

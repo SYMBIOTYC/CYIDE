@@ -1,0 +1,1 @@
+import"./app-initial-4f5d48dfe382.js";import{a as e,i as t,n,o as r,r as i,t as a}from"./open-chatgpt-entity-side-panel-ff95e96048aa.js";t();export{a as chatGptEntitySidePanelAvailable$,n as floatingEntity$,i as getParentBrandPanel,e as openChatGptEntityFloatingPanel,r as openChatGptEntitySidePanel};

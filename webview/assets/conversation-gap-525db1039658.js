@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{I6 as t,L6 as n,grt as r,z6 as i}from"./app-initial-4f5d48dfe382.js";function a(e){let n=(0,o.c)(5),{variant:r,className:i}=e,a=c[r===void 0?`item`:r],l;n[0]!==i||n[1]!==a?(l=t(`w-full shrink-0`,a,i),n[0]=i,n[1]=a,n[2]=l):l=n[2];let u;return n[3]===l?u=n[4]:(u=(0,s.jsx)(`div`,{"aria-hidden":!0,className:l}),n[3]=l,n[4]=u),u}var o,s,c;function l(){return(l=e((()=>{o=r(),n(),s=i(),c={activity:`h-3`,item:`h-4`,compact:`h-2`}})))()}export{l as n,a as t};
+//# sourceMappingURL=conversation-gap-525db1039658.js.map

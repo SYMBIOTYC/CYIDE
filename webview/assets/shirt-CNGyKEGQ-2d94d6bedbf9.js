@@ -1,0 +1,1 @@
+import{n as e,t}from"./shirt-CNGyKEGQ-85d3fd9ba535.js";e();export{t as default};

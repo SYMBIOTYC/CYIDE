@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-receipt-text-952d2780c5d6eb66.js";e();export{t as default};

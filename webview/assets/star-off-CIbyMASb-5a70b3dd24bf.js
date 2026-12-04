@@ -1,0 +1,1 @@
+import{n as e,t}from"./star-off-CIbyMASb-b66cf6c6975f.js";e();export{t as default};

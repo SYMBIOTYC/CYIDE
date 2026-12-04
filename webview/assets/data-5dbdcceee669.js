@@ -1,0 +1,1 @@
+import{o as e,t,v as n}from"./data-d7191dd77a9b.js";t();export{e as createDataStore,n as read};

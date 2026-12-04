@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{Dgn as t,gCn as n}from"./app-initial-eb195f36ad6f.js";function r(e){return{expectedIdentity:e,additionalHeaders:{"ChatGPT-Account-ID":e.accountId,[n]:e.accountId}}}function i(){return(i=e((()=>{t()})))()}export{r as n,i as t};
+//# sourceMappingURL=workspace-owner-request-e17e2de461c2.js.map

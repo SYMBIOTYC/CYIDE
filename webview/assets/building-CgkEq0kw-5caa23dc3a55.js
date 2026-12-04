@@ -1,0 +1,1 @@
+import{n as e,t}from"./building-CgkEq0kw-9c4764b5d8bd.js";e();export{t as default};

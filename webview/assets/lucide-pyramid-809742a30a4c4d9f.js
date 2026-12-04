@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-pyramid-307c4fe33b5ece09.js";e();export{t as default};

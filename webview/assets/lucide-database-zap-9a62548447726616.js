@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-database-zap-e8de6dbd0d1d937f.js";e();export{t as default};

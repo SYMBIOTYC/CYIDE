@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{n as t,t as n}from"./createLucideIcon-BrIFp4GW-53d1fde3b1ca.js";var r;function i(){return(i=e((()=>{t(),r=n(`Square`,[[`rect`,{width:`18`,height:`18`,x:`3`,y:`3`,rx:`2`,key:`afitv7`}]])})))()}export{r as n,i as t};
+//# sourceMappingURL=square-Bi2LiMbD-94c5df5bf315.js.map

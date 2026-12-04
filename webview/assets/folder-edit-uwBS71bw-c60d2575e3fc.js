@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{n as t,t as n}from"./folder-pen-CjT_cSnB-bf88f430de93.js";function r(){return(r=e((()=>{n()})))()}r();export{t as default};
+//# sourceMappingURL=folder-edit-uwBS71bw-c60d2575e3fc.js.map

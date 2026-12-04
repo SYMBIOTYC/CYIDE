@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{hc as t,mc as n}from"./app-initial-70d544727061.js";import{Sz as r,bz as i}from"./app-initial-4f5d48dfe382.js";var a;function o(){return(o=e((()=>{r(),t(),a={section:`mcp-settings`,id:`mcp-server-manager`,title:n(`mcp-settings`),description:i({id:`settings.section.mcp-settings.subtitle`,defaultMessage:`Connect external tools and data sources`,description:`Subtitle for MCP settings section`})}})))()}export{a as n,o as t};
+//# sourceMappingURL=mcp-settings-search-entry-dd40b806fd6a.js.map

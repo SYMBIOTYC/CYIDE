@@ -1,0 +1,1 @@
+import{n as e,t}from"./book-open-text-C4zfXl48-1d5c9493c1f1.js";t();export{e as default};

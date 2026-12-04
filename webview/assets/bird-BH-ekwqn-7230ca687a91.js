@@ -1,0 +1,1 @@
+import{n as e,t}from"./bird-BH-ekwqn-148031a1093f.js";e();export{t as default};

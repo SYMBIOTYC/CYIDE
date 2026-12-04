@@ -1,0 +1,1 @@
+import{n as e,t}from"./square-stack-DUHO9c98-9053f1064ee4.js";t();export{e as default};

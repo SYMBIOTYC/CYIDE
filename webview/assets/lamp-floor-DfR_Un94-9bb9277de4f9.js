@@ -1,0 +1,1 @@
+import{n as e,t}from"./lamp-floor-DfR_Un94-740ac262e053.js";e();export{t as default};

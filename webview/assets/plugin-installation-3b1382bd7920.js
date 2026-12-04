@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{CNn as t,oG as n,sG as r,wNn as i}from"./app-initial-70d544727061.js";async function a(e,n){t(e,`735391738`)&&await r(e,n,`learning`,!0,{showPinLimitToast:!1})}function o(){return(o=e((()=>{n(),i()})))()}o();export{a as handleLearningPluginInstalled};
+//# sourceMappingURL=plugin-installation-3b1382bd7920.js.map

@@ -1,0 +1,1 @@
+import"./app-initial-4f5d48dfe382.js";import{n as e,t}from"./page-rename-dialog-859557efcfba.js";e();export{t as PageRenameDialog};

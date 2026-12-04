@@ -1,0 +1,1 @@
+import"./app-initial-eb195f36ad6f.js";import"./app-initial-4f5d48dfe382.js";import{n as e,t}from"./composer-content-73ffd4039252.js";import"./send-integrity-d35d0cd7a054.js";e();export{t as ComposerContent};

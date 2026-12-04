@@ -1,0 +1,1 @@
+import{n as e,t}from"./alarm-clock-check-Iz2EgGaS-d745b2b28ab9.js";e();export{t as default};

@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{grt as t,z6 as n}from"./app-initial-4f5d48dfe382.js";import{n as r,r as i}from"./controls-c291f2de6c2a.js";import{n as a,t as o}from"./annotation-button-host-fd810d3fdf71.js";function s(e){let t=(0,c.c)(2),n;return t[0]===e?n=t[1]:(n=(0,l.jsx)(r,{...e,attachButton:o}),t[0]=e,t[1]=n),n}var c,l;function u(){return(u=e((()=>{c=t(),a(),i(),l=n()})))()}u();export{s as DetachedBrowserAnnotationButton};
+//# sourceMappingURL=annotation-button-7e1122cefee3.js.map

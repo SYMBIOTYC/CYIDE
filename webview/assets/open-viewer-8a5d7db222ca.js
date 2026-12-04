@@ -1,0 +1,1 @@
+import"./app-initial-4f5d48dfe382.js";import{n as e,r as t,t as n}from"./open-viewer-38e99d64a09f.js";e();export{n as FlashcardsDialog,t as openFlashcardsViewer};

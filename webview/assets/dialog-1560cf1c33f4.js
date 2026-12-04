@@ -1,0 +1,1 @@
+import"./app-initial-4f5d48dfe382.js";import{r as e,t}from"./dialog-7b6b686fb55e.js";e();export{t as JoinRequestsDialog};

@@ -1,0 +1,1 @@
+import{n as e,t}from"./monitor-smartphone-8h4L8Nwx-10c54ac5fa02.js";e();export{t as default};

@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-plane-takeoff-fa51bf96f20c30be.js";e();export{t as default};

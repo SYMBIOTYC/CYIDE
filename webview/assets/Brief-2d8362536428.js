@@ -1,0 +1,1 @@
+import"./app-initial-4f5d48dfe382.js";import{n as e,r as t,t as n}from"./Brief-7ca0a62bb0a7.js";t();export{n as BriefIcon,e as BriefIconSm};

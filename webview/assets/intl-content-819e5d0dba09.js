@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{Mz as t,Sz as n,grt as r}from"./app-initial-4f5d48dfe382.js";function i(e){let n=(0,a.c)(3),{children:r}=e,i=t(),o;return n[0]!==r||n[1]!==i?(o=r(i),n[0]=r,n[1]=i,n[2]=o):o=n[2],o}var a;function o(){return(o=e((()=>{a=r(),n()})))()}export{o as n,i as t};
+//# sourceMappingURL=intl-content-819e5d0dba09.js.map

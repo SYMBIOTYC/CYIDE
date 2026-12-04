@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-lectern-75716d25d3feb3f9.js";e();export{t as default};

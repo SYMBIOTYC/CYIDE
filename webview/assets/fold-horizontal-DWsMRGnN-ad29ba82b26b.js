@@ -1,0 +1,1 @@
+import{n as e,t}from"./fold-horizontal-DWsMRGnN-beafb7349b6c.js";e();export{t as default};

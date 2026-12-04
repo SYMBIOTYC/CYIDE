@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-badge-indian-rupee-767d3cd074a71b9c.js";e();export{t as default};

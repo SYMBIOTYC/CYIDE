@@ -1,0 +1,1 @@
+import"./app-initial-4f5d48dfe382.js";import{r as e,t}from"./appgen-page-6d96f571151c.js";e();export{t as AppgenPage};

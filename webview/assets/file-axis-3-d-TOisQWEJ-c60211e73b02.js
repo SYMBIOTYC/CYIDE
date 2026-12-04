@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{n as t,t as n}from"./file-axis-3d-_nBW3GqY-f0ae73b1c2ca.js";function r(){return(r=e((()=>{n()})))()}r();export{t as default};
+//# sourceMappingURL=file-axis-3-d-TOisQWEJ-c60211e73b02.js.map

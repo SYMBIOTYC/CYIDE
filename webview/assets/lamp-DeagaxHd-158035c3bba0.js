@@ -1,0 +1,1 @@
+import{n as e,t}from"./lamp-DeagaxHd-b8437925a6f4.js";t();export{e as default};

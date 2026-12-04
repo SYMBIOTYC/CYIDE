@@ -1,0 +1,1 @@
+import{n as e,t}from"./square-menu-BsN-K8Uo-2c8df6361542.js";e();export{t as default};

@@ -1,0 +1,1 @@
+import{n as e,t}from"./align-right-apihaT4N-1af05ed67138.js";e();export{t as default};

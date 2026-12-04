@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-tablets-81dc2f41aef05f0d.js";e();export{t as default};

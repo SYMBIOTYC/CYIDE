@@ -1,0 +1,1 @@
+import{n as e,t}from"./laptop-minimal-By8RL11k-6331bd7b3548.js";t();export{e as default};

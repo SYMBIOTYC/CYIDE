@@ -1,0 +1,1 @@
+import{n as e,t}from"./amphora-D82p4YiZ-507fa7f3655d.js";e();export{t as default};

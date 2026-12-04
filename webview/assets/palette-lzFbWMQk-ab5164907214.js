@@ -1,0 +1,1 @@
+import{n as e,t}from"./palette-lzFbWMQk-cfd904b8a3c2.js";e();export{t as default};

@@ -1,0 +1,1 @@
+import{n as e,t}from"./contact-B88nMcYM-3e30e1a79b61.js";e();export{t as default};

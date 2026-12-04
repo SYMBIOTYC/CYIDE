@@ -1,0 +1,1 @@
+import{n as e,t}from"./badge-percent-B2bssNwk-e6fba92ef828.js";t();export{e as default};

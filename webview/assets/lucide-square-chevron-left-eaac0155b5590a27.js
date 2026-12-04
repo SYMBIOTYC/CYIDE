@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{n as t,t as n}from"./lucide-createLucideIcon-91d97291572eece3.js";var r;function i(){return(i=e((()=>{t(),r=n(`SquareChevronLeft`,[[`rect`,{width:`18`,height:`18`,x:`3`,y:`3`,rx:`2`,key:`afitv7`}],[`path`,{d:`m14 16-4-4 4-4`,key:`ojs7w8`}]])})))()}export{i as n,r as t};
+//# sourceMappingURL=lucide-square-chevron-left-eaac0155b5590a27.js.map

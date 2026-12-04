@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-biceps-flexed-94448fc1ca72580f.js";e();export{t as default};

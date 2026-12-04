@@ -1,0 +1,1 @@
+import{n as e,t}from"./move-diagonal-imzv22ZC-7f37b92233f0.js";t();export{e as default};

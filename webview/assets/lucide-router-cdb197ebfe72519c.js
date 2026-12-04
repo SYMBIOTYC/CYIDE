@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-router-ce30c73b22cb3a22.js";e();export{t as default};

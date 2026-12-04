@@ -1,0 +1,1 @@
+import{n as e,t}from"./paint-bucket-DTzBFiPx-a7e6de7e606b.js";e();export{t as default};

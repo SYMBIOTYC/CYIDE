@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-file-axis-3d-61a91fd1ebbd004c.js";e();export{t as default};

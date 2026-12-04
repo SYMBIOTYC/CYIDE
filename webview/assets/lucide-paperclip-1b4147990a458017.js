@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-paperclip-ab1292c1c4fb4684.js";e();export{t as default};

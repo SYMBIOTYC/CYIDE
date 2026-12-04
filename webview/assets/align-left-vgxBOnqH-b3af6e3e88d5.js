@@ -1,0 +1,1 @@
+import{n as e,t}from"./align-left-vgxBOnqH-cc660f6f6d61.js";e();export{t as default};

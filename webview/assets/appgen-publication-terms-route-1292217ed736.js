@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{ba as t,ya as n}from"./app-initial-eb195f36ad6f.js";import{grt as r,z6 as i}from"./app-initial-4f5d48dfe382.js";function a(e){let t=(0,o.c)(3),{children:r}=e,i;t[0]===Symbol.for(`react.memo_cache_sentinel`)?(i=(0,s.jsx)(n,{showWhenUnseen:!0}),t[0]=i):i=t[0];let a;return t[1]===r?a=t[2]:(a=(0,s.jsxs)(s.Fragment,{children:[r,i]}),t[1]=r,t[2]=a),a}var o,s;function c(){return(c=e((()=>{o=r(),t(),s=i()})))()}export{c as n,a as t};
+//# sourceMappingURL=appgen-publication-terms-route-1292217ed736.js.map

@@ -1,0 +1,1 @@
+import{n as e,t}from"./square-arrow-down-left-CU48h-5H-c8bedba5f8b7.js";t();export{e as default};

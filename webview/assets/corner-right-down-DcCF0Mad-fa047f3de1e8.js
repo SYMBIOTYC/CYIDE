@@ -1,0 +1,1 @@
+import{n as e,t}from"./corner-right-down-DcCF0Mad-19fd2ec86c99.js";t();export{e as default};

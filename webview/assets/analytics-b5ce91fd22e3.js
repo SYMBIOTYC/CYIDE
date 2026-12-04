@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{bjn as t,vjn as n}from"./app-initial-70d544727061.js";import{D as r,KJ as i,k as a,sR as o}from"./app-initial-d9e337509c3b.js";function s(e,{failure:n,...a}){t(e,r,{...a,failedAttemptCount:a.failedAttemptCount==null?void 0:i(a.failedAttemptCount),failureReason:n?.failureReason,navigationPhase:n?.navigationPhase,navigationErrorCode:n?.navigationErrorCode==null?void 0:i(n.navigationErrorCode)})}function c(){return(c=e((()=>{o(),a(),n()})))()}export{s as n,c as t};
+//# sourceMappingURL=analytics-b5ce91fd22e3.js.map

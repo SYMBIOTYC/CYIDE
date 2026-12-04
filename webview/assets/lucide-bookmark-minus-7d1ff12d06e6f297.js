@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-bookmark-minus-c6ad737087a64bad.js";e();export{t as default};

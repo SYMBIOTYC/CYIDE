@@ -1,0 +1,1 @@
+import"./app-initial-4f5d48dfe382.js";import{n as e,r as t,t as n}from"./Appy-2143a468de6a.js";t();export{n as AppyIcon,e as AppyIconSm};

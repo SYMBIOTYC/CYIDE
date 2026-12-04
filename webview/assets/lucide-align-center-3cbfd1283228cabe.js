@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-align-center-fab31a745ad8f8cb.js";e();export{t as default};

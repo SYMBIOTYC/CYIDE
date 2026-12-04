@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-scissors-line-dashed-857ad26cef7c74e8.js";e();export{t as default};

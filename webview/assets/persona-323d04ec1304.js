@@ -1,0 +1,1 @@
+import{n as e,t}from"./persona-ef4bc59961d7.js";t();export{e as startAgeVerification};

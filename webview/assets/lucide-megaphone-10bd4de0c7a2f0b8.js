@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-megaphone-9bc275f4531008e1.js";e();export{t as default};

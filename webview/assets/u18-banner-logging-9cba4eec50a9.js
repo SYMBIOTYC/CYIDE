@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{Sjn as t,vjn as n}from"./app-initial-70d544727061.js";import{n as r,t as i}from"./current-family-account-c4fb680cec27.js";function a(e,n,i){r(e,n)&&e.get(t).logU18ModelPolicyBannerEvent?.(i==null?`U18 Model Policy Banner Shown`:`U18 Model Policy Banner Clicked`,{user_id:n.userId,account_id:n.accountId,timestamp_iso:new Date().toISOString(),cta:i})}function o(){return(o=e((()=>{n(),i()})))()}export{a as n,o as t};
+//# sourceMappingURL=u18-banner-logging-9cba4eec50a9.js.map

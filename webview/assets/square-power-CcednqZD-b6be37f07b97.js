@@ -1,0 +1,1 @@
+import{n as e,t}from"./square-power-CcednqZD-c8653b1b4bc8.js";t();export{e as default};

@@ -1,0 +1,1 @@
+import{n as e,t}from"./flag-triangle-left-CsXS_7Dz-8509b9ba63ba.js";t();export{e as default};

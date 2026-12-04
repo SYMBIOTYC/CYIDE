@@ -1,0 +1,1 @@
+import{n as e,t}from"./refrigerator-DcnK3UR0-7b791a339b5d.js";t();export{e as default};

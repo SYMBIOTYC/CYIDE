@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{DIt as t,GUt as n,Qyt as r,WUt as i,fdt as a,pdt as o,ubt as s}from"./app-initial-eb195f36ad6f.js";function c(e,n){let r=a(n),o=new URLSearchParams(e).get(`prompt`)??``,s=`@${r}`;o.startsWith(s)&&(o.length===s.length||/[\s\p{P}]/u.test(o[s.length]))&&(o=o.slice(s.length));let c=o.replaceAll(`](`,`]\\(`);return{prefillPrompt:`${t(s,i(n.plugin.id))} ${c}`,prefillPromptFormat:`plain`}}function l(){return(l=e((()=>{o(),n(),r(),s()})))()}export{l as n,c as t};
+//# sourceMappingURL=composer-prefill-a4ee46bf6b90.js.map

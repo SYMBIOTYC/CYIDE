@@ -1,0 +1,1 @@
+import{n as e,r as t}from"./dist-8e5f163b9499.js";e();export{t as javascript};

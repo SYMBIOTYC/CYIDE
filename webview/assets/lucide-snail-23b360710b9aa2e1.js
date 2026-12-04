@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-snail-c670723e6b89b3f7.js";e();export{t as default};

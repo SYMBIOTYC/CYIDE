@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{Dtt as t,X5 as n,_et as r}from"./app-initial-4f5d48dfe382.js";var i;function a(){return(a=e((()=>{n(),i=t({protocol:/^https$/}).or(r()).nullish().catch(null)})))()}export{a as n,i as t};
+//# sourceMappingURL=icon-value-5013874dd22c.js.map

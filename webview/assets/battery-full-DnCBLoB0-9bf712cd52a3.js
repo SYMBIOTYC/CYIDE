@@ -1,0 +1,1 @@
+import{n as e,t}from"./battery-full-DnCBLoB0-409b7d21579f.js";t();export{e as default};

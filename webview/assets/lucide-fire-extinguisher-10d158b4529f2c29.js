@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-fire-extinguisher-a303b6d6172a6c63.js";e();export{t as default};

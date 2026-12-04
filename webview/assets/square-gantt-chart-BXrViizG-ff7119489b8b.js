@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{n as t,t as n}from"./square-chart-gantt-BUfw2DKq-cd522807dab7.js";function r(){return(r=e((()=>{t()})))()}r();export{n as default};
+//# sourceMappingURL=square-gantt-chart-BXrViizG-ff7119489b8b.js.map

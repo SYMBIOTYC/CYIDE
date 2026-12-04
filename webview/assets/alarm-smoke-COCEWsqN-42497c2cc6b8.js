@@ -1,0 +1,1 @@
+import{n as e,t}from"./alarm-smoke-COCEWsqN-11bd9e7173d7.js";e();export{t as default};

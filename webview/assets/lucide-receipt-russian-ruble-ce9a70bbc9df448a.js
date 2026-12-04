@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-receipt-russian-ruble-79953bcecf76f95f.js";e();export{t as default};

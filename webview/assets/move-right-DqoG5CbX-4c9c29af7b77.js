@@ -1,0 +1,1 @@
+import{n as e,t}from"./move-right-DqoG5CbX-d0073e9fbcdd.js";t();export{e as default};

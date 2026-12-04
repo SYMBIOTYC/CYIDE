@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-hand-coins-80b17d41eb4d78c1.js";e();export{t as default};

@@ -1,0 +1,1 @@
+import{n as e,t}from"./square-Bi2LiMbD-94c5df5bf315.js";t();export{e as default};

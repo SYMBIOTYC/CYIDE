@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-salad-b1727cca11c01f97.js";e();export{t as default};

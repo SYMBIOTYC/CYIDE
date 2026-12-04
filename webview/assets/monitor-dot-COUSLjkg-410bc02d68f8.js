@@ -1,0 +1,1 @@
+import{n as e,t}from"./monitor-dot-COUSLjkg-8b567989b063.js";e();export{t as default};

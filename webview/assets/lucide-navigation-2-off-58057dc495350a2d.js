@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-navigation-2-off-f14bb45a33e11ed4.js";e();export{t as default};

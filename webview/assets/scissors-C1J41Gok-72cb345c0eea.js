@@ -1,0 +1,1 @@
+import{n as e,t}from"./scissors-C1J41Gok-f2e56c8d0387.js";t();export{e as default};

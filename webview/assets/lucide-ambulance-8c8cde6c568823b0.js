@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-ambulance-2ece85c39a9f4c95.js";e();export{t as default};

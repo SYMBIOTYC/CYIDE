@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-rectangle-ellipsis-c2be3b9a0110265e.js";e();export{t as default};

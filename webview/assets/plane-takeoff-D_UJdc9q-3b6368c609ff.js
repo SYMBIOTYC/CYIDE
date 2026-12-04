@@ -1,0 +1,1 @@
+import{n as e,t}from"./plane-takeoff-D_UJdc9q-da9966181f27.js";t();export{e as default};

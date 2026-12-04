@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{_rt as t}from"./app-initial-4f5d48dfe382.js";var n,r;function i(){return(i=e((()=>{n=t(),r=(0,n.createContext)(void 0)})))()}export{i as n,r as t};
+//# sourceMappingURL=markdown-card-context-8880a89393c8.js.map

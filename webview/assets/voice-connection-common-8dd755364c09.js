@@ -1,0 +1,1 @@
+import{r as e,t}from"./voice-connection-common-e6a7c19d039b.js";t();export{e as waitForOpenDataChannel};

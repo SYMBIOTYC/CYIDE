@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-mail-warning-db8ccf2418f98ac8.js";e();export{t as default};

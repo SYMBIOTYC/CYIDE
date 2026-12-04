@@ -1,0 +1,1 @@
+import{n as e,t}from"./open-discovery-d96e60810dbd.js";t();export{e as openWorkspaceDiscovery};

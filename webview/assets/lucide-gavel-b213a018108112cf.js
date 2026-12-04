@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-gavel-498bd87a3e20d2fc.js";e();export{t as default};

@@ -1,0 +1,1 @@
+import{n as e,t}from"./shrink-GGvKvMKc-de9d65e1d14f.js";e();export{t as default};

@@ -1,0 +1,1 @@
+import{n as e,t}from"./tangent-D0OvDrIc-dae34f1dff5c.js";t();export{e as default};

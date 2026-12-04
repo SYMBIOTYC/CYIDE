@@ -1,0 +1,1 @@
+import{n as e,t}from"./tickets-plane-feK1S728-bd01988955ad.js";e();export{t as default};

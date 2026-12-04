@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-dices-2e10ceba2c294140.js";e();export{t as default};

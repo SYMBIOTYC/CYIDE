@@ -1,0 +1,1 @@
+import{n as e,t}from"./square-user-round-CO9Ea-gH-7039a7d7f5d4.js";t();export{e as default};

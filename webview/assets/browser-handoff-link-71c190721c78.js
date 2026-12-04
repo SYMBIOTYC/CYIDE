@@ -1,0 +1,1 @@
+import"./app-initial-4f5d48dfe382.js";import{n as e,r as t}from"./browser-handoff-link-14c944baeece.js";t();export{e as LocalBrowserHandoffLink};

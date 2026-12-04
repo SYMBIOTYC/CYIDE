@@ -1,0 +1,1 @@
+import"./app-initial-4f5d48dfe382.js";import{r as e,t}from"./panel-31d34b464f37.js";e();export{t as CoursePanelTab};

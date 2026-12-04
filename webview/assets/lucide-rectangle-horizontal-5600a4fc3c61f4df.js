@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-rectangle-horizontal-eabe35ccb9ba583a.js";e();export{t as default};

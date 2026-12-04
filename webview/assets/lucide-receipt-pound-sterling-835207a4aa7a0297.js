@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-receipt-pound-sterling-db750efff885d698.js";e();export{t as default};

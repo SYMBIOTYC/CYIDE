@@ -1,0 +1,1 @@
+import"./app-initial-4f5d48dfe382.js";import{n as e,r as t,t as n}from"./Stax-e74275b62809.js";t();export{n as StaxIcon,e as StaxIconSm};

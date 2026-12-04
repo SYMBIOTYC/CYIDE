@@ -1,0 +1,1 @@
+import"./app-initial-eb195f36ad6f.js";import{o as e,t}from"./plugin-suggestion-lifecycle-7699b8d5707f.js";t();export{e as recordPluginSuggestionInstallation};

@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-copyright-2ba4d5548c4f14f5.js";e();export{t as default};

@@ -1,0 +1,1 @@
+import{n as e,t}from"./sticker-BU4cXjFC-5ac13029b8e5.js";e();export{t as default};

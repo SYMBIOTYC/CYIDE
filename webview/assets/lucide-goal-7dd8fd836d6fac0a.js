@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-goal-4c758714d5bf9a06.js";e();export{t as default};

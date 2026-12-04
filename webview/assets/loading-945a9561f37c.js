@@ -1,0 +1,1 @@
+import"./app-initial-4f5d48dfe382.js";import{n as e,r as t}from"./loading-95a3250e271c.js";t();export{e as TeamSpaceHomeLoading};

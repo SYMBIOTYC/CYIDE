@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-arrow-big-right-561d0e32215ffb0a.js";e();export{t as default};

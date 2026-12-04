@@ -1,0 +1,1 @@
+import{n as e,r as t}from"./portable-attachment-thumbnail-d54f54214c43.js";e();export{t as renderPortableAttachmentThumbnail};

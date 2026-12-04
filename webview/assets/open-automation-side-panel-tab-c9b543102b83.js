@@ -1,0 +1,1 @@
+import"./app-initial-4f5d48dfe382.js";import{a as e,i as t,n,o as r,r as i,t as a}from"./open-automation-side-panel-tab-5024d431924f.js";a();export{n as openAutomationSidePanelTab,i as openAutomationSuggestionSidePanelTab,t as openSiteAutomationSidePanelTab,e as prepareSiteAutomationDialog,r as restoreAutomationSidePanelTab};

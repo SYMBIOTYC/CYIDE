@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-fast-forward-a3434655379ff419.js";e();export{t as default};

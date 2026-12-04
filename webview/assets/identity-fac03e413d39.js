@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{Epn as t,_pn as n,jpn as r}from"./app-initial-eb195f36ad6f.js";function i(e){if(!a(e))throw Error(`The active owner onboarding identity changed`)}function a(e){let t=n();return!r()&&t?.userId===e.userId&&t.accountId===e.workspaceId}function o(){return(o=e((()=>{t()})))()}export{o as n,a as r,i as t};
+//# sourceMappingURL=identity-fac03e413d39.js.map

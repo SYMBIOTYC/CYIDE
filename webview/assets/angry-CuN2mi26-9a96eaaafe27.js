@@ -1,0 +1,1 @@
+import{n as e,t}from"./angry-CuN2mi26-8d725e03932e.js";e();export{t as default};

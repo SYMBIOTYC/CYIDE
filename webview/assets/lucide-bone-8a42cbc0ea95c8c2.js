@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-bone-9550d305d2321677.js";e();export{t as default};

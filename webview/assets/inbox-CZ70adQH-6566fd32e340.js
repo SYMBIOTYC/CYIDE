@@ -1,0 +1,1 @@
+import{n as e,t}from"./inbox-CZ70adQH-e18f453a1a69.js";e();export{t as default};

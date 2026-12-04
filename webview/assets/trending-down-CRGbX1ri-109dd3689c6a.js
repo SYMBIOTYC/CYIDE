@@ -1,0 +1,1 @@
+import{n as e,t}from"./trending-down-CRGbX1ri-53b9fbb8e71a.js";t();export{e as default};

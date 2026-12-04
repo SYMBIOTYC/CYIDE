@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-square-square-5e5962b3b30fadea.js";e();export{t as default};

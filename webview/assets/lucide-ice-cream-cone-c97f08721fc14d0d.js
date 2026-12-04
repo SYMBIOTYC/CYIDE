@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-ice-cream-cone-89af20d579dc837f.js";e();export{t as default};

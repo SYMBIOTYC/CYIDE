@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{Gjn as t,Hjn as n,Jjn as r,Vjn as i}from"./app-initial-70d544727061.js";import{ymn as a}from"./app-initial-eb195f36ad6f.js";function o(e){if(n(e))return`education`;if(t(e)||r(e))return`business`;switch(e){case a.FREE:case a.GO:case a.PLUS:case a.PRO:case a.PROMAX:case a.PROLITE:return`individual`;default:return`fallback`}}function s(){return(s=e((()=>{i()})))()}export{s as n,o as t};
+//# sourceMappingURL=template-plan-group-94c1a3615b6f.js.map

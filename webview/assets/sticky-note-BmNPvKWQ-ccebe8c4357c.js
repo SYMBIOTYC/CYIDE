@@ -1,0 +1,1 @@
+import{n as e,t}from"./sticky-note-BmNPvKWQ-47cabcdd6c5c.js";e();export{t as default};

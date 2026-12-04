@@ -1,0 +1,1 @@
+import{n as e,t}from"./chart-scatter-DDffYThc-cca50eb6013d.js";e();export{t as default};

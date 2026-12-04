@@ -1,0 +1,1 @@
+import{n as e,t}from"./spell-check-2-BzfCkBVp-ec38dfa3b6c0.js";t();export{e as default};

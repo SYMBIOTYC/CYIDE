@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{Cnn as t,Ktn as n,ytn as r}from"./app-initial-eb195f36ad6f.js";import{cl as i,ll as a}from"./app-initial-5e2e39c4cad4.js";var o;function s(){return(s=e((()=>{t(),i(),o={canvas:r,document:n,file:n,presentation:a.presentation[16],spreadsheet:a.spreadsheet[16]}})))()}export{o as n,s as t};
+//# sourceMappingURL=icons-9903fd68a20c.js.map

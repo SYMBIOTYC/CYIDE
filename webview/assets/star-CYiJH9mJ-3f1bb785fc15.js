@@ -1,0 +1,1 @@
+import{n as e,t}from"./star-CYiJH9mJ-ff9222f2b089.js";t();export{e as default};

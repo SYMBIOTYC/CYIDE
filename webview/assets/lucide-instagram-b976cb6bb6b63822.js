@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-instagram-33a6b037c8571acd.js";e();export{t as default};

@@ -1,0 +1,1 @@
+import{n as e,t}from"./receipt-text-BJkf5kzf-849af5777aa0.js";e();export{t as default};

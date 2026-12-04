@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-biohazard-ff691b9a47fa5dfa.js";e();export{t as default};

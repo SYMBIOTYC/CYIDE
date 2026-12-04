@@ -1,0 +1,1 @@
+import{n as e,t}from"./russian-ruble-BcT8s0km-c8315e43e3f9.js";t();export{e as default};

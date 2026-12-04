@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-remove-formatting-553d452cce9a0ebb.js";e();export{t as default};

@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-ligature-1979ac12be63d09f.js";e();export{t as default};

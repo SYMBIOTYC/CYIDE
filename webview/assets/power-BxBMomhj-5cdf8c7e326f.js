@@ -1,0 +1,1 @@
+import{n as e,t}from"./power-BxBMomhj-6088290497e0.js";e();export{t as default};

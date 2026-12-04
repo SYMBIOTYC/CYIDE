@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-alarm-smoke-baa9eff8867ab2b6.js";e();export{t as default};

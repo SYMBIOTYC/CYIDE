@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-speech-472f802fc63b1805.js";e();export{t as default};

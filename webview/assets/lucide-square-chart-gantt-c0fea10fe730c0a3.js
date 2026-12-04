@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-square-chart-gantt-bce9889826b79f79.js";e();export{t as default};

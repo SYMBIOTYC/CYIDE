@@ -1,0 +1,1 @@
+import{n as e,t}from"./battery-medium-C1MaLWGh-2374b0ca2543.js";t();export{e as default};

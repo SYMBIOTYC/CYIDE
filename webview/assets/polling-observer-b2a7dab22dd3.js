@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{Rz as t,Uz as n,grt as r}from"./app-initial-4f5d48dfe382.js";import{a as i,i as a,o}from"./state-678b3d481650.js";function s(e){let t=(0,c.c)(2),{tracked:r}=e,i;return t[0]===r?i=t[1]:(i=a(r),t[0]=r,t[1]=i),n(o,i),null}var c;function l(){return(l=e((()=>{c=r(),t(),i()})))()}export{l as n,s as t};
+//# sourceMappingURL=polling-observer-b2a7dab22dd3.js.map

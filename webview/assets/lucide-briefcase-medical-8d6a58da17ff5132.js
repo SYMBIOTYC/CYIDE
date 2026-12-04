@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-briefcase-medical-2583a23046364940.js";e();export{t as default};

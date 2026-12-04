@@ -1,0 +1,1 @@
+import{n as e,t}from"./mountain-snow-IvMhk_6h-2e52b2ca2e28.js";e();export{t as default};

@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-building-22e0d7a2202f55c5.js";e();export{t as default};

@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-sailboat-28d1a6d3759a5eda.js";e();export{t as default};

@@ -1,0 +1,1 @@
+import{n as e,t}from"./thumbs-up-ClvSbpC4-3afc77fc6d5d.js";e();export{t as default};

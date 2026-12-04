@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-swiss-franc-88bab9804114964b.js";e();export{t as default};

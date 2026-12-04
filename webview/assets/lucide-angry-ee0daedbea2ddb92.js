@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-angry-ffd5544c6a07f7e0.js";e();export{t as default};

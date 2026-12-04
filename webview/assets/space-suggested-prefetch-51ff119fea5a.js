@@ -1,0 +1,1 @@
+import{Jy as e,Xy as t,Yy as n,Zy as r,qy as i}from"./app-initial-70d544727061.js";import"./app-initial-4f5d48dfe382.js";t();export{i as LIBRARY_BROWSE_STALE_TIME_MS,e as fetchSuggestedLibraryPage,n as getSpaceSuggestedQueryOptions,r as prefetchSpaceSuggested};

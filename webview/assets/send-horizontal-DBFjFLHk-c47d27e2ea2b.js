@@ -1,0 +1,1 @@
+import{n as e,t}from"./send-horizontal-DBFjFLHk-a4f91c65153d.js";e();export{t as default};

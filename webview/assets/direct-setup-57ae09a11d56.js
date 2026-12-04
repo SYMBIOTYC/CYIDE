@@ -1,0 +1,1 @@
+import"./shared-dot-plugins-a232f965192c.js";import{n as e,t}from"./direct-setup-db8afabff11a.js";e();export{t as completeSharedDotConnectionSetup};

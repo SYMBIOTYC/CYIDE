@@ -1,0 +1,1 @@
+import{n as e,t}from"./heading-6-Dieeq7X9-9621e3257d4f.js";e();export{t as default};

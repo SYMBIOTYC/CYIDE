@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-phone-call-7e7538790fcfd901.js";e();export{t as default};

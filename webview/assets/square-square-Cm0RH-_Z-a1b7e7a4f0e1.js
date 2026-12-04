@@ -1,0 +1,1 @@
+import{n as e,t}from"./square-square-Cm0RH-_Z-469613fddd2b.js";t();export{e as default};

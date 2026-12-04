@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{eIn as t,njn as n,tIn as r,wNn as i}from"./app-initial-70d544727061.js";import{Rz as a,cB as o}from"./app-initial-4f5d48dfe382.js";var s;function c(){return(c=e((()=>{a(),r(),n(),i(),s=o(t,(e,{get:t})=>!1)})))()}export{s as n,c as t};
+//# sourceMappingURL=plugin-detail-settings-enabled-5fda4c473e1b.js.map

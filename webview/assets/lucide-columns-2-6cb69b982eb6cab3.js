@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-columns-2-c5b39998c17ee855.js";e();export{t as default};

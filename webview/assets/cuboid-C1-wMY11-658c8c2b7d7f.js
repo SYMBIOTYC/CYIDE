@@ -1,0 +1,1 @@
+import{n as e,t}from"./cuboid-C1-wMY11-f1bad33669fe.js";e();export{t as default};

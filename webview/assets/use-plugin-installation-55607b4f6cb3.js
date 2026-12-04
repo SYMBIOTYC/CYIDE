@@ -1,0 +1,1 @@
+import{$Mt as e,QMt as t,XMt as n,YMt as r,ZMt as i,eNt as a,tNt as o}from"./app-initial-70d544727061.js";import"./app-initial-4f5d48dfe382.js";r();export{n as installPlugin,i as isPluginInstallationActive,t as isPluginUninstalling,e as prefetchPluginInstallation,a as resumePluginInstallationAfterOAuth,o as usePluginInstallation};

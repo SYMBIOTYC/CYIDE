@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-badge-swiss-franc-1fe2fc470db4ab9a.js";e();export{t as default};

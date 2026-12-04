@@ -1,0 +1,1 @@
+import{n as e,t}from"./train-front-CvVriylL-84c80a8b3050.js";e();export{t as default};

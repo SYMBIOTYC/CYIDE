@@ -1,0 +1,1 @@
+import{n as e,t}from"./vote-BGhfYaAg-813bb79eb79c.js";e();export{t as default};

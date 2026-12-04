@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-mic-vocal-1fc0a3657ffd6e96.js";e();export{t as default};

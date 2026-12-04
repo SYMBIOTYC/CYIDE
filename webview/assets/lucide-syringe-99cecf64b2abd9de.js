@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-syringe-8a0c3e6eadf0617c.js";e();export{t as default};

@@ -1,0 +1,1 @@
+import{n as e,t}from"./fish-CaM0sM43-41cb16efe5a6.js";e();export{t as default};

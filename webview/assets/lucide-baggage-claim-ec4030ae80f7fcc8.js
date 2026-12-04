@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-baggage-claim-c04be764b807ab5f.js";e();export{t as default};

@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{$En as t,QEn as n}from"./app-initial-70d544727061.js";import{hhn as r,vhn as i}from"./app-initial-eb195f36ad6f.js";import{R6 as a}from"./app-initial-4f5d48dfe382.js";function o(e){n(e,`1883649599`,{disableExposureLog:!0}).get(`checkout_loading_perf_enabled`,!1)&&(0,s.preload)(c,{as:`script`,nonce:r()})}var s,c;function l(){return(l=e((()=>{s=a(),i(),t(),c=`https://js.stripe.com/basil/stripe.js`})))()}export{l as n,o as r,c as t};
+//# sourceMappingURL=stripe-script-c4a1e8a6f0d6.js.map

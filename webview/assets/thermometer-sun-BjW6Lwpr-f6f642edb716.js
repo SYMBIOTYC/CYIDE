@@ -1,0 +1,1 @@
+import{n as e,t}from"./thermometer-sun-BjW6Lwpr-905a6d9838a2.js";t();export{e as default};

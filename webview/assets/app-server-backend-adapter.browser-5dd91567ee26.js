@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-428824ca0286.js";import{Dgn as t,WEn as n}from"./app-initial-eb195f36ad6f.js";var r;function i(){return(i=e((()=>{t(),r=new n})))()}i();export{r as appServerBackendAdapter};
+//# sourceMappingURL=app-server-backend-adapter.browser-5dd91567ee26.js.map

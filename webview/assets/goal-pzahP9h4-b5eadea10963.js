@@ -1,0 +1,1 @@
+import{n as e,t}from"./goal-pzahP9h4-3ad83315dd9c.js";t();export{e as default};

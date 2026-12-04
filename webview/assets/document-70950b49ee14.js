@@ -1,0 +1,1 @@
+import{GBt as e,JBt as t,UBt as n,qBt as r}from"./app-initial-70d544727061.js";import"./app-initial-4f5d48dfe382.js";n();export{e as readPageDocument,r as updatePageDocument,t as updatePageTitle};

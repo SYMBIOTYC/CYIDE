@@ -1,0 +1,1 @@
+import"./contracts-1870154aa322.js";import{n as e,t}from"./eligibility-fca0736c634a.js";e();export{t as getMigrationEligibility};

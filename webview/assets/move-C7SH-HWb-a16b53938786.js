@@ -1,0 +1,1 @@
+import{n as e,t}from"./move-C7SH-HWb-4ba6d12879d7.js";e();export{t as default};

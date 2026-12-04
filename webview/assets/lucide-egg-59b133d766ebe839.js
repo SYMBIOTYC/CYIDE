@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-egg-2c40b853d3c70d1c.js";e();export{t as default};

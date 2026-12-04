@@ -1,0 +1,1 @@
+import{n as e,t}from"./badge-cent-Bbv8yjML-f29c05546b76.js";t();export{e as default};

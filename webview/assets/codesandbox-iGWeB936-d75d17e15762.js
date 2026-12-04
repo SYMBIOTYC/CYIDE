@@ -1,0 +1,1 @@
+import{n as e,t}from"./codesandbox-iGWeB936-f39cd4dea1fa.js";t();export{e as default};

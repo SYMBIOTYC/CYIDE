@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-scan-barcode-3139c18d23b6ebce.js";e();export{t as default};

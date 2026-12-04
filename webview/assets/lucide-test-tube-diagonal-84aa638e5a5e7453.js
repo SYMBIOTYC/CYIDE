@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-test-tube-diagonal-e438e9b1e9f04eb4.js";e();export{t as default};

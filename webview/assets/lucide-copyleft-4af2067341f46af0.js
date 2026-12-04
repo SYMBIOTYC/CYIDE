@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-copyleft-f500405d6cf87063.js";e();export{t as default};

@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-chevron-left-4c6dd6cad32c9ee4.js";e();export{t as default};
