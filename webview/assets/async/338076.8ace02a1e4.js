@@ -1,0 +1,3 @@
+/*! LICENSE: 338076.8ace02a1e4.js.LICENSE.txt */
+export const __rspack_esm_ids=[338076];export const __webpack_modules__={ZxDG(s,a,e){e.r(a);let d=(0,e("H3Fi").c)("Lasso",[["path",{d:"M7 22a5 5 0 0 1-2-4",key:"umushi"}],["path",{d:"M3.3 14A6.8 6.8 0 0 1 2 10c0-4.4 4.5-8 10-8s10 3.6 10 8-4.5 8-10 8a12 12 0 0 1-5-1",key:"146dds"}],["path",{d:"M5 18a2 2 0 1 0 0-4 2 2 0 0 0 0 4z",key:"bq3ynw"}]]);e.d(a,{},{default:d})}};
+//# sourceMappingURL=338076.8ace02a1e4.js.map

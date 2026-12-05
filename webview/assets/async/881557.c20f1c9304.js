@@ -1,0 +1,3 @@
+/*! LICENSE: 881557.c20f1c9304.js.LICENSE.txt */
+export const __rspack_esm_ids=[881557];export const __webpack_modules__={YxT5(e,c,l){l.r(c);let o=(0,l("H3Fi").c)("CirclePlay",[["circle",{cx:"12",cy:"12",r:"10",key:"1mglay"}],["polygon",{points:"10 8 16 12 10 16 10 8",key:"1cimsy"}]]);l.d(c,{},{default:o})},OoQI(e,c,l){l.r(c);var o=l("YxT5");l.d(c,{default:()=>o.default})}};
+//# sourceMappingURL=881557.c20f1c9304.js.map

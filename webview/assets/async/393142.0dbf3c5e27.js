@@ -1,0 +1,3 @@
+/*! LICENSE: 393142.0dbf3c5e27.js.LICENSE.txt */
+export const __rspack_esm_ids=[393142];export const __webpack_modules__={VHib(a,e,t){t.r(e);let d=(0,t("H3Fi").c)("Hand",[["path",{d:"M18 11V6a2 2 0 0 0-2-2a2 2 0 0 0-2 2",key:"1fvzgz"}],["path",{d:"M14 10V4a2 2 0 0 0-2-2a2 2 0 0 0-2 2v2",key:"1kc0my"}],["path",{d:"M10 10.5V6a2 2 0 0 0-2-2a2 2 0 0 0-2 2v8",key:"10h0bg"}],["path",{d:"M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15",key:"1s1gnw"}]]);t.d(e,{},{default:d})}};
+//# sourceMappingURL=393142.0dbf3c5e27.js.map

@@ -1,0 +1,3 @@
+/*! LICENSE: 384390.e94f222607.js.LICENSE.txt */
+export const __rspack_esm_ids=[384390];export const __webpack_modules__={lDfk(e,t,a){a.r(t);let k=(0,a("H3Fi").c)("Antenna",[["path",{d:"M2 12 7 2",key:"117k30"}],["path",{d:"m7 12 5-10",key:"1tvx22"}],["path",{d:"m12 12 5-10",key:"ev1o1a"}],["path",{d:"m17 12 5-10",key:"1e4ti3"}],["path",{d:"M4.5 7h15",key:"vlsxkz"}],["path",{d:"M12 16v6",key:"c8a4gj"}]]);a.d(t,{},{default:k})}};
+//# sourceMappingURL=384390.e94f222607.js.map

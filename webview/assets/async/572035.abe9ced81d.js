@@ -1,0 +1,3 @@
+/*! LICENSE: 572035.abe9ced81d.js.LICENSE.txt */
+export const __rspack_esm_ids=[572035];export const __webpack_modules__={NVGO(e,l,o){o.r(l);let p=(0,o("H3Fi").c)("ReplyAll",[["polyline",{points:"7 17 2 12 7 7",key:"t83bqg"}],["polyline",{points:"12 17 7 12 12 7",key:"1g4ajm"}],["path",{d:"M22 18v-2a4 4 0 0 0-4-4H7",key:"1fcyog"}]]);o.d(l,{},{default:p})}};
+//# sourceMappingURL=572035.abe9ced81d.js.map

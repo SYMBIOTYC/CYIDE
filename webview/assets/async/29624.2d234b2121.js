@@ -1,0 +1,3 @@
+/*! LICENSE: 29624.2d234b2121.js.LICENSE.txt */
+export const __rspack_esm_ids=[29624];export const __webpack_modules__={UZWN(t,e,a){a.r(e);var d=a("TntB");a.d(e,{default:()=>d.default})},TntB(t,e,a){a.r(e);let d=(0,a("H3Fi").c)("SquareActivity",[["rect",{width:"18",height:"18",x:"3",y:"3",rx:"2",key:"afitv7"}],["path",{d:"M17 12h-2l-2 5-2-10-2 5H7",key:"15hlnc"}]]);a.d(e,{},{default:d})}};
+//# sourceMappingURL=29624.2d234b2121.js.map

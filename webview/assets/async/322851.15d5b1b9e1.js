@@ -1,0 +1,2 @@
+export const __rspack_esm_ids=[322851];export const __webpack_modules__={y4b6(e,t,n){var s=n("SRbQ");n.d(t,{},{loadLegacyVideoPlugins:function(e){return(0,s.sH)(this,void 0,void 0,function(){return(0,s.YH)(this,function(t){switch(t.label){case 0:return[4,n.e(678476).then(()=>n.t("YoDh",23))];case 1:return e._plugins=t.sent(),[2]}})})}})}};
+//# sourceMappingURL=322851.15d5b1b9e1.js.map

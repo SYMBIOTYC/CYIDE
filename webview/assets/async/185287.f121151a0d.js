@@ -1,0 +1,3 @@
+/*! LICENSE: 185287.f121151a0d.js.LICENSE.txt */
+export const __rspack_esm_ids=[185287];export const __webpack_modules__={Vl4t(t,e,_){_.r(e);let c=(0,_("H3Fi").c)("Twitter",[["path",{d:"M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z",key:"pff0z6"}]]);_.d(e,{},{default:c})}};
+//# sourceMappingURL=185287.f121151a0d.js.map

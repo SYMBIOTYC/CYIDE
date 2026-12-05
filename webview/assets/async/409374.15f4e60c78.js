@@ -1,0 +1,3 @@
+/*! LICENSE: 409374.15f4e60c78.js.LICENSE.txt */
+export const __rspack_esm_ids=[409374];export const __webpack_modules__={zUSg(t,e,h){h.r(e);let d=(0,h("H3Fi").c)("Grid3x3",[["rect",{width:"18",height:"18",x:"3",y:"3",rx:"2",key:"afitv7"}],["path",{d:"M3 9h18",key:"1pudct"}],["path",{d:"M3 15h18",key:"5xshup"}],["path",{d:"M9 3v18",key:"fh3hqa"}],["path",{d:"M15 3v18",key:"14nvp0"}]]);h.d(e,{},{default:d})}};
+//# sourceMappingURL=409374.15f4e60c78.js.map

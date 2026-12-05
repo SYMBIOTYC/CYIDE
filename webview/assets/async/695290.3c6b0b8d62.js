@@ -1,0 +1,3 @@
+/*! LICENSE: 695290.3c6b0b8d62.js.LICENSE.txt */
+export const __rspack_esm_ids=[695290];export const __webpack_modules__={Sdq4(e,a,t){t.r(a);let d=(0,t("H3Fi").c)("CalendarMinus",[["path",{d:"M16 19h6",key:"xwg31i"}],["path",{d:"M16 2v4",key:"4m81vk"}],["path",{d:"M21 15V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h8.5",key:"1scpom"}],["path",{d:"M3 10h18",key:"8toen8"}],["path",{d:"M8 2v4",key:"1cmpym"}]]);t.d(a,{},{default:d})}};
+//# sourceMappingURL=695290.3c6b0b8d62.js.map

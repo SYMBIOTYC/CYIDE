@@ -1,0 +1,3 @@
+/*! LICENSE: 678132.2219f15f4d.js.LICENSE.txt */
+export const __rspack_esm_ids=[678132];export const __webpack_modules__={vPbl(e,c,t){t.r(c);let _=(0,t("H3Fi").c)("DiscAlbum",[["rect",{width:"18",height:"18",x:"3",y:"3",rx:"2",key:"afitv7"}],["circle",{cx:"12",cy:"12",r:"5",key:"nd82uf"}],["path",{d:"M12 12h.01",key:"1mp3jc"}]]);t.d(c,{},{default:_})}};
+//# sourceMappingURL=678132.2219f15f4d.js.map

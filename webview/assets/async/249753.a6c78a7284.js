@@ -1,0 +1,3 @@
+/*! LICENSE: 249753.a6c78a7284.js.LICENSE.txt */
+export const __rspack_esm_ids=[249753];export const __webpack_modules__={Z4O8(a,e,t){t.r(e);var _=t("P88q");t.d(e,{default:()=>_.default})},P88q(a,e,t){t.r(e);let _=(0,t("H3Fi").c)("Pen",[["path",{d:"M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z",key:"1a8usu"}]]);t.d(e,{},{default:_})}};
+//# sourceMappingURL=249753.a6c78a7284.js.map

@@ -1,0 +1,3 @@
+/*! LICENSE: 815912.3cecf8c829.js.LICENSE.txt */
+export const __rspack_esm_ids=[815912];export const __webpack_modules__={Lgaa(a,e,t){t.r(e);let _=(0,t("H3Fi").c)("Squirrel",[["path",{d:"M15.236 22a3 3 0 0 0-2.2-5",key:"21bitc"}],["path",{d:"M16 20a3 3 0 0 1 3-3h1a2 2 0 0 0 2-2v-2a4 4 0 0 0-4-4V4",key:"oh0fg0"}],["path",{d:"M18 13h.01",key:"9veqaj"}],["path",{d:"M18 6a4 4 0 0 0-4 4 7 7 0 0 0-7 7c0-5 4-5 4-10.5a4.5 4.5 0 1 0-9 0 2.5 2.5 0 0 0 5 0C7 10 3 11 3 17c0 2.8 2.2 5 5 5h10",key:"980v8a"}]]);t.d(e,{},{default:_})}};
+//# sourceMappingURL=815912.3cecf8c829.js.map

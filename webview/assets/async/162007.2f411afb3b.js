@@ -1,0 +1,3 @@
+/*! LICENSE: 162007.2f411afb3b.js.LICENSE.txt */
+export const __rspack_esm_ids=[162007];export const __webpack_modules__={Mbg7(e,a,t){t.r(a);let s=(0,t("H3Fi").c)("MessageSquareShare",[["path",{d:"M21 12v3a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h7",key:"tqtdkg"}],["path",{d:"M16 3h5v5",key:"1806ms"}],["path",{d:"m16 8 5-5",key:"15mbrl"}]]);t.d(a,{},{default:s})}};
+//# sourceMappingURL=162007.2f411afb3b.js.map

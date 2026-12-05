@@ -1,0 +1,3 @@
+/*! LICENSE: 254905.24f64f0fff.js.LICENSE.txt */
+export const __rspack_esm_ids=[254905];export const __webpack_modules__={aN4g(e,t,_){_.r(t);let a=(0,_("H3Fi").c)("AlignVerticalSpaceAround",[["rect",{width:"10",height:"6",x:"7",y:"9",rx:"2",key:"b1zbii"}],["path",{d:"M22 20H2",key:"1p1f7z"}],["path",{d:"M22 4H2",key:"1b7qnq"}]]);_.d(t,{},{default:a})}};
+//# sourceMappingURL=254905.24f64f0fff.js.map

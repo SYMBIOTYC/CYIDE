@@ -1,0 +1,3 @@
+/*! LICENSE: 453849.4e44861842.js.LICENSE.txt */
+export const __rspack_esm_ids=[453849];export const __webpack_modules__={Gpgg(e,i,y){y.r(i);let n=(0,y("H3Fi").c)("RockingChair",[["polyline",{points:"3.5 2 6.5 12.5 18 12.5",key:"y3iy52"}],["line",{x1:"9.5",x2:"5.5",y1:"12.5",y2:"20",key:"19vg5i"}],["line",{x1:"15",x2:"18.5",y1:"12.5",y2:"20",key:"1inpmv"}],["path",{d:"M2.75 18a13 13 0 0 0 18.5 0",key:"1nquas"}]]);y.d(i,{},{default:n})}};
+//# sourceMappingURL=453849.4e44861842.js.map

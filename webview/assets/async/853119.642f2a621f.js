@@ -1,0 +1,3 @@
+/*! LICENSE: 853119.642f2a621f.js.LICENSE.txt */
+export const __rspack_esm_ids=[853119];export const __webpack_modules__={seDg(e,t,d){d.r(t);let h=(0,d("H3Fi").c)("Construction",[["rect",{x:"2",y:"6",width:"20",height:"8",rx:"1",key:"1estib"}],["path",{d:"M17 14v7",key:"7m2elx"}],["path",{d:"M7 14v7",key:"1cm7wv"}],["path",{d:"M17 3v3",key:"1v4jwn"}],["path",{d:"M7 3v3",key:"7o6guu"}],["path",{d:"M10 14 2.3 6.3",key:"1023jk"}],["path",{d:"m14 6 7.7 7.7",key:"1s8pl2"}],["path",{d:"m8 6 8 8",key:"hl96qh"}]]);d.d(t,{},{default:h})}};
+//# sourceMappingURL=853119.642f2a621f.js.map

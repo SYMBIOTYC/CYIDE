@@ -1,0 +1,3 @@
+/*! LICENSE: 303866.2c557ce102.js.LICENSE.txt */
+export const __rspack_esm_ids=[303866];export const __webpack_modules__={rfaa(e,t,r){r.r(t);let h=(0,r("H3Fi").c)("Trello",[["rect",{width:"18",height:"18",x:"3",y:"3",rx:"2",ry:"2",key:"1m3agn"}],["rect",{width:"3",height:"9",x:"7",y:"7",key:"14n3xi"}],["rect",{width:"3",height:"5",x:"14",y:"7",key:"s4azjd"}]]);r.d(t,{},{default:h})}};
+//# sourceMappingURL=303866.2c557ce102.js.map

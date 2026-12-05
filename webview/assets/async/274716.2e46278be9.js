@@ -1,0 +1,3 @@
+/*! LICENSE: 274716.2e46278be9.js.LICENSE.txt */
+export const __rspack_esm_ids=[274716];export const __webpack_modules__={BepV(e,t,d){d.r(t);var a=d("WvEn");d.d(t,{default:()=>a.default})},WvEn(e,t,d){d.r(t);let a=(0,d("H3Fi").c)("Grid2x2",[["rect",{width:"18",height:"18",x:"3",y:"3",rx:"2",key:"afitv7"}],["path",{d:"M3 12h18",key:"1i2n21"}],["path",{d:"M12 3v18",key:"108xh3"}]]);d.d(t,{},{default:a})}};
+//# sourceMappingURL=274716.2e46278be9.js.map

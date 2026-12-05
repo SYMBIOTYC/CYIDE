@@ -1,0 +1,3 @@
+/*! LICENSE: 368191.ece7fe2109.js.LICENSE.txt */
+export const __rspack_esm_ids=[368191];export const __webpack_modules__={IDZg(e,t,d){d.r(t);var a=d("J8Ad");d.d(t,{default:()=>a.default})},J8Ad(e,t,d){d.r(t);let a=(0,d("H3Fi").c)("SquareCode",[["path",{d:"M10 9.5 8 12l2 2.5",key:"3mjy60"}],["path",{d:"m14 9.5 2 2.5-2 2.5",key:"1bir2l"}],["rect",{width:"18",height:"18",x:"3",y:"3",rx:"2",key:"afitv7"}]]);d.d(t,{},{default:a})}};
+//# sourceMappingURL=368191.ece7fe2109.js.map

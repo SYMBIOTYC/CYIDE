@@ -1,0 +1,3 @@
+/*! LICENSE: 84852.942ae34cb5.js.LICENSE.txt */
+export const __rspack_esm_ids=[84852];export const __webpack_modules__={AHbg(e,c,r){r.r(c);let t=(0,r("H3Fi").c)("Videotape",[["rect",{width:"20",height:"16",x:"2",y:"4",rx:"2",key:"18n3k1"}],["path",{d:"M2 8h20",key:"d11cs7"}],["circle",{cx:"8",cy:"14",r:"2",key:"1k2qr5"}],["path",{d:"M8 12h8",key:"1wcyev"}],["circle",{cx:"16",cy:"14",r:"2",key:"14k7lr"}]]);r.d(c,{},{default:t})}};
+//# sourceMappingURL=84852.942ae34cb5.js.map

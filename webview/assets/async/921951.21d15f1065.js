@@ -1,0 +1,3 @@
+/*! LICENSE: 921951.21d15f1065.js.LICENSE.txt */
+export const __rspack_esm_ids=[921951];export const __webpack_modules__={teNc(e,t,a){a.r(t);var r=a("uxOO");a.d(t,{default:()=>r.default})},uxOO(e,t,a){a.r(t);let r=(0,a("H3Fi").c)("SquareArrowUp",[["rect",{width:"18",height:"18",x:"3",y:"3",rx:"2",key:"afitv7"}],["path",{d:"m16 12-4-4-4 4",key:"177agl"}],["path",{d:"M12 16V8",key:"1sbj14"}]]);a.d(t,{},{default:r})}};
+//# sourceMappingURL=921951.21d15f1065.js.map

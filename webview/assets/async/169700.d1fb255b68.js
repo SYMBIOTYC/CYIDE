@@ -1,0 +1,3 @@
+/*! LICENSE: 169700.d1fb255b68.js.LICENSE.txt */
+export const __rspack_esm_ids=[169700];export const __webpack_modules__={HyX2(e,c,t){t.r(c);let _=(0,t("H3Fi").c)("Annoyed",[["circle",{cx:"12",cy:"12",r:"10",key:"1mglay"}],["path",{d:"M8 15h8",key:"45n4r"}],["path",{d:"M8 9h2",key:"1g203m"}],["path",{d:"M14 9h2",key:"116p9w"}]]);t.d(c,{},{default:_})}};
+//# sourceMappingURL=169700.d1fb255b68.js.map
