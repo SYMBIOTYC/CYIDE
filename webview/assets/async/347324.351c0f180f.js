@@ -1,0 +1,2 @@
+export const __rspack_esm_ids=[347324];export const __webpack_modules__={DQGK(t,o,a){var e=a("isVw");a.d(o,{},{respondToChatGptToolRequest:async function(t,{action:o,conversationId:a,elicitationResponse:s,isApiToolElicitation:p,isTemporaryChat:_,model:i,recipient:n,...r}){await (0,e.submitChatGPTCompletion)(t,{...r,conversationId:a,isTemporaryChat:_,model:i,prompt:"",toolApproval:{action:o.type,actionData:o,elicitationResponse:s,isApiToolElicitation:p,recipient:n,targetMessageId:o.target_message_id}})}})}};
+//# sourceMappingURL=347324.351c0f180f.js.map

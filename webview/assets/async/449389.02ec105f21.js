@@ -1,0 +1,3 @@
+/*! LICENSE: 449389.02ec105f21.js.LICENSE.txt */
+export const __rspack_esm_ids=[449389];export const __webpack_modules__={ieY5(e,c,_){_.r(c);let i=(0,_("H3Fi").c)("Timer",[["line",{x1:"10",x2:"14",y1:"2",y2:"2",key:"14vaq8"}],["line",{x1:"12",x2:"15",y1:"14",y2:"11",key:"17fdiu"}],["circle",{cx:"12",cy:"14",r:"8",key:"1e1u0o"}]]);_.d(c,{},{default:i})}};
+//# sourceMappingURL=449389.02ec105f21.js.map

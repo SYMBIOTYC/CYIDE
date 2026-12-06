@@ -1,0 +1,3 @@
+/*! LICENSE: 937716.05604fbab9.js.LICENSE.txt */
+export const __rspack_esm_ids=[937716];export const __webpack_modules__={bBfh(e,t,p){p.r(t);let a=(0,p("H3Fi").c)("RemoveFormatting",[["path",{d:"M4 7V4h16v3",key:"9msm58"}],["path",{d:"M5 20h6",key:"1h6pxn"}],["path",{d:"M13 4 8 20",key:"kqq6aj"}],["path",{d:"m15 15 5 5",key:"me55sn"}],["path",{d:"m20 15-5 5",key:"11p7ol"}]]);p.d(t,{},{default:a})}};
+//# sourceMappingURL=937716.05604fbab9.js.map

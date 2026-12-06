@@ -1,0 +1,3 @@
+/*! LICENSE: 844665.bab7c634c3.js.LICENSE.txt */
+export const __rspack_esm_ids=[844665];export const __webpack_modules__={ogwO(e,t,a){a.r(t);let _=(0,a("H3Fi").c)("Blocks",[["rect",{width:"7",height:"7",x:"14",y:"3",rx:"1",key:"6d4xhi"}],["path",{d:"M10 21V8a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1v12a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-5a1 1 0 0 0-1-1H3",key:"1fpvtg"}]]);a.d(t,{},{default:_})}};
+//# sourceMappingURL=844665.bab7c634c3.js.map

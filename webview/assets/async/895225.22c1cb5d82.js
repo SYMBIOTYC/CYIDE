@@ -1,0 +1,3 @@
+/*! LICENSE: 895225.22c1cb5d82.js.LICENSE.txt */
+export const __rspack_esm_ids=[895225];export const __webpack_modules__={fDza(e,t,a){a.r(t);var r=a("gkfp");a.d(t,{default:()=>r.default})},gkfp(e,t,a){a.r(t);let r=(0,a("H3Fi").c)("BetweenHorizontalStart",[["rect",{width:"13",height:"7",x:"8",y:"3",rx:"1",key:"pkso9a"}],["path",{d:"m2 9 3 3-3 3",key:"1agib5"}],["rect",{width:"13",height:"7",x:"8",y:"14",rx:"1",key:"1q5fc1"}]]);a.d(t,{},{default:r})}};
+//# sourceMappingURL=895225.22c1cb5d82.js.map

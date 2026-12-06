@@ -1,0 +1,3 @@
+/*! LICENSE: 966617.c266aacac8.js.LICENSE.txt */
+export const __rspack_esm_ids=[966617];export const __webpack_modules__={lpUi(e,t,a){a.r(t);let d=(0,a("H3Fi").c)("PanelRightDashed",[["rect",{width:"18",height:"18",x:"3",y:"3",rx:"2",key:"afitv7"}],["path",{d:"M15 14v1",key:"ilsfch"}],["path",{d:"M15 19v2",key:"1fst2f"}],["path",{d:"M15 3v2",key:"z204g4"}],["path",{d:"M15 9v1",key:"z2a8b1"}]]);a.d(t,{},{default:d})},SuCy(e,t,a){a.r(t);var d=a("lpUi");a.d(t,{default:()=>d.default})}};
+//# sourceMappingURL=966617.c266aacac8.js.map

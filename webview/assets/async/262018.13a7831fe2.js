@@ -1,0 +1,3 @@
+/*! LICENSE: 262018.13a7831fe2.js.LICENSE.txt */
+export const __rspack_esm_ids=[262018];export const __webpack_modules__={JShn(a,e,t){t.r(e);var d=t("gt4s");t.d(e,{default:()=>d.default})},gt4s(a,e,t){t.r(e);let d=(0,t("H3Fi").c)("WalletMinimal",[["path",{d:"M17 14h.01",key:"7oqj8z"}],["path",{d:"M7 7h12a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14",key:"u1rqew"}]]);t.d(e,{},{default:d})}};
+//# sourceMappingURL=262018.13a7831fe2.js.map

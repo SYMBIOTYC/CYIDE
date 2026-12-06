@@ -1,0 +1,3 @@
+/*! LICENSE: 134003.c481b89204.js.LICENSE.txt */
+export const __rspack_esm_ids=[134003];export const __webpack_modules__={EpyY(e,a,t){t.r(a);let o=(0,t("H3Fi").c)("BellOff",[["path",{d:"M8.7 3A6 6 0 0 1 18 8a21.3 21.3 0 0 0 .6 5",key:"o7mx20"}],["path",{d:"M17 17H3s3-2 3-9a4.67 4.67 0 0 1 .3-1.7",key:"16f1lm"}],["path",{d:"M10.3 21a1.94 1.94 0 0 0 3.4 0",key:"qgo35s"}],["path",{d:"m2 2 20 20",key:"1ooewy"}]]);t.d(a,{},{default:o})}};
+//# sourceMappingURL=134003.c481b89204.js.map

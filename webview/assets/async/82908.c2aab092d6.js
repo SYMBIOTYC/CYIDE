@@ -1,0 +1,3 @@
+/*! LICENSE: 82908.c2aab092d6.js.LICENSE.txt */
+export const __rspack_esm_ids=[82908];export const __webpack_modules__={z8IG(e,t,a){a.r(t);var d=a("vtiB");a.d(t,{default:()=>d.default})},vtiB(e,t,a){a.r(t);let d=(0,a("H3Fi").c)("SquarePower",[["path",{d:"M12 7v4",key:"xawao1"}],["path",{d:"M7.998 9.003a5 5 0 1 0 8-.005",key:"1pek45"}],["rect",{x:"3",y:"3",width:"18",height:"18",rx:"2",key:"h1oib"}]]);a.d(t,{},{default:d})}};
+//# sourceMappingURL=82908.c2aab092d6.js.map

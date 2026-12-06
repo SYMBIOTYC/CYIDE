@@ -1,0 +1,3 @@
+/*! LICENSE: 343934.51b499953c.js.LICENSE.txt */
+export const __rspack_esm_ids=[343934];export const __webpack_modules__={s2Xa(e,t,a){a.r(t);let _=(0,a("H3Fi").c)("SmartphoneNfc",[["rect",{width:"7",height:"12",x:"2",y:"6",rx:"1",key:"5nje8w"}],["path",{d:"M13 8.32a7.43 7.43 0 0 1 0 7.36",key:"1g306n"}],["path",{d:"M16.46 6.21a11.76 11.76 0 0 1 0 11.58",key:"uqvjvo"}],["path",{d:"M19.91 4.1a15.91 15.91 0 0 1 .01 15.8",key:"ujntz3"}]]);a.d(t,{},{default:_})}};
+//# sourceMappingURL=343934.51b499953c.js.map

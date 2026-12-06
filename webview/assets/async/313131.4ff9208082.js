@@ -1,0 +1,3 @@
+/*! LICENSE: 313131.4ff9208082.js.LICENSE.txt */
+export const __rspack_esm_ids=[313131];export const __webpack_modules__={lmmd(e,t,r){r.r(t);var d=r("yRgM");r.d(t,{default:()=>d.default})},yRgM(e,t,r){r.r(t);let d=(0,r("H3Fi").c)("SquareChevronRight",[["rect",{width:"18",height:"18",x:"3",y:"3",rx:"2",key:"afitv7"}],["path",{d:"m10 8 4 4-4 4",key:"1wy4r4"}]]);r.d(t,{},{default:d})}};
+//# sourceMappingURL=313131.4ff9208082.js.map

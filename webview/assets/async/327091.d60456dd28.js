@@ -1,0 +1,3 @@
+/*! LICENSE: 327091.d60456dd28.js.LICENSE.txt */
+export const __rspack_esm_ids=[327091];export const __webpack_modules__={j63l(e,_,t){t.r(_);let c=(0,t("H3Fi").c)("BadgeMinus",[["path",{d:"M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z",key:"3c2336"}],["line",{x1:"8",x2:"16",y1:"12",y2:"12",key:"1jonct"}]]);t.d(_,{},{default:c})}};
+//# sourceMappingURL=327091.d60456dd28.js.map

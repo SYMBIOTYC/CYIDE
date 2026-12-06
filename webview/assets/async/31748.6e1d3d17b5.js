@@ -1,0 +1,3 @@
+/*! LICENSE: 31748.6e1d3d17b5.js.LICENSE.txt */
+export const __rspack_esm_ids=[31748];export const __webpack_modules__={trcF(e,a,t){t.r(a);let d=(0,t("H3Fi").c)("SquareDashed",[["path",{d:"M5 3a2 2 0 0 0-2 2",key:"y57alp"}],["path",{d:"M19 3a2 2 0 0 1 2 2",key:"18rm91"}],["path",{d:"M21 19a2 2 0 0 1-2 2",key:"1j7049"}],["path",{d:"M5 21a2 2 0 0 1-2-2",key:"sbafld"}],["path",{d:"M9 3h1",key:"1yesri"}],["path",{d:"M9 21h1",key:"15o7lz"}],["path",{d:"M14 3h1",key:"1ec4yj"}],["path",{d:"M14 21h1",key:"v9vybs"}],["path",{d:"M3 9v1",key:"1r0deq"}],["path",{d:"M21 9v1",key:"mxsmne"}],["path",{d:"M3 14v1",key:"vnatye"}],["path",{d:"M21 14v1",key:"169vum"}]]);t.d(a,{},{default:d})}};
+//# sourceMappingURL=31748.6e1d3d17b5.js.map

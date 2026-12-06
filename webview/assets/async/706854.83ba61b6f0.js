@@ -1,0 +1,3 @@
+/*! LICENSE: 706854.83ba61b6f0.js.LICENSE.txt */
+export const __rspack_esm_ids=[706854];export const __webpack_modules__={OxI6(e,t,d){d.r(t);let s=(0,d("H3Fi").c)("ListCheck",[["path",{d:"M11 18H3",key:"n3j2dh"}],["path",{d:"m15 18 2 2 4-4",key:"1szwhi"}],["path",{d:"M16 12H3",key:"1a2rj7"}],["path",{d:"M16 6H3",key:"1wxfjs"}]]);d.d(t,{},{default:s})}};
+//# sourceMappingURL=706854.83ba61b6f0.js.map

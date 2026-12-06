@@ -1,0 +1,3 @@
+/*! LICENSE: 715007.f68b9276a5.js.LICENSE.txt */
+export const __rspack_esm_ids=[715007];export const __webpack_modules__={yD2R(t,e,h){h.r(e);let a=(0,h("H3Fi").c)("BusFront",[["path",{d:"M4 6 2 7",key:"1mqr15"}],["path",{d:"M10 6h4",key:"1itunk"}],["path",{d:"m22 7-2-1",key:"1umjhc"}],["rect",{width:"16",height:"16",x:"4",y:"3",rx:"2",key:"1wxw4b"}],["path",{d:"M4 11h16",key:"mpoxn0"}],["path",{d:"M8 15h.01",key:"a7atzg"}],["path",{d:"M16 15h.01",key:"rnfrdf"}],["path",{d:"M6 19v2",key:"1loha6"}],["path",{d:"M18 21v-2",key:"sqyl04"}]]);h.d(e,{},{default:a})}};
+//# sourceMappingURL=715007.f68b9276a5.js.map

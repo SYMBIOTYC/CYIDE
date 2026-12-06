@@ -1,0 +1,3 @@
+/*! LICENSE: 494678.7e7d8a768d.js.LICENSE.txt */
+export const __rspack_esm_ids=[494678];export const __webpack_modules__={Vi2D(e,a,t){t.r(a);var d=t("LPKT");t.d(a,{default:()=>d.default})},LPKT(e,a,t){t.r(a);let d=(0,t("H3Fi").c)("TriangleAlert",[["path",{d:"m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3",key:"wmoenq"}],["path",{d:"M12 9v4",key:"juzpu7"}],["path",{d:"M12 17h.01",key:"p32p05"}]]);t.d(a,{},{default:d})}};
+//# sourceMappingURL=494678.7e7d8a768d.js.map

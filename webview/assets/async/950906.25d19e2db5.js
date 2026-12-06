@@ -1,0 +1,3 @@
+/*! LICENSE: 950906.25d19e2db5.js.LICENSE.txt */
+export const __rspack_esm_ids=[950906];export const __webpack_modules__={dYrZ(e,y,d){d.r(y);let t=(0,d("H3Fi").c)("BatteryMedium",[["rect",{width:"16",height:"10",x:"2",y:"7",rx:"2",ry:"2",key:"1w10f2"}],["line",{x1:"22",x2:"22",y1:"11",y2:"13",key:"4dh1rd"}],["line",{x1:"6",x2:"6",y1:"11",y2:"13",key:"1wd6dw"}],["line",{x1:"10",x2:"10",y1:"11",y2:"13",key:"haxvl5"}]]);d.d(y,{},{default:t})}};
+//# sourceMappingURL=950906.25d19e2db5.js.map

@@ -1,0 +1,3 @@
+/*! LICENSE: 888800.c0f60fc6dd.js.LICENSE.txt */
+export const __rspack_esm_ids=[888800];export const __webpack_modules__={JcUx(e,c,_){_.r(c);let r=(0,_("H3Fi").c)("Weight",[["circle",{cx:"12",cy:"5",r:"3",key:"rqqgnr"}],["path",{d:"M6.5 8a2 2 0 0 0-1.905 1.46L2.1 18.5A2 2 0 0 0 4 21h16a2 2 0 0 0 1.925-2.54L19.4 9.5A2 2 0 0 0 17.48 8Z",key:"56o5sh"}]]);_.d(c,{},{default:r})}};
+//# sourceMappingURL=888800.c0f60fc6dd.js.map

@@ -1,0 +1,3 @@
+/*! LICENSE: 492208.5a7ba8a41d.js.LICENSE.txt */
+export const __rspack_esm_ids=[492208];export const __webpack_modules__={g8HD(e,t,i){i.r(t);let r=(0,i("H3Fi").c)("ChartBarBig",[["path",{d:"M3 3v16a2 2 0 0 0 2 2h16",key:"c24i48"}],["rect",{x:"7",y:"13",width:"9",height:"4",rx:"1",key:"1iip1u"}],["rect",{x:"7",y:"5",width:"12",height:"4",rx:"1",key:"1anskk"}]]);i.d(t,{},{default:r})}};
+//# sourceMappingURL=492208.5a7ba8a41d.js.map

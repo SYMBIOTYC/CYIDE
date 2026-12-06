@@ -1,0 +1,3 @@
+/*! LICENSE: 234573.addc4a00ff.js.LICENSE.txt */
+export const __rspack_esm_ids=[234573];export const __webpack_modules__={bW1M(a,e,t){t.r(e);var d=t("J7Kj");t.d(e,{default:()=>d.default})},J7Kj(a,e,t){t.r(e);let d=(0,t("H3Fi").c)("SquarePen",[["path",{d:"M12 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7",key:"1m0v6g"}],["path",{d:"M18.375 2.625a1 1 0 0 1 3 3l-9.013 9.014a2 2 0 0 1-.853.505l-2.873.84a.5.5 0 0 1-.62-.62l.84-2.873a2 2 0 0 1 .506-.852z",key:"ohrbg2"}]]);t.d(e,{},{default:d})}};
+//# sourceMappingURL=234573.addc4a00ff.js.map

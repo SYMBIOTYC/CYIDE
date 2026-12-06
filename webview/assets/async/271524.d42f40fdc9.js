@@ -1,0 +1,3 @@
+/*! LICENSE: 271524.d42f40fdc9.js.LICENSE.txt */
+export const __rspack_esm_ids=[271524];export const __webpack_modules__={Fw2n(e,t,y){y.r(t);let d=(0,y("H3Fi").c)("Snowflake",[["line",{x1:"2",x2:"22",y1:"12",y2:"12",key:"1dnqot"}],["line",{x1:"12",x2:"12",y1:"2",y2:"22",key:"7eqyqh"}],["path",{d:"m20 16-4-4 4-4",key:"rquw4f"}],["path",{d:"m4 8 4 4-4 4",key:"12s3z9"}],["path",{d:"m16 4-4 4-4-4",key:"1tumq1"}],["path",{d:"m8 20 4-4 4 4",key:"9p200w"}]]);y.d(t,{},{default:d})}};
+//# sourceMappingURL=271524.d42f40fdc9.js.map
