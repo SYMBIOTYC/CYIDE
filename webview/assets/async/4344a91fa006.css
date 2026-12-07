@@ -1,0 +1,1 @@
+[data-test-file]:not(:hover,:focus,:active,[data-selected=true],[aria-selected=true]){background-color:var(--color-background-test-file)}

@@ -1,0 +1,3 @@
+/*! LICENSE: 542596.b9bcc85885.js.LICENSE.txt */
+export const __rspack_esm_ids=[542596];export const __webpack_modules__={akQO(e,t,a){a.r(t);let d=(0,a("H3Fi").c)("Barcode",[["path",{d:"M3 5v14",key:"1nt18q"}],["path",{d:"M8 5v14",key:"1ybrkv"}],["path",{d:"M12 5v14",key:"s699le"}],["path",{d:"M17 5v14",key:"ycjyhj"}],["path",{d:"M21 5v14",key:"nzette"}]]);a.d(t,{},{default:d})}};
+//# sourceMappingURL=542596.b9bcc85885.js.map

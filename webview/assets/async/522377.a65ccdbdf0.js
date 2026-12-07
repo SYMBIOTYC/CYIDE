@@ -1,0 +1,3 @@
+/*! LICENSE: 522377.a65ccdbdf0.js.LICENSE.txt */
+export const __rspack_esm_ids=[522377];export const __webpack_modules__={tbXv(e,t,c){c.r(t);var r=c("oWY2");c.d(t,{default:()=>r.default})},oWY2(e,t,c){c.r(t);let r=(0,c("H3Fi").c)("CircleChevronLeft",[["circle",{cx:"12",cy:"12",r:"10",key:"1mglay"}],["path",{d:"m14 16-4-4 4-4",key:"ojs7w8"}]]);c.d(t,{},{default:r})}};
+//# sourceMappingURL=522377.a65ccdbdf0.js.map

@@ -1,0 +1,3 @@
+/*! LICENSE: 208095.74cf6d05c6.js.LICENSE.txt */
+export const __rspack_esm_ids=[208095];export const __webpack_modules__={HXn9(a,e,t){t.r(e);let h=(0,t("H3Fi").c)("Anvil",[["path",{d:"M7 10H6a4 4 0 0 1-4-4 1 1 0 0 1 1-1h4",key:"1hjpb6"}],["path",{d:"M7 5a1 1 0 0 1 1-1h13a1 1 0 0 1 1 1 7 7 0 0 1-7 7H8a1 1 0 0 1-1-1z",key:"1qn45f"}],["path",{d:"M9 12v5",key:"3anwtq"}],["path",{d:"M15 12v5",key:"5xh3zn"}],["path",{d:"M5 20a3 3 0 0 1 3-3h8a3 3 0 0 1 3 3 1 1 0 0 1-1 1H6a1 1 0 0 1-1-1",key:"1fi4x8"}]]);t.d(e,{},{default:h})}};
+//# sourceMappingURL=208095.74cf6d05c6.js.map

@@ -1,0 +1,3 @@
+/*! LICENSE: 84337.aea2de1b5b.js.LICENSE.txt */
+export const __rspack_esm_ids=[84337];export const __webpack_modules__={k2id(e,c,_){_.r(c);let t=(0,_("H3Fi").c)("Globe",[["circle",{cx:"12",cy:"12",r:"10",key:"1mglay"}],["path",{d:"M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20",key:"13o1zl"}],["path",{d:"M2 12h20",key:"9i4pu4"}]]);_.d(c,{},{default:t})}};
+//# sourceMappingURL=84337.aea2de1b5b.js.map

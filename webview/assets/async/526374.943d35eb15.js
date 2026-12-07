@@ -1,0 +1,3 @@
+/*! LICENSE: 526374.943d35eb15.js.LICENSE.txt */
+export const __rspack_esm_ids=[526374];export const __webpack_modules__={KcTc(e,c,t){t.r(c);let _=(0,t("H3Fi").c)("Shrub",[["path",{d:"M12 22v-7l-2-2",key:"eqv9mc"}],["path",{d:"M17 8v.8A6 6 0 0 1 13.8 20H10A6.5 6.5 0 0 1 7 8a5 5 0 0 1 10 0Z",key:"ubcgy"}],["path",{d:"m14 14-2 2",key:"847xa2"}]]);t.d(c,{},{default:_})}};
+//# sourceMappingURL=526374.943d35eb15.js.map

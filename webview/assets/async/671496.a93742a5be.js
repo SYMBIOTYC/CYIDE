@@ -1,0 +1,3 @@
+/*! LICENSE: 671496.a93742a5be.js.LICENSE.txt */
+export const __rspack_esm_ids=[671496];export const __webpack_modules__={Yxie(e,t,h){h.r(t);let d=(0,h("H3Fi").c)("PcCase",[["rect",{width:"14",height:"20",x:"5",y:"2",rx:"2",key:"1uq1d7"}],["path",{d:"M15 14h.01",key:"1kp3bh"}],["path",{d:"M9 6h6",key:"dgm16u"}],["path",{d:"M9 10h6",key:"9gxzsh"}]]);h.d(t,{},{default:d})}};
+//# sourceMappingURL=671496.a93742a5be.js.map

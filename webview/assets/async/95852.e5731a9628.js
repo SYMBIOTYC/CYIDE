@@ -1,0 +1,3 @@
+/*! LICENSE: 95852.e5731a9628.js.LICENSE.txt */
+export const __rspack_esm_ids=[95852];export const __webpack_modules__={WNwT(e,t,r){r.r(t);let a=(0,r("H3Fi").c)("SquareLibrary",[["rect",{width:"18",height:"18",x:"3",y:"3",rx:"2",key:"afitv7"}],["path",{d:"M7 7v10",key:"d5nglc"}],["path",{d:"M11 7v10",key:"pptsnr"}],["path",{d:"m15 7 2 10",key:"1m7qm5"}]]);r.d(t,{},{default:a})}};
+//# sourceMappingURL=95852.e5731a9628.js.map

@@ -1,0 +1,3 @@
+/*! LICENSE: 699791.bff42ecddc.js.LICENSE.txt */
+export const __rspack_esm_ids=[699791];export const __webpack_modules__={mRBK(e,t,d){d.r(t);var a=d("nq8y");d.d(t,{default:()=>a.default})},nq8y(e,t,d){d.r(t);let a=(0,d("H3Fi").c)("SquareCheck",[["rect",{width:"18",height:"18",x:"3",y:"3",rx:"2",key:"afitv7"}],["path",{d:"m9 12 2 2 4-4",key:"dzmm74"}]]);d.d(t,{},{default:a})}};
+//# sourceMappingURL=699791.bff42ecddc.js.map

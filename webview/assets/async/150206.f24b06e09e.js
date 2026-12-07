@@ -1,0 +1,3 @@
+/*! LICENSE: 150206.f24b06e09e.js.LICENSE.txt */
+export const __rspack_esm_ids=[150206];export const __webpack_modules__={iKtd(e,t,a){a.r(t);var r=a("IraX");a.d(t,{default:()=>r.default})},IraX(e,t,a){a.r(t);let r=(0,a("H3Fi").c)("SquareSigma",[["rect",{width:"18",height:"18",x:"3",y:"3",rx:"2",key:"afitv7"}],["path",{d:"M16 8.9V7H8l4 5-4 5h8v-1.9",key:"9nih0i"}]]);a.d(t,{},{default:r})}};
+//# sourceMappingURL=150206.f24b06e09e.js.map

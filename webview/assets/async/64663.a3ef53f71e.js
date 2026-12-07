@@ -1,0 +1,3 @@
+/*! LICENSE: 64663.a3ef53f71e.js.LICENSE.txt */
+export const __rspack_esm_ids=[64663];export const __webpack_modules__={yh9w(t,a,e){e.r(a);let d=(0,e("H3Fi").c)("HandPlatter",[["path",{d:"M12 3V2",key:"ar7q03"}],["path",{d:"M5 10a7.1 7.1 0 0 1 14 0",key:"1t9y3n"}],["path",{d:"M4 10h16",key:"img6z1"}],["path",{d:"M2 14h12a2 2 0 1 1 0 4h-2",key:"loyjft"}],["path",{d:"m15.4 17.4 3.2-2.8a2 2 0 0 1 2.8 2.9l-3.6 3.3c-.7.8-1.7 1.2-2.8 1.2h-4c-1.1 0-2.1-.4-2.8-1.2L5 18",key:"1rixiy"}],["path",{d:"M5 14v7H2",key:"3mujks"}]]);e.d(a,{},{default:d})}};
+//# sourceMappingURL=64663.a3ef53f71e.js.map

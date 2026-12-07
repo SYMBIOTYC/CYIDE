@@ -1,0 +1,1 @@
+export const __rspack_esm_ids=[934655];export const __webpack_modules__={fPCl(e,_,a){var r=a("qlTZ"),t=a("VOzu");a.d(_,{createDataStore:()=>t.iN,read:()=>r.LF})}};

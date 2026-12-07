@@ -1,0 +1,3 @@
+/*! LICENSE: 945462.5489d834af.js.LICENSE.txt */
+export const __rspack_esm_ids=[945462];export const __webpack_modules__={XCku(e,_,t){t.r(_);let a=(0,t("H3Fi").c)("Badge",[["path",{d:"M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z",key:"3c2336"}]]);t.d(_,{},{default:a})}};
+//# sourceMappingURL=945462.5489d834af.js.map

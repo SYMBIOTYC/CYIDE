@@ -1,0 +1,2 @@
+export const __rspack_esm_ids=[197802];export const __webpack_modules__={jKPY(e,s,t){var _=t("ABep"),c=t("QosV"),o=t("r3GD"),r=t("jxU8");t.d(s,{},{SkillsSettings:function(){let e,s=(0,c.c)(1);return s[0]===Symbol.for("react.memo_cache_sentinel")?(e=(0,_.jsx)(r.P,{children:(0,_.jsx)(o.SkillsPage,{})}),s[0]=e):e=s[0],e}})}};
+//# sourceMappingURL=197802.7865a73d6d.js.map

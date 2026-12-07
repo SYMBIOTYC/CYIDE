@@ -1,0 +1,2 @@
+export const __rspack_esm_ids=[627330];export const __webpack_modules__={moDZ(o,e,r){o.exports=r.p+"assets/pdf.worker.min.a63fe62821.mjs"},uvgn(o,e,r){let t=new URL(r("moDZ"),r.b).toString(),n=!1;r.d(e,{},{getPdfjs:async function(){if("u"<typeof window)throw Error("pdf.js can only be loaded in the browser");let o=await r.e(191284).then(()=>r("cn92"));return n&&o.GlobalWorkerOptions.workerSrc===t||(o.GlobalWorkerOptions.workerSrc=t,n=!0),o},j:t})}};
+//# sourceMappingURL=627330.1973989312.js.map

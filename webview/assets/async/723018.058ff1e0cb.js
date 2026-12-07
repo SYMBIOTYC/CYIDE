@@ -1,0 +1,2 @@
+export const __rspack_esm_ids=[723018];export const __webpack_modules__={fLyv(n,e,r){r.d(e,{},{componentSource:"(() => {\nvar __dilDefaultExport = (function() {\n\n\n//#region DisableReplyAutocorrect.dil.tsx\n	function DisableReplyAutocorrect() {\n		return null;\n	}\n\n//#endregion\nreturn DisableReplyAutocorrect;\n})();\nreturn __dilDefaultExport;\n})()"})}};
+//# sourceMappingURL=723018.058ff1e0cb.js.map

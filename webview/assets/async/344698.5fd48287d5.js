@@ -1,0 +1,3 @@
+/*! LICENSE: 344698.5fd48287d5.js.LICENSE.txt */
+export const __rspack_esm_ids=[344698];export const __webpack_modules__={srDX(e,y,x){x.r(y);let c=(0,x("H3Fi").c)("Meh",[["circle",{cx:"12",cy:"12",r:"10",key:"1mglay"}],["line",{x1:"8",x2:"16",y1:"15",y2:"15",key:"1xb1d9"}],["line",{x1:"9",x2:"9.01",y1:"9",y2:"9",key:"yxxnd0"}],["line",{x1:"15",x2:"15.01",y1:"9",y2:"9",key:"1p4y9e"}]]);x.d(y,{},{default:c})}};
+//# sourceMappingURL=344698.5fd48287d5.js.map
