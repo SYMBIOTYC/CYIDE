@@ -1,0 +1,3 @@
+/*! LICENSE: 299542.271bb8e7f9.js.LICENSE.txt */
+export const __rspack_esm_ids=[299542];export const __webpack_modules__={J2P9(e,a,t){t.r(a);let d=(0,t("H3Fi").c)("Wifi",[["path",{d:"M12 20h.01",key:"zekei9"}],["path",{d:"M2 8.82a15 15 0 0 1 20 0",key:"dnpr2z"}],["path",{d:"M5 12.859a10 10 0 0 1 14 0",key:"1x1e6c"}],["path",{d:"M8.5 16.429a5 5 0 0 1 7 0",key:"1bycff"}]]);t.d(a,{},{default:d})}};
+//# sourceMappingURL=299542.271bb8e7f9.js.map

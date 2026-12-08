@@ -1,0 +1,3 @@
+/*! LICENSE: 709389.f6bd828057.js.LICENSE.txt */
+export const __rspack_esm_ids=[709389];export const __webpack_modules__={FOUV(e,c,r){r.r(c);let t=(0,r("H3Fi").c)("Tangent",[["circle",{cx:"17",cy:"4",r:"2",key:"y5j2s2"}],["path",{d:"M15.59 5.41 5.41 15.59",key:"l0vprr"}],["circle",{cx:"4",cy:"17",r:"2",key:"9p4efm"}],["path",{d:"M12 22s-4-9-1.5-11.5S22 12 22 12",key:"1twk4o"}]]);r.d(c,{},{default:t})}};
+//# sourceMappingURL=709389.f6bd828057.js.map

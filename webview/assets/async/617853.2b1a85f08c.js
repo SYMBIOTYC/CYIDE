@@ -1,0 +1,3 @@
+/*! LICENSE: 617853.2b1a85f08c.js.LICENSE.txt */
+export const __rspack_esm_ids=[617853];export const __webpack_modules__={ca2j(e,c,t){t.r(c);let _=(0,t("H3Fi").c)("SpellCheck2",[["path",{d:"m6 16 6-12 6 12",key:"1b4byz"}],["path",{d:"M8 12h8",key:"1wcyev"}],["path",{d:"M4 21c1.1 0 1.1-1 2.3-1s1.1 1 2.3 1c1.1 0 1.1-1 2.3-1 1.1 0 1.1 1 2.3 1 1.1 0 1.1-1 2.3-1 1.1 0 1.1 1 2.3 1 1.1 0 1.1-1 2.3-1",key:"8mdmtu"}]]);t.d(c,{},{default:_})}};
+//# sourceMappingURL=617853.2b1a85f08c.js.map

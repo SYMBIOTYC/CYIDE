@@ -1,0 +1,3 @@
+/*! LICENSE: 377867.180db2787c.js.LICENSE.txt */
+export const __rspack_esm_ids=[377867];export const __webpack_modules__={ZV3Z(c,e,r){r.r(e);let _=(0,r("H3Fi").c)("CircleUserRound",[["path",{d:"M18 20a6 6 0 0 0-12 0",key:"1qehca"}],["circle",{cx:"12",cy:"10",r:"4",key:"1h16sb"}],["circle",{cx:"12",cy:"12",r:"10",key:"1mglay"}]]);r.d(e,{},{default:_})}};
+//# sourceMappingURL=377867.180db2787c.js.map

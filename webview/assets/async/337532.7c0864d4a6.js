@@ -1,0 +1,3 @@
+/*! LICENSE: 337532.7c0864d4a6.js.LICENSE.txt */
+export const __rspack_esm_ids=[337532];export const __webpack_modules__={oAFP(e,a,t){t.r(a);let p=(0,t("H3Fi").c)("DraftingCompass",[["path",{d:"m12.99 6.74 1.93 3.44",key:"iwagvd"}],["path",{d:"M19.136 12a10 10 0 0 1-14.271 0",key:"ppmlo4"}],["path",{d:"m21 21-2.16-3.84",key:"vylbct"}],["path",{d:"m3 21 8.02-14.26",key:"1ssaw4"}],["circle",{cx:"12",cy:"5",r:"2",key:"f1ur92"}]]);t.d(a,{},{default:p})}};
+//# sourceMappingURL=337532.7c0864d4a6.js.map

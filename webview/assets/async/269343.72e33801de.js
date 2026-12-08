@@ -1,0 +1,3 @@
+/*! LICENSE: 269343.72e33801de.js.LICENSE.txt */
+export const __rspack_esm_ids=[269343];export const __webpack_modules__={Hetu(e,t,c){c.r(t);let a=(0,c("H3Fi").c)("Contact",[["path",{d:"M16 2v2",key:"scm5qe"}],["path",{d:"M7 22v-2a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v2",key:"1waht3"}],["path",{d:"M8 2v2",key:"pbkmx"}],["circle",{cx:"12",cy:"11",r:"3",key:"itu57m"}],["rect",{x:"3",y:"4",width:"18",height:"18",rx:"2",key:"12vinp"}]]);c.d(t,{},{default:a})}};
+//# sourceMappingURL=269343.72e33801de.js.map

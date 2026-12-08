@@ -1,0 +1,3 @@
+/*! LICENSE: 649201.9e09a621e0.js.LICENSE.txt */
+export const __rspack_esm_ids=[649201];export const __webpack_modules__={Fb9w(e,t,a){a.r(t);let d=(0,a("H3Fi").c)("Router",[["rect",{width:"20",height:"8",x:"2",y:"14",rx:"2",key:"w68u3i"}],["path",{d:"M6.01 18H6",key:"19vcac"}],["path",{d:"M10.01 18H10",key:"uamcmx"}],["path",{d:"M15 10v4",key:"qjz1xs"}],["path",{d:"M17.84 7.17a4 4 0 0 0-5.66 0",key:"1rif40"}],["path",{d:"M20.66 4.34a8 8 0 0 0-11.31 0",key:"6a5xfq"}]]);a.d(t,{},{default:d})}};
+//# sourceMappingURL=649201.9e09a621e0.js.map

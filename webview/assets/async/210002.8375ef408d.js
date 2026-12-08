@@ -1,0 +1,3 @@
+/*! LICENSE: 210002.8375ef408d.js.LICENSE.txt */
+export const __rspack_esm_ids=[210002];export const __webpack_modules__={z1JN(e,t,_){_.r(t);let c=(0,_("H3Fi").c)("TestTube",[["path",{d:"M14.5 2v17.5c0 1.4-1.1 2.5-2.5 2.5c-1.4 0-2.5-1.1-2.5-2.5V2",key:"125lnx"}],["path",{d:"M8.5 2h7",key:"csnxdl"}],["path",{d:"M14.5 16h-5",key:"1ox875"}]]);_.d(t,{},{default:c})}};
+//# sourceMappingURL=210002.8375ef408d.js.map

@@ -1,0 +1,3 @@
+/*! LICENSE: 441139.c4f3b0f1ed.js.LICENSE.txt */
+export const __rspack_esm_ids=[441139];export const __webpack_modules__={Vgvu(e,t,d){d.r(t);let a=(0,d("H3Fi").c)("UnfoldVertical",[["path",{d:"M12 22v-6",key:"6o8u61"}],["path",{d:"M12 8V2",key:"1wkif3"}],["path",{d:"M4 12H2",key:"rhcxmi"}],["path",{d:"M10 12H8",key:"s88cx1"}],["path",{d:"M16 12h-2",key:"10asgb"}],["path",{d:"M22 12h-2",key:"14jgyd"}],["path",{d:"m15 19-3 3-3-3",key:"11eu04"}],["path",{d:"m15 5-3-3-3 3",key:"itvq4r"}]]);d.d(t,{},{default:a})}};
+//# sourceMappingURL=441139.c4f3b0f1ed.js.map

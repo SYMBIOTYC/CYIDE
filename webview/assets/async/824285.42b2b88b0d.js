@@ -1,0 +1,3 @@
+/*! LICENSE: 824285.42b2b88b0d.js.LICENSE.txt */
+export const __rspack_esm_ids=[824285];export const __webpack_modules__={oj7k(e,c,_){_.r(c);let a=(0,_("H3Fi").c)("Compass",[["path",{d:"m16.24 7.76-1.804 5.411a2 2 0 0 1-1.265 1.265L7.76 16.24l1.804-5.411a2 2 0 0 1 1.265-1.265z",key:"9ktpf1"}],["circle",{cx:"12",cy:"12",r:"10",key:"1mglay"}]]);_.d(c,{},{default:a})}};
+//# sourceMappingURL=824285.42b2b88b0d.js.map

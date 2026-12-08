@@ -1,0 +1,3 @@
+/*! LICENSE: 843682.1df07aae76.js.LICENSE.txt */
+export const __rspack_esm_ids=[843682];export const __webpack_modules__={Did9(a,e,t){t.r(e);let d=(0,t("H3Fi").c)("BatteryWarning",[["path",{d:"M10 17h.01",key:"nbq80n"}],["path",{d:"M10 7v6",key:"nne03l"}],["path",{d:"M14 7h2a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2h-2",key:"1x5o8m"}],["path",{d:"M22 11v2",key:"1wo06k"}],["path",{d:"M6 7H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2",key:"1mdjgh"}]]);t.d(e,{},{default:d})}};
+//# sourceMappingURL=843682.1df07aae76.js.map

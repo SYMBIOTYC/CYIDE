@@ -1,0 +1,3 @@
+/*! LICENSE: 614693.936c5c1b60.js.LICENSE.txt */
+export const __rspack_esm_ids=[614693];export const __webpack_modules__={lJhF(e,t,a){a.r(t);let p=(0,a("H3Fi").c)("MegaphoneOff",[["path",{d:"M9.26 9.26 3 11v3l14.14 3.14",key:"3429n"}],["path",{d:"M21 15.34V6l-7.31 2.03",key:"4o1dh8"}],["path",{d:"M11.6 16.8a3 3 0 1 1-5.8-1.6",key:"1yl0tm"}],["line",{x1:"2",x2:"22",y1:"2",y2:"22",key:"a6p6uj"}]]);a.d(t,{},{default:p})}};
+//# sourceMappingURL=614693.936c5c1b60.js.map

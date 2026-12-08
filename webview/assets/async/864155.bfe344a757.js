@@ -1,0 +1,3 @@
+/*! LICENSE: 864155.bfe344a757.js.LICENSE.txt */
+export const __rspack_esm_ids=[864155];export const __webpack_modules__={BlIb(e,a,t){t.r(a);var d=t("EPvi");t.d(a,{default:()=>d.default})},EPvi(e,a,t){t.r(a);let d=(0,t("H3Fi").c)("SquareCheckBig",[["path",{d:"M21 10.5V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h12.5",key:"1uzm8b"}],["path",{d:"m9 11 3 3L22 4",key:"1pflzl"}]]);t.d(a,{},{default:d})}};
+//# sourceMappingURL=864155.bfe344a757.js.map

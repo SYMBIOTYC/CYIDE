@@ -1,0 +1,2 @@
+export const __rspack_esm_ids=[265023];export const __webpack_modules__={pyH7(e,t,a){var n=a("Omjs");a.d(t,{},{getWorkspaceFileTabContextMenuItems:async function(e,{cwd:t,libraryFileId:s,hostId:o,path:_}){let i=await (0,n.KV)(e,{cwd:t,hostId:o,path:_});if(null!=s){let{getLibraryFileTabContextMenuItems:t}=await a.e(597563).then(()=>a("oeXD"));i.unshift(...await t(e,s))}return i}})}};
+//# sourceMappingURL=265023.e665f77a24.js.map

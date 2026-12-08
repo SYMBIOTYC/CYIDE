@@ -1,0 +1,3 @@
+/*! LICENSE: 122003.1998e0a0f2.js.LICENSE.txt */
+export const __rspack_esm_ids=[122003];export const __webpack_modules__={QpNs(e,p,s){s.r(p);let t=(0,s("H3Fi").c)("MessageCircleMore",[["path",{d:"M7.9 20A9 9 0 1 0 4 16.1L2 22Z",key:"vv11sd"}],["path",{d:"M8 12h.01",key:"czm47f"}],["path",{d:"M12 12h.01",key:"1mp3jc"}],["path",{d:"M16 12h.01",key:"1l6xoz"}]]);s.d(p,{},{default:t})}};
+//# sourceMappingURL=122003.1998e0a0f2.js.map

@@ -1,0 +1,2 @@
+export const __rspack_esm_ids=[973688];export const __webpack_modules__={AE6z(e,n,s){var o=s("ABep"),t=s("QosV"),c=s("Xip6");s.d(n,{},{AppgenPublicationTermsRoute:function(e){let n,s,r=(0,t.c)(3),{children:_}=e;return r[0]===Symbol.for("react.memo_cache_sentinel")?(n=(0,o.jsx)(c.u,{showWhenUnseen:!0}),r[0]=n):n=r[0],r[1]!==_?(s=(0,o.jsxs)(o.Fragment,{children:[_,n]}),r[1]=_,r[2]=s):s=r[2],s}})}};
+//# sourceMappingURL=973688.9204059840.js.map

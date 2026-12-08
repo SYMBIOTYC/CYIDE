@@ -1,0 +1,3 @@
+/*! LICENSE: 649389.1ec848d125.js.LICENSE.txt */
+export const __rspack_esm_ids=[649389];export const __webpack_modules__={TO0Y(e,a,t){t.r(a);let c=(0,t("H3Fi").c)("FileBadge2",[["path",{d:"M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z",key:"1rqfz7"}],["circle",{cx:"12",cy:"10",r:"3",key:"ilqhr7"}],["path",{d:"M14 2v4a2 2 0 0 0 2 2h4",key:"tnqrlb"}],["path",{d:"m14 12.5 1 5.5-3-1-3 1 1-5.5",key:"14xlky"}]]);t.d(a,{},{default:c})}};
+//# sourceMappingURL=649389.1ec848d125.js.map

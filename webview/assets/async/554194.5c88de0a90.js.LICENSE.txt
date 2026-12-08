@@ -1,0 +1,6 @@
+/*! Ambiguous cross-region city names after matching explicit served-city identities.
+// Derived from OpenTravelData: https://raw.githubusercontent.com/opentraveldata/opentraveldata/424a1c4e4ee8263f07bebe08996d0fad94cf07c5/opentraveldata/optd_por_public.csv
+// SHA-256: fc44cfb997067a7882c34dd143e731ef68b8be02caa33170952af53e96797bf8
+// CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+// Transformation: current airport/country/name joins and shared-city intersection;
+// only suppression codes retained, not provider inventory or airport-group expansion. */
