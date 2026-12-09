@@ -1,0 +1,2 @@
+export const __rspack_esm_ids=[575961];export const __webpack_modules__={jEZ4(e,t,a){var n=a("tl5a");a.d(t,{},{restoreSubagentsTabRoute:async function({revealAndFocus:e,descriptor:t,insertPosition:a,isDisconnected:o,reason:r,scope:s},l,d){if("local-thread"!==s.value.routeKind||o())return!1;let c=s.value.conversationId;return await d(s,{revealAndFocus:e,hostId:s.get(n.qX,c),insertPosition:a,openOverviewWhenSelectionUnavailable:!0,parentConversationId:c,selectedConversationId:"persistence"===r?null:l,tabId:t.tabId})===t.tabId}})}};
+//# sourceMappingURL=575961.f2d9e3cb4f.js.map

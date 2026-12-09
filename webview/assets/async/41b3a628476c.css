@@ -1,0 +1,1 @@
+@layer components{.list-RIvkxV{--row-height:calc(var(--dropdown-section-height) / var(--dropdown-section-row-count));height:round(down, 100%, var(--row-height));min-height:var(--row-height);scroll-snap-type:y mandatory;align-self:center}}

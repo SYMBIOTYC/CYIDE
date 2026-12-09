@@ -1,0 +1,3 @@
+/*! LICENSE: 498970.a5c400ce3f.js.LICENSE.txt */
+export const __rspack_esm_ids=[498970];export const __webpack_modules__={l3Uk(a,e,p){p.r(e);let t=(0,p("H3Fi").c)("FlaskConical",[["path",{d:"M10 2v7.527a2 2 0 0 1-.211.896L4.72 20.55a1 1 0 0 0 .9 1.45h12.76a1 1 0 0 0 .9-1.45l-5.069-10.127A2 2 0 0 1 14 9.527V2",key:"pzvekw"}],["path",{d:"M8.5 2h7",key:"csnxdl"}],["path",{d:"M7 16h10",key:"wp8him"}]]);p.d(e,{},{default:t})}};
+//# sourceMappingURL=498970.a5c400ce3f.js.map

@@ -1,0 +1,3 @@
+/*! LICENSE: 644643.efb6cde2ad.js.LICENSE.txt */
+export const __rspack_esm_ids=[644643];export const __webpack_modules__={uoR7O(e,t,c){c.r(t);let r=(0,c("H3Fi").c)("CircleStop",[["circle",{cx:"12",cy:"12",r:"10",key:"1mglay"}],["rect",{x:"9",y:"9",width:"6",height:"6",rx:"1",key:"1ssd4o"}]]);c.d(t,{},{default:r})},umwL(e,t,c){c.r(t);var r=c("uoR7O");c.d(t,{default:()=>r.default})}};
+//# sourceMappingURL=644643.efb6cde2ad.js.map

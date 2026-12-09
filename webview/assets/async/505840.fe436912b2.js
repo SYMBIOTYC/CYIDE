@@ -1,0 +1,3 @@
+/*! LICENSE: 505840.fe436912b2.js.LICENSE.txt */
+export const __rspack_esm_ids=[505840];export const __webpack_modules__={gsHW(e,t,d){d.r(t);let r=(0,d("H3Fi").c)("AlignEndHorizontal",[["rect",{width:"6",height:"16",x:"4",y:"2",rx:"2",key:"z5wdxg"}],["rect",{width:"6",height:"9",x:"14",y:"9",rx:"2",key:"um7a8w"}],["path",{d:"M22 22H2",key:"19qnx5"}]]);d.d(t,{},{default:r})}};
+//# sourceMappingURL=505840.fe436912b2.js.map

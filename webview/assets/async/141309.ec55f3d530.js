@@ -1,0 +1,3 @@
+/*! LICENSE: 141309.ec55f3d530.js.LICENSE.txt */
+export const __rspack_esm_ids=[141309];export const __webpack_modules__={A919(a,_,e){e.r(_);let t=(0,e("H3Fi").c)("Diamond",[["path",{d:"M2.7 10.3a2.41 2.41 0 0 0 0 3.41l7.59 7.59a2.41 2.41 0 0 0 3.41 0l7.59-7.59a2.41 2.41 0 0 0 0-3.41l-7.59-7.59a2.41 2.41 0 0 0-3.41 0Z",key:"1f1r0c"}]]);e.d(_,{},{default:t})}};
+//# sourceMappingURL=141309.ec55f3d530.js.map

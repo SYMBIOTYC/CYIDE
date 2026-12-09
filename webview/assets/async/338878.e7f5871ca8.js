@@ -1,0 +1,2 @@
+export const __rspack_esm_ids=[338878];export const __webpack_modules__={zia6(e,a,t){t.d(a,{},{submitSheepOnboardingKickoff:async function(e,{flowId:a,conversationTitle:o,completion:s}){let{submitChatGPTCompletion:r}=await Promise.resolve().then(()=>t("isVw")),i=s.messageMetadata?.onboarding;return r(e,{...s,messageMetadata:{...s.messageMetadata,onboarding:{...null!=i&&"object"==typeof i&&!Array.isArray(i)?i:{},conversation_title:o,framework:{state:"kickoff",flow_id:a}}}})}})}};
+//# sourceMappingURL=338878.e7f5871ca8.js.map

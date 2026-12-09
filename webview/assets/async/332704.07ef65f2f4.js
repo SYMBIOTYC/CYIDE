@@ -1,0 +1,3 @@
+/*! LICENSE: 332704.07ef65f2f4.js.LICENSE.txt */
+export const __rspack_esm_ids=[332704];export const __webpack_modules__={ckIy(e,a,k){k.r(a);let p=(0,k("H3Fi").c)("BookmarkX",[["path",{d:"m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2Z",key:"169p4p"}],["path",{d:"m14.5 7.5-5 5",key:"3lb6iw"}],["path",{d:"m9.5 7.5 5 5",key:"ko136h"}]]);k.d(a,{},{default:p})}};
+//# sourceMappingURL=332704.07ef65f2f4.js.map

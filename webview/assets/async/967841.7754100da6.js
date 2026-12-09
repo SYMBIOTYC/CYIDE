@@ -1,0 +1,3 @@
+/*! LICENSE: 967841.7754100da6.js.LICENSE.txt */
+export const __rspack_esm_ids=[967841];export const __webpack_modules__={XhX3(e,t,h){h.r(t);let p=(0,h("H3Fi").c)("Archive",[["rect",{width:"20",height:"5",x:"2",y:"3",rx:"1",key:"1wp1u1"}],["path",{d:"M4 8v11a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8",key:"1s80jp"}],["path",{d:"M10 12h4",key:"a56b0p"}]]);h.d(t,{},{default:p})}};
+//# sourceMappingURL=967841.7754100da6.js.map

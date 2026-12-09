@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="61" viewBox="0 0 280 61">
+  <!-- Curve Study's three cubic intervals, mirrored at shear 0.55. Each shoulder spans 90 units. -->
+  <path d="M0 0 V1
+    C15.5 1 31 1 38.25 11
+    C45.5 21 44.5 41 51.75 51
+    C59 61 74.5 61 90 61
+    H190
+    C205.5 61 221 61 228.25 51
+    C235.5 41 234.5 21 241.75 11
+    C249 1 264.5 1 280 1
+    V0 Z"/>
+</svg>

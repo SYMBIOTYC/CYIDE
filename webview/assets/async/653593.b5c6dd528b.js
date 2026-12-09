@@ -1,0 +1,3 @@
+/*! LICENSE: 653593.b5c6dd528b.js.LICENSE.txt */
+export const __rspack_esm_ids=[653593];export const __webpack_modules__={pgh4(e,a,c){c.r(a);let t=(0,c("H3Fi").c)("Webhook",[["path",{d:"M18 16.98h-5.99c-1.1 0-1.95.94-2.48 1.9A4 4 0 0 1 2 17c.01-.7.2-1.4.57-2",key:"q3hayz"}],["path",{d:"m6 17 3.13-5.78c.53-.97.1-2.18-.5-3.1a4 4 0 1 1 6.89-4.06",key:"1go1hn"}],["path",{d:"m12 6 3.13 5.73C15.66 12.7 16.9 13 18 13a4 4 0 0 1 0 8",key:"qlwsc0"}]]);c.d(a,{},{default:t})}};
+//# sourceMappingURL=653593.b5c6dd528b.js.map

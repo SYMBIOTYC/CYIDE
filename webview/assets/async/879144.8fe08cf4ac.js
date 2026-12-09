@@ -1,0 +1,3 @@
+/*! LICENSE: 879144.8fe08cf4ac.js.LICENSE.txt */
+export const __rspack_esm_ids=[879144];export const __webpack_modules__={Bvtf(e,a,t){t.r(a);let d=(0,t("H3Fi").c)("MemoryStick",[["path",{d:"M6 19v-3",key:"1nvgqn"}],["path",{d:"M10 19v-3",key:"iu8nkm"}],["path",{d:"M14 19v-3",key:"kcehxu"}],["path",{d:"M18 19v-3",key:"1vh91z"}],["path",{d:"M8 11V9",key:"63erz4"}],["path",{d:"M16 11V9",key:"fru6f3"}],["path",{d:"M12 11V9",key:"ha00sb"}],["path",{d:"M2 15h20",key:"16ne18"}],["path",{d:"M2 7a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v1.1a2 2 0 0 0 0 3.837V17a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-5.1a2 2 0 0 0 0-3.837Z",key:"lhddv3"}]]);t.d(a,{},{default:d})}};
+//# sourceMappingURL=879144.8fe08cf4ac.js.map

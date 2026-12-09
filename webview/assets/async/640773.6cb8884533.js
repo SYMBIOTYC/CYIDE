@@ -1,0 +1,3 @@
+/*! LICENSE: 640773.6cb8884533.js.LICENSE.txt */
+export const __rspack_esm_ids=[640773];export const __webpack_modules__={SqZd(e,t,d){d.r(t);let p=(0,d("H3Fi").c)("CalendarX",[["path",{d:"M8 2v4",key:"1cmpym"}],["path",{d:"M16 2v4",key:"4m81vk"}],["rect",{width:"18",height:"18",x:"3",y:"4",rx:"2",key:"1hopcy"}],["path",{d:"M3 10h18",key:"8toen8"}],["path",{d:"m14 14-4 4",key:"rymu2i"}],["path",{d:"m10 14 4 4",key:"3sz06r"}]]);d.d(t,{},{default:p})}};
+//# sourceMappingURL=640773.6cb8884533.js.map

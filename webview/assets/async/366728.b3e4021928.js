@@ -1,0 +1,3 @@
+/*! LICENSE: 366728.b3e4021928.js.LICENSE.txt */
+export const __rspack_esm_ids=[366728];export const __webpack_modules__={s9Cx(e,a,s){s.r(a);let t=(0,s("H3Fi").c)("ReceiptRussianRuble",[["path",{d:"M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z",key:"q3az6g"}],["path",{d:"M8 15h5",key:"vxg57a"}],["path",{d:"M8 11h5a2 2 0 1 0 0-4h-3v10",key:"1usi5u"}]]);s.d(a,{},{default:t})}};
+//# sourceMappingURL=366728.b3e4021928.js.map

@@ -1,0 +1,3 @@
+/*! LICENSE: 456238.4fda3b686d.js.LICENSE.txt */
+export const __rspack_esm_ids=[456238];export const __webpack_modules__={RVv7(e,t,p){p.r(t);let h=(0,p("H3Fi").c)("SignpostBig",[["path",{d:"M10 9H4L2 7l2-2h6",key:"1hq7x2"}],["path",{d:"M14 5h6l2 2-2 2h-6",key:"bv62ej"}],["path",{d:"M10 22V4a2 2 0 1 1 4 0v18",key:"eqpcf2"}],["path",{d:"M8 22h8",key:"rmew8v"}]]);p.d(t,{},{default:h})}};
+//# sourceMappingURL=456238.4fda3b686d.js.map

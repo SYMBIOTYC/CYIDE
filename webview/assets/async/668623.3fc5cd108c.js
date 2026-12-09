@@ -1,0 +1,3 @@
+/*! LICENSE: 668623.3fc5cd108c.js.LICENSE.txt */
+export const __rspack_esm_ids=[668623];export const __webpack_modules__={qAf5(e,t,r){r.r(t);let h=(0,r("H3Fi").c)("ChartColumnBig",[["path",{d:"M3 3v16a2 2 0 0 0 2 2h16",key:"c24i48"}],["rect",{x:"15",y:"5",width:"4",height:"12",rx:"1",key:"q8uenq"}],["rect",{x:"7",y:"8",width:"4",height:"9",rx:"1",key:"sr5ea"}]]);r.d(t,{},{default:h})}};
+//# sourceMappingURL=668623.3fc5cd108c.js.map

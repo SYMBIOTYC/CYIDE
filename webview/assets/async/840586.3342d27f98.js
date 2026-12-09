@@ -1,0 +1,3 @@
+/*! LICENSE: 840586.3342d27f98.js.LICENSE.txt */
+export const __rspack_esm_ids=[840586];export const __webpack_modules__={FRMR(e,t,r){r.r(t);let a=(0,r("H3Fi").c)("Captions",[["rect",{width:"18",height:"14",x:"3",y:"5",rx:"2",ry:"2",key:"12ruh7"}],["path",{d:"M7 15h4M15 15h2M7 11h2M13 11h4",key:"1ueiar"}]]);r.d(t,{},{default:a})},jii8(e,t,r){r.r(t);var a=r("FRMR");r.d(t,{default:()=>a.default})}};
+//# sourceMappingURL=840586.3342d27f98.js.map

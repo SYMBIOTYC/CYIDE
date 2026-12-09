@@ -1,0 +1,3 @@
+/*! LICENSE: 185214.d80caaf536.js.LICENSE.txt */
+export const __rspack_esm_ids=[185214];export const __webpack_modules__={Gqkg(e,a,t){t.r(a);let d=(0,t("H3Fi").c)("BadgeIndianRupee",[["path",{d:"M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z",key:"3c2336"}],["path",{d:"M8 8h8",key:"1bis0t"}],["path",{d:"M8 12h8",key:"1wcyev"}],["path",{d:"m13 17-5-1h1a4 4 0 0 0 0-8",key:"nu2bwa"}]]);t.d(a,{},{default:d})}};
+//# sourceMappingURL=185214.d80caaf536.js.map

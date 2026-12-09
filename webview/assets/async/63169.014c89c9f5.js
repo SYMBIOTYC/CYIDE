@@ -1,0 +1,3 @@
+/*! LICENSE: 63169.014c89c9f5.js.LICENSE.txt */
+export const __rspack_esm_ids=[63169];export const __webpack_modules__={ULEv(e,c,_){_.r(c);let p=(0,_("H3Fi").c)("Lollipop",[["circle",{cx:"11",cy:"11",r:"8",key:"4ej97u"}],["path",{d:"m21 21-4.3-4.3",key:"1qie3q"}],["path",{d:"M11 11a2 2 0 0 0 4 0 4 4 0 0 0-8 0 6 6 0 0 0 12 0",key:"107gwy"}]]);_.d(c,{},{default:p})}};
+//# sourceMappingURL=63169.014c89c9f5.js.map

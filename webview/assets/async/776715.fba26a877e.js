@@ -1,0 +1,3 @@
+/*! LICENSE: 776715.fba26a877e.js.LICENSE.txt */
+export const __rspack_esm_ids=[776715];export const __webpack_modules__={W17W(a,e,_){_.r(e);let t=(0,_("H3Fi").c)("Pencil",[["path",{d:"M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z",key:"1a8usu"}],["path",{d:"m15 5 4 4",key:"1mk7zo"}]]);_.d(e,{},{default:t})}};
+//# sourceMappingURL=776715.fba26a877e.js.map

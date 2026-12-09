@@ -1,0 +1,3 @@
+/*! LICENSE: 452168.c1d124fe5a.js.LICENSE.txt */
+export const __rspack_esm_ids=[452168];export const __webpack_modules__={qO2W(e,r,c){c.r(r);var t=c("JAxK");c.d(r,{default:()=>t.default})},JAxK(e,r,c){c.r(r);let t=(0,c("H3Fi").c)("CircleChevronRight",[["circle",{cx:"12",cy:"12",r:"10",key:"1mglay"}],["path",{d:"m10 8 4 4-4 4",key:"1wy4r4"}]]);c.d(r,{},{default:t})}};
+//# sourceMappingURL=452168.c1d124fe5a.js.map

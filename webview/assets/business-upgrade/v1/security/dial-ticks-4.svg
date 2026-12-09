@@ -1,0 +1,28 @@
+<svg width="1248" height="1248" viewBox="0 0 1248 1248" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="Repeat group 4_inner" data-figma-trr="r10u30-0f">
+<g filter="url(#filter0_i_124_9927)">
+<rect x="549.156" y="70.5202" width="9" height="36" rx="4.5" transform="rotate(-7.2 549.156 70.5202)" fill="white"/>
+</g>
+</g>
+<use xlink:href="#Repeat%20group%204_inner" transform="translate(485.606 -247.429) rotate(36)"/>
+<use xlink:href="#Repeat%20group%204_inner" transform="translate(1023.9 -162.17) rotate(72)"/>
+<use xlink:href="#Repeat%20group%204_inner" transform="translate(1409.28 223.209) rotate(108)"/>
+<use xlink:href="#Repeat%20group%204_inner" transform="translate(1494.54 761.507) rotate(144)"/>
+<use xlink:href="#Repeat%20group%204_inner" transform="translate(1247.11 1247.11) rotate(-180)"/>
+<use xlink:href="#Repeat%20group%204_inner" transform="translate(761.507 1494.54) rotate(-144)"/>
+<use xlink:href="#Repeat%20group%204_inner" transform="translate(223.209 1409.28) rotate(-108)"/>
+<use xlink:href="#Repeat%20group%204_inner" transform="translate(-162.171 1023.9) rotate(-72)"/>
+<use xlink:href="#Repeat%20group%204_inner" transform="translate(-247.428 485.605) rotate(-36)"/>
+<defs>
+<filter id="filter0_i_124_9927" x="549.684" y="69.9204" width="12.385" height="36.2878" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="0.5"/>
+<feGaussianBlur stdDeviation="0.25"/>
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0"/>
+<feBlend mode="normal" in2="shape" result="effect1_innerShadow_124_9927"/>
+</filter>
+</defs>
+</svg>

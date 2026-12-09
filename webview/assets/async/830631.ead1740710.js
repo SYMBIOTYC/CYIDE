@@ -1,0 +1,3 @@
+/*! LICENSE: 830631.ead1740710.js.LICENSE.txt */
+export const __rspack_esm_ids=[830631];export const __webpack_modules__={dAyi(e,t,h){h.r(t);let d=(0,h("H3Fi").c)("SquareMenu",[["rect",{width:"18",height:"18",x:"3",y:"3",rx:"2",key:"afitv7"}],["path",{d:"M7 8h10",key:"1jw688"}],["path",{d:"M7 12h10",key:"b7w52i"}],["path",{d:"M7 16h10",key:"wp8him"}]]);h.d(t,{},{default:d})}};
+//# sourceMappingURL=830631.ead1740710.js.map

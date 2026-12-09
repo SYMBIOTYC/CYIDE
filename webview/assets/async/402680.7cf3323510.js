@@ -1,0 +1,3 @@
+/*! LICENSE: 402680.7cf3323510.js.LICENSE.txt */
+export const __rspack_esm_ids=[402680];export const __webpack_modules__={cWkJ(e,o,l){l.r(o);let s=(0,l("H3Fi").c)("Codepen",[["polygon",{points:"12 2 22 8.5 22 15.5 12 22 2 15.5 2 8.5 12 2",key:"srzb37"}],["line",{x1:"12",x2:"12",y1:"22",y2:"15.5",key:"1t73f2"}],["polyline",{points:"22 8.5 12 15.5 2 8.5",key:"ajlxae"}],["polyline",{points:"2 15.5 12 8.5 22 15.5",key:"susrui"}],["line",{x1:"12",x2:"12",y1:"2",y2:"8.5",key:"2cldga"}]]);l.d(o,{},{default:s})}};
+//# sourceMappingURL=402680.7cf3323510.js.map

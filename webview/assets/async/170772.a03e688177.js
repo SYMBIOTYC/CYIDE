@@ -1,0 +1,3 @@
+/*! LICENSE: 170772.a03e688177.js.LICENSE.txt */
+export const __rspack_esm_ids=[170772];export const __webpack_modules__={rWqM(e,t,_){_.r(t);let a=(0,_("H3Fi").c)("Strikethrough",[["path",{d:"M16 4H9a3 3 0 0 0-2.83 4",key:"43sutm"}],["path",{d:"M14 12a4 4 0 0 1 0 8H6",key:"nlfj13"}],["line",{x1:"4",x2:"20",y1:"12",y2:"12",key:"1e0a9i"}]]);_.d(t,{},{default:a})}};
+//# sourceMappingURL=170772.a03e688177.js.map

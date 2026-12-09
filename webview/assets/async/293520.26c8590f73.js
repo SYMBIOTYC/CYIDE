@@ -1,0 +1,3 @@
+/*! LICENSE: 293520.26c8590f73.js.LICENSE.txt */
+export const __rspack_esm_ids=[293520];export const __webpack_modules__={yfJP(e,c,d){d.r(c);let t=(0,d("H3Fi").c)("Waves",[["path",{d:"M2 6c.6.5 1.2 1 2.5 1C7 7 7 5 9.5 5c2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1",key:"knzxuh"}],["path",{d:"M2 12c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1",key:"2jd2cc"}],["path",{d:"M2 18c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1",key:"rd2r6e"}]]);d.d(c,{},{default:t})}};
+//# sourceMappingURL=293520.26c8590f73.js.map

@@ -1,0 +1,3 @@
+/*! LICENSE: 240117.b222583abe.js.LICENSE.txt */
+export const __rspack_esm_ids=[240117];export const __webpack_modules__={jfg9(c,e,r){r.r(e);let _=(0,r("H3Fi").c)("ShoppingCart",[["circle",{cx:"8",cy:"21",r:"1",key:"jimo8o"}],["circle",{cx:"19",cy:"21",r:"1",key:"13723u"}],["path",{d:"M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12",key:"9zh506"}]]);r.d(e,{},{default:_})}};
+//# sourceMappingURL=240117.b222583abe.js.map

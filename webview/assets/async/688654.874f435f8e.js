@@ -1,0 +1,3 @@
+/*! LICENSE: 688654.874f435f8e.js.LICENSE.txt */
+export const __rspack_esm_ids=[688654];export const __webpack_modules__={J8Ad(e,t,d){d.r(t);let _=(0,d("H3Fi").c)("SquareCode",[["path",{d:"M10 9.5 8 12l2 2.5",key:"3mjy60"}],["path",{d:"m14 9.5 2 2.5-2 2.5",key:"1bir2l"}],["rect",{width:"18",height:"18",x:"3",y:"3",rx:"2",key:"afitv7"}]]);d.d(t,{},{default:_})}};
+//# sourceMappingURL=688654.874f435f8e.js.map

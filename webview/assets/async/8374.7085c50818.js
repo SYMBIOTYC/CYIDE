@@ -1,0 +1,3 @@
+/*! LICENSE: 8374.7085c50818.js.LICENSE.txt */
+export const __rspack_esm_ids=[8374];export const __webpack_modules__={nf3J(e,t,c){c.r(t);let o=(0,c("H3Fi").c)("GitCommitHorizontal",[["circle",{cx:"12",cy:"12",r:"3",key:"1v7zrd"}],["line",{x1:"3",x2:"9",y1:"12",y2:"12",key:"1dyftd"}],["line",{x1:"15",x2:"21",y1:"12",y2:"12",key:"oup4p8"}]]);c.d(t,{},{default:o})}};
+//# sourceMappingURL=8374.7085c50818.js.map

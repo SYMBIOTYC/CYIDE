@@ -1,0 +1,3 @@
+/*! LICENSE: 482218.2d4194e007.js.LICENSE.txt */
+export const __rspack_esm_ids=[482218];export const __webpack_modules__={Il3w(e,l,o){o.r(l);let t=(0,o("H3Fi").c)("SeparatorVertical",[["line",{x1:"12",x2:"12",y1:"3",y2:"21",key:"1efggb"}],["polyline",{points:"8 8 4 12 8 16",key:"bnfmv4"}],["polyline",{points:"16 16 20 12 16 8",key:"u90052"}]]);o.d(l,{},{default:t})}};
+//# sourceMappingURL=482218.2d4194e007.js.map

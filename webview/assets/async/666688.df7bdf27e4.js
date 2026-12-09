@@ -1,0 +1,3 @@
+/*! LICENSE: 666688.df7bdf27e4.js.LICENSE.txt */
+export const __rspack_esm_ids=[666688];export const __webpack_modules__={IlpxF(e,t,a){a.r(t);let d=(0,a("H3Fi").c)("Heater",[["path",{d:"M11 8c2-3-2-3 0-6",key:"1ldv5m"}],["path",{d:"M15.5 8c2-3-2-3 0-6",key:"1otqoz"}],["path",{d:"M6 10h.01",key:"1lbq93"}],["path",{d:"M6 14h.01",key:"zudwn7"}],["path",{d:"M10 16v-4",key:"1c25yv"}],["path",{d:"M14 16v-4",key:"1dkbt8"}],["path",{d:"M18 16v-4",key:"1yg9me"}],["path",{d:"M20 6a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h3",key:"1ubg90"}],["path",{d:"M5 20v2",key:"1abpe8"}],["path",{d:"M19 20v2",key:"kqn6ft"}]]);a.d(t,{},{default:d})}};
+//# sourceMappingURL=666688.df7bdf27e4.js.map

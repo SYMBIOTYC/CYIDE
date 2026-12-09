@@ -1,0 +1,3 @@
+/*! LICENSE: 668566.4a7c817b26.js.LICENSE.txt */
+export const __rspack_esm_ids=[668566];export const __webpack_modules__={VlzG(c,e,l){l.r(e);let r=(0,l("H3Fi").c)("Ellipsis",[["circle",{cx:"12",cy:"12",r:"1",key:"41hilf"}],["circle",{cx:"19",cy:"12",r:"1",key:"1wjl8i"}],["circle",{cx:"5",cy:"12",r:"1",key:"1pcz8c"}]]);l.d(e,{},{default:r})},TqL3(c,e,l){l.r(e);var r=l("VlzG");l.d(e,{default:()=>r.default})}};
+//# sourceMappingURL=668566.4a7c817b26.js.map

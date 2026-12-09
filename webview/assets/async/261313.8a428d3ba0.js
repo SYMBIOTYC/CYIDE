@@ -1,0 +1,3 @@
+/*! LICENSE: 261313.8a428d3ba0.js.LICENSE.txt */
+export const __rspack_esm_ids=[261313];export const __webpack_modules__={fZOc(e,t,h){h.r(t);let d=(0,h("H3Fi").c)("Bandage",[["path",{d:"M10 10.01h.01",key:"1e9xi7"}],["path",{d:"M10 14.01h.01",key:"ac23bv"}],["path",{d:"M14 10.01h.01",key:"2wfrvf"}],["path",{d:"M14 14.01h.01",key:"8tw8yn"}],["path",{d:"M18 6v11.5",key:"dkbidh"}],["path",{d:"M6 6v12",key:"vkc79e"}],["rect",{x:"2",y:"6",width:"20",height:"12",rx:"2",key:"1wpnh2"}]]);h.d(t,{},{default:d})}};
+//# sourceMappingURL=261313.8a428d3ba0.js.map

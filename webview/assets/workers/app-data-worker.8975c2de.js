@@ -1,0 +1,2 @@
+(()=>{"use strict";let e,n=(e=crypto.randomUUID(),{connect(n){n.addEventListener("message",({data:s})=>{"ping"===s&&n.postMessage(e)}),n.start(),n.postMessage("connected")}});function s({ports:[e]}){n.connect(e)}"onconnect"in self?self.onconnect=s:self.onmessage=s})();
+//# sourceMappingURL=app-data-worker.8975c2de.js.map

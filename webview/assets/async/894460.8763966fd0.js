@@ -1,0 +1,3 @@
+/*! LICENSE: 894460.8763966fd0.js.LICENSE.txt */
+export const __rspack_esm_ids=[894460];export const __webpack_modules__={UDFG(e,n,x){x.r(n);let y=(0,x("H3Fi").c)("ChartNoAxesColumnIncreasing",[["line",{x1:"12",x2:"12",y1:"20",y2:"10",key:"1vz5eb"}],["line",{x1:"18",x2:"18",y1:"20",y2:"4",key:"cun8e5"}],["line",{x1:"6",x2:"6",y1:"20",y2:"16",key:"hq0ia6"}]]);x.d(n,{},{default:y})}};
+//# sourceMappingURL=894460.8763966fd0.js.map

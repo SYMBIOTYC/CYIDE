@@ -1,0 +1,3 @@
+/*! LICENSE: 494531.3dac2ed2d2.js.LICENSE.txt */
+export const __rspack_esm_ids=[494531];export const __webpack_modules__={zfWr(e,a,t){t.r(a);let p=(0,t("H3Fi").c)("UmbrellaOff",[["path",{d:"M12 2v1",key:"11qlp1"}],["path",{d:"M15.5 21a1.85 1.85 0 0 1-3.5-1v-8H2a10 10 0 0 1 3.428-6.575",key:"eki10q"}],["path",{d:"M17.5 12H22A10 10 0 0 0 9.004 3.455",key:"n2ayka"}],["path",{d:"m2 2 20 20",key:"1ooewy"}]]);t.d(a,{},{default:p})}};
+//# sourceMappingURL=494531.3dac2ed2d2.js.map

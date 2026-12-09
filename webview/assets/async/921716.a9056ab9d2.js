@@ -1,0 +1,2 @@
+export const __rspack_esm_ids=[921716];export const __webpack_modules__={ZyQV(e,r,c){var o=c("ABep"),s=c("QosV");c.d(r,{},{WorkspaceRecoveryGate:function(e){let r,c=(0,s.c)(2),{children:t}=e;return c[0]!==t?(r=(0,o.jsx)(o.Fragment,{children:t}),c[0]=t,c[1]=r):r=c[1],r}})}};
+//# sourceMappingURL=921716.a9056ab9d2.js.map
